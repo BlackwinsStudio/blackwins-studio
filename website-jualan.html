@@ -207,45 +207,85 @@ body.bw-open .bw-fab,body.bw-open .wa-float{display:none}
 @media(max-width:640px){.bw-panel{right:12px;left:12px;width:auto;bottom:12px;height:min(660px,calc(100dvh - 24px))}.bw-fab{right:16px;bottom:90px;padding:12px 16px;font-size:13.5px}}
 @media print{.bw-fab,.bw-panel{display:none!important}}
 
-/* BW_KATALOG_V2 · upgrade katalog: anti-slop Hallmark + pola Oversight (filter hidup, sorot meluncur, lightbox). Brand gradasi & Poppins dipertahankan (waiver tercatat). */
-#katalog .bw-kat-judul{text-align:left;margin:0 0 12px;max-width:640px;text-wrap:balance}
-#katalog .bw-kat-sub{text-align:left;margin:0 0 34px;max-width:600px}
-.bw-kat-bar{margin-bottom:30px}
-.bw-kat-cari{display:block;max-width:460px}
+/* BW_KATALOG_V3 · redesain katalog: Hallmark (anti-slop) + Impeccable (hierarki/ritme) + Scroll-Craft (gerak scroll ringan).
+   Konten & fungsi tetap; brand gradasi magenta-cyan + Poppins waiver tercatat. */
+#katalog{position:relative;background:radial-gradient(1100px 460px at 16% -140px,rgba(136,27,252,.13),transparent 62%),radial-gradient(900px 420px at 90% -100px,rgba(24,209,254,.09),transparent 58%),#07070D;border-block:1px solid var(--garis)}
+#katalog::before{content:"";position:absolute;top:-1px;left:0;right:0;height:2px;background:var(--grad);opacity:.8}
+#katalog ::selection{background:rgba(136,27,252,.45);color:#fff}
+.bw-kat-kepala{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:end;margin-bottom:38px}
+#katalog .bw-kat-judul{font-size:clamp(34px,4.6vw,54px);font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+.bw-kat-kepala-kanan{border-left:1px solid var(--garis);padding-left:28px}
+#katalog .bw-kat-sub{color:var(--abu);font-size:16px;line-height:1.65;margin:0 0 14px}
+.bw-kat-jujur{font-size:14.5px;color:var(--abu);line-height:1.6;margin:0}
+.bw-kat-jujur strong{color:#fff;font-weight:700}
+.bw-kat-bar{position:sticky;top:86px;z-index:40;background:rgba(9,9,17,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--garis);border-radius:18px;padding:16px 18px 0;margin-bottom:36px;transition:box-shadow .35s,border-color .35s}
+.bw-kat-bar.nempel{border-color:rgba(136,27,252,.45);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.bw-kat-bar-atas{display:flex;align-items:center;gap:18px}
+.bw-kat-cari{position:relative;display:block;flex:1;max-width:520px}
+.bw-kat-cari svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#7d7f8c;pointer-events:none}
 .bw-kat-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.bw-kat-cari input{width:100%;height:48px;background:#07070D;border:1px solid var(--garis);border-radius:12px;padding:0 16px;color:#fff;font-family:inherit;font-size:15px}
+.bw-kat-cari input{width:100%;height:48px;background:#0B0B14;border:1px solid var(--garis);border-radius:12px;padding:0 16px 0 44px;color:#fff;font-family:inherit;font-size:15px;caret-color:var(--cyan);transition:border-color .25s,box-shadow .25s}
 .bw-kat-cari input::placeholder{color:#7d7f8c}
-.bw-kat-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.bw-chip{height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--garis);background:transparent;color:var(--abu);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:border-color .25s,color .25s,background .25s}
-.bw-chip:hover{color:#fff;border-color:rgba(136,27,252,.55)}
-.bw-chip.aktif{background:var(--grad);border-color:transparent;color:#fff}
-.bw-kat-status{margin-top:14px;font-size:13.5px;color:var(--abu)}
-.bw-kat-status #bwKatHitung{color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
-#katalog .porto{position:relative;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));justify-content:start}
-#katalog .kerja{border-radius:14px;transition:border-color .3s}
-#katalog .kerja:hover{transform:none;border-color:var(--garis)}
-#katalog .kerja img.foto{cursor:zoom-in}
-#katalog .kerja .jenis{font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--abu)}
-#katalog .kerja .buka{text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(24,209,254,.55)}
+.bw-kat-cari input:focus{outline:none;border-color:rgba(24,209,254,.6);box-shadow:0 0 0 3px rgba(24,209,254,.14)}
+.bw-kat-status{margin:0 0 0 auto;font-size:13.5px;color:var(--abu);white-space:nowrap}
+.bw-kat-status #bwKatHitung{color:#fff;font-weight:700;font-size:17px;font-variant-numeric:tabular-nums}
+.bw-kat-chips{position:relative;display:flex;gap:4px;margin-top:8px;border-bottom:1px solid rgba(38,38,51,.8);overflow-x:auto;scrollbar-width:none}
+.bw-kat-chips::-webkit-scrollbar{display:none}
+#katalog .bw-chip{position:relative;flex:none;height:46px;padding:0 14px;border:none;background:transparent;color:var(--abu);font-family:inherit;font-size:14.5px;font-weight:600;cursor:pointer;white-space:nowrap;transition:color .25s}
+#katalog .bw-chip:hover{color:#fff}
+#katalog .bw-chip.aktif{color:#fff}
+.bw-chip-n{margin-left:7px;font-size:12.5px;font-weight:600;color:#7d7f8c;font-variant-numeric:tabular-nums}
+#katalog .bw-chip.aktif .bw-chip-n{color:var(--cyan)}
+.bw-chip-garis{position:absolute;left:0;bottom:-1px;height:2.5px;width:60px;border-radius:99px;background:var(--grad);transform:translateX(0);transition:transform .45s cubic-bezier(.22,1,.36,1),width .45s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.bw-kat-progres{height:2px;margin:0 -18px;background:rgba(38,38,51,.55);border-radius:0 0 18px 18px;overflow:hidden}
+.bw-kat-progres span{display:block;height:100%;background:var(--grad);transform:scaleX(0);transform-origin:0 50%}
+#katalog .porto{position:relative;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));justify-content:start}
+#katalog .kerja{position:relative;display:flex;flex-direction:column;border:1px solid #23232F;border-radius:18px;background:linear-gradient(180deg,#0E0E18,#090911);overflow:hidden;transition:border-color .3s,opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1);transition-delay:0s,calc(var(--d,0)*1ms),calc(var(--d,0)*1ms)}
+#katalog .kerja.reveal{transform:translateY(22px)}
+#katalog .kerja.reveal.tampil{transform:none}
+#katalog .kerja:hover{transform:none;border-color:#33334A}
+#katalog .kerja img.foto{cursor:zoom-in;border-bottom:1px solid #1C1C28}
+.bw-kat-no{position:absolute;top:12px;left:12px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(5,5,8,.72);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);color:var(--perak);font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;pointer-events:none}
+.bw-kat-intip{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:rgba(5,5,8,.72);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);color:#fff;font-size:12.5px;font-weight:600;opacity:0;transform:translateY(-3px);transition:opacity .25s,transform .25s;pointer-events:none}
+.bw-kat-intip svg{width:15px;height:15px}
+#katalog .kerja:hover .bw-kat-intip,#katalog .kerja:focus-visible .bw-kat-intip{opacity:1;transform:none}
+@media(hover:none){.bw-kat-intip{opacity:.92;transform:none}}
+#katalog .kerja .isi{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}
+#katalog .kerja .jenis{font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--cyan)}
+#katalog .kerja h4{font-size:18px;line-height:1.3;margin:5px 0 7px}
+#katalog .kerja p{font-size:14px;color:var(--abu);line-height:1.62;margin:0}
+#katalog .kerja .buka{margin-top:auto;padding-top:15px;display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:14px;color:#fff}
+#katalog .kerja .buka .bw-kat-buka-teks{text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(24,209,254,.55)}
+#katalog .kerja .buka svg{width:17px;height:17px;color:#7d7f8c;transition:transform .3s cubic-bezier(.22,1,.36,1),color .3s}
+#katalog .kerja:hover .buka svg{transform:translateX(3px);color:var(--cyan)}
 #katalog .kerja.bw-sembunyi{display:none}
-.bw-kat-sorot{position:absolute;inset:0 auto auto 0;border-radius:14px;pointer-events:none;opacity:0;transition:transform .45s cubic-bezier(.22,1,.36,1),width .45s cubic-bezier(.22,1,.36,1),height .45s cubic-bezier(.22,1,.36,1),opacity .3s;background:var(--grad);padding:1.5px;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;box-shadow:0 0 34px rgba(136,27,252,.28)}
-.bw-kat-kosong{display:none;text-align:left;padding:34px 0 10px;color:var(--abu);font-size:15px}
-.bw-kat-kosong button{margin-left:10px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--garis);background:transparent;color:#fff;font-family:inherit;font-weight:600;cursor:pointer}
-.bw-lightbox{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(3,3,7,.88)}
+.bw-kat-sorot{position:absolute;inset:0 auto auto 0;border-radius:18px;pointer-events:none;opacity:0;transition:transform .45s cubic-bezier(.22,1,.36,1),width .45s cubic-bezier(.22,1,.36,1),height .45s cubic-bezier(.22,1,.36,1),opacity .3s;background:var(--grad);padding:1.5px;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;box-shadow:0 0 30px rgba(136,27,252,.22)}
+.bw-kat-kosong{display:none;border:1px dashed var(--garis);border-radius:18px;padding:38px 28px;color:var(--abu);font-size:15px}
+.bw-kat-kosong button{margin-left:12px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--garis);background:transparent;color:#fff;font-family:inherit;font-weight:600;cursor:pointer}
+.bw-lightbox{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(3,3,7,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .bw-lightbox.buka{display:flex}
-.bw-lb-kotak{max-width:880px;width:100%;max-height:92dvh;overflow:auto;background:var(--panel);border:1px solid var(--garis);border-radius:16px}
-.bw-lb-kotak img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#10101a}
-.bw-lb-isi{padding:20px 22px 24px}
-.bw-lb-jenis{font-size:13px;font-weight:600;color:var(--abu)}
-.bw-lb-isi h3{font-size:21px;margin:4px 0 8px}
-.bw-lb-isi p{font-size:14.5px;color:var(--abu);line-height:1.65}
-.bw-lb-aksi{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.bw-lb-kotak{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);max-width:1040px;width:100%;max-height:92dvh;overflow:auto;background:var(--panel);border:1px solid var(--garis);border-radius:20px;animation:bwLbMasuk .45s cubic-bezier(.22,1,.36,1)}
+@keyframes bwLbMasuk{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+.bw-lb-kotak img{width:100%;height:100%;min-height:320px;display:block;object-fit:cover;object-position:top;background:#10101a}
+.bw-lb-isi{display:flex;flex-direction:column;padding:28px 28px 24px}
+.bw-lb-jenis{font-size:13px;font-weight:600;color:var(--cyan)}
+.bw-lb-isi h3{font-size:26px;line-height:1.2;margin:6px 0 10px;text-wrap:balance}
+.bw-lb-isi p{font-size:15px;color:var(--abu);line-height:1.68;margin:0}
+.bw-lb-aksi{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .bw-lb-aksi a{display:inline-flex;align-items:center;height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}
 .bw-lb-buka{background:var(--grad);color:#fff}
 .bw-lb-wa{border:1px solid var(--garis);color:#fff}
+.bw-lb-nav{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:26px}
+.bw-lb-nav button{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--garis);background:transparent;color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:border-color .25s}
+.bw-lb-nav button:hover{border-color:rgba(24,209,254,.6)}
+.bw-lb-nav button svg{width:18px;height:18px}
+.bw-lb-pos{font-size:13.5px;color:var(--abu);font-variant-numeric:tabular-nums}
 .bw-lb-tutup{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--garis);background:rgba(12,12,20,.9);color:#fff;font-size:17px;cursor:pointer}
 #katalog a:focus-visible,#katalog button:focus-visible,#katalog input:focus-visible,.bw-lightbox a:focus-visible,.bw-lightbox button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){.bw-kat-sorot,.bw-chip{transition:none}#katalog .reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.bw-kat-kepala{grid-template-columns:1fr;gap:18px}.bw-kat-kepala-kanan{border-left:none;padding-left:0}.bw-lb-kotak{grid-template-columns:1fr}.bw-lb-kotak img{min-height:0;aspect-ratio:16/10}}
+@media(max-width:820px){.bw-kat-bar{top:72px}}
+@media(max-width:640px){.bw-kat-bar-atas{flex-direction:column;align-items:stretch;gap:10px}.bw-kat-cari{max-width:none}.bw-kat-status{margin:0}.bw-kat-bar{padding:14px 14px 0}.bw-kat-progres{margin:0 -14px}}
+@media (prefers-reduced-motion:reduce){.bw-kat-sorot,.bw-chip-garis,.bw-kat-intip,#katalog .kerja .buka svg{transition:none}.bw-lb-kotak{animation:none}#katalog .reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -365,44 +405,53 @@ body.bw-open .bw-fab,body.bw-open .wa-float{display:none}
   </div>
 </section>
 
-<section id="katalog" style="background:#08080F;border-block:1px solid var(--garis)">
+<section id="katalog" class="bw-kat">
   <div class="wrap">
-    <h2 class="judul bw-kat-judul reveal">21 contoh website yang bisa kamu coba sekarang</h2>
-    <p class="sub bw-kat-sub reveal">Semuanya website sungguhan dengan sistem yang bekerja, bukan gambar mockup. Nama dan isi di dalamnya contoh fiktif. Bayangkan brand kamu di posisi itu, lalu pesan versi aslinya ke kami.</p>
-    <div class="bw-kat-bar" role="search">
-      <label class="bw-kat-cari"><span class="bw-kat-sr">Cari contoh website</span><input id="bwKatCari" type="search" placeholder="Cari: klinik, PPDB, toko, lari…" autocomplete="off"></label>
-      <div class="bw-kat-chips" role="group" aria-label="Saring kategori">
-        <button type="button" class="bw-chip aktif" data-kat="semua">Semua</button>
-        <button type="button" class="bw-chip" data-kat="sekolah">Sekolah &amp; publik</button>
-        <button type="button" class="bw-chip" data-kat="bisnis">Bisnis &amp; jualan</button>
-        <button type="button" class="bw-chip" data-kat="personal">Personal &amp; portofolio</button>
-        <button type="button" class="bw-chip" data-kat="3d">Premium 3D</button>
-        <button type="button" class="bw-chip" data-kat="event">Event</button>
+    <div class="bw-kat-kepala">
+      <h2 class="bw-kat-judul reveal">21 contoh website yang bisa kamu coba sekarang</h2>
+      <div class="bw-kat-kepala-kanan reveal">
+        <p class="bw-kat-sub">Semuanya website sungguhan dengan sistem yang bekerja, bukan gambar mockup. Nama dan isi di dalamnya contoh fiktif. Bayangkan brand kamu di posisi itu, lalu pesan versi aslinya ke kami.</p>
+        <p class="bw-kat-jujur"><strong>Semua sistemnya aktif.</strong> Klik gambar untuk pratinjau besar, klik judul untuk membuka contohnya.</p>
       </div>
-      <p class="bw-kat-status" role="status"><span id="bwKatHitung">21</span> dari 21 contoh tampil. Semua sistemnya aktif, klik gambar untuk pratinjau besar.</p>
+    </div>
+    <div class="bw-kat-bar" role="search">
+      <div class="bw-kat-bar-atas">
+        <label class="bw-kat-cari"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><span class="bw-kat-sr">Cari contoh website</span><input id="bwKatCari" type="search" placeholder="Cari: klinik, PPDB, toko, lari…" autocomplete="off"></label>
+        <p class="bw-kat-status" role="status"><span id="bwKatHitung">21</span> dari 21 contoh tampil</p>
+      </div>
+      <div class="bw-kat-chips" role="group" aria-label="Saring kategori">
+        <button type="button" class="bw-chip aktif" data-kat="semua">Semua<span class="bw-chip-n">21</span></button>
+        <button type="button" class="bw-chip" data-kat="sekolah">Sekolah &amp; publik<span class="bw-chip-n">6</span></button>
+        <button type="button" class="bw-chip" data-kat="bisnis">Bisnis &amp; jualan<span class="bw-chip-n">8</span></button>
+        <button type="button" class="bw-chip" data-kat="personal">Personal &amp; portofolio<span class="bw-chip-n">6</span></button>
+        <button type="button" class="bw-chip" data-kat="3d">Premium 3D<span class="bw-chip-n">5</span></button>
+        <button type="button" class="bw-chip" data-kat="event">Event<span class="bw-chip-n">1</span></button>
+        <span class="bw-chip-garis" aria-hidden="true"></span>
+      </div>
+      <div class="bw-kat-progres" aria-hidden="true"><span id="bwKatProgres"></span></div>
     </div>
     <div class="porto">
-      <a class="kerja reveal" href="01-sekolah-ppdb.html"><img class="foto" src="img/01.jpg" alt="Pratinjau template Sekolah PPDB" loading="lazy"><div class="isi"><div class="jenis">Sekolah · PPDB</div><h4>SD Cendekia Nusantara</h4><p>Sistem PPDB online sungguhan: formulir terbit jadi dokumen peserta, tersimpan di Area Panitia dengan rekap &amp; ubah status pendaftar.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="02-pesantren-tpq.html"><img class="foto" src="img/02.jpg" alt="Pratinjau template Pesantren TPQ" loading="lazy"><div class="isi"><div class="jenis">Pesantren · TPQ</div><h4>Pondok Pesantren Nurul Ilmi</h4><p>Sistem Pendaftaran Santri Baru: formulir lengkap terbit jadi formulir pendaftaran resmi bernomor — siap diunduh &amp; dikirim ke sekretariat.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="03-kuliner.html"><img class="foto" src="img/03.jpg" alt="Pratinjau template Kuliner" loading="lazy"><div class="isi"><div class="jenis">Kuliner · Rumah Makan</div><h4>Ayam Geprek Sambal Bakar</h4><p>Sistem pemesanan rumah makan: keranjang menu dengan level pedas &amp; checkout yang menerbitkan Nota Pesanan resmi bernomor.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="04-company-profile-jasa.html"><img class="foto" src="img/04.jpg" alt="Pratinjau template Company Profile Jasa" loading="lazy"><div class="isi"><div class="jenis">Company Profile · Jasa</div><h4>CV Bangun Karya</h4><p>Kalkulator Estimasi Renovasi interaktif + permintaan survei: pengunjung menghitung biaya, hasilnya terbit jadi dokumen estimasi resmi.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="05-landing-produk.html"><img class="foto" src="img/05.jpg" alt="Pratinjau template Landing Page Produk" loading="lazy"><div class="isi"><div class="jenis">Landing Page · 1 Produk</div><h4>Madu Hutan Sumbawa ASLI</h4><p>Sistem order satu produk: pilih paket &amp; pengiriman, terbit Invoice resmi bernomor dengan total terhitung otomatis.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="06-portofolio-personal.html"><img class="foto" src="img/06.jpg" alt="Pratinjau template Portofolio Personal" loading="lazy"><div class="isi"><div class="jenis">Portofolio Personal</div><h4>Raka Pradana — Fotografer</h4><p>Sistem Booking Fotografer: pilih paket &amp; tanggal acara, terbit Bukti Booking resmi dengan DP 30% terhitung otomatis.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="07-bimbel-kursus.html"><img class="foto" src="img/07.jpg" alt="Pratinjau template Bimbel Kursus" loading="lazy"><div class="isi"><div class="jenis">Bimbel · Kursus</div><h4>Bimbel Cerdas Ceria</h4><p>Sistem Pendaftaran &amp; Trial Bimbel: formulir terbit jadi Bukti Pendaftaran lengkap dengan jadwal trial pilihan siswa.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="08-katalog-toko-wa.html"><img class="foto" src="img/08.jpg" alt="Pratinjau template Katalog Toko WA" loading="lazy"><div class="isi"><div class="jenis">Katalog Toko · Order WA</div><h4>Kirana Boutique</h4><p>Sistem katalog belanja: keranjang multi-produk menerbitkan Struk Pesanan resmi berisi rincian &amp; total belanja.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="09-produk-digital.html"><img class="foto" src="img/09.jpg" alt="Pratinjau template Produk Digital" loading="lazy"><div class="isi"><div class="jenis">Produk Digital · E-Course</div><h4>DesignMastery — Kelas Desain Online</h4><p>Sistem checkout e-course: terbit Invoice resmi + kode akses kelas yang tergenerate otomatis untuk pembeli.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="10-klinik.html"><img class="foto" src="img/10.jpg" alt="Pratinjau template Klinik" loading="lazy"><div class="isi"><div class="jenis">Klinik · Layanan Kesehatan</div><h4>Klinik Sehat Sentosa</h4><p>Sistem Booking Janji Klinik: pilih poli, dokter &amp; sesi praktik — terbit Kartu Booking dengan nomor antrian per poli.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="11-cv-online.html"><img class="foto" src="img/11.jpg" alt="Pratinjau template CV Online" loading="lazy"><div class="isi"><div class="jenis">CV Online · Profesional</div><h4>Dimas Prasetyo — Konsultan Operasional</h4><p>CV online + Sistem Permintaan Interview: perekrut mengisi formulir, terbit dokumen ringkasan permintaan resmi bernomor.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="12-personal-brand-coach.html"><img class="foto" src="img/12.jpg" alt="Pratinjau template Personal Brand Coach" loading="lazy"><div class="isi"><div class="jenis">Personal Brand · Coach</div><h4>Rangga Wijaya — Business Coach</h4><p>Sistem Booking Sesi Coaching: pilih program &amp; jadwal, terbit Konfirmasi Booking resmi bernomor untuk klien.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="13-toko-online.html"><img class="foto" src="img/13.jpg" alt="Pratinjau template Toko Online" loading="lazy"><div class="isi"><div class="jenis">Toko Online · Keranjang WA</div><h4>Rasa Nusantara — Snack &amp; Kopi Kemasan</h4><p>Toko online bersistem keranjang penuh: checkout menerbitkan Nota Pesanan resmi bernomor berisi rincian belanja.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="14-website-desa-masjid.html"><img class="foto" src="img/14.jpg" alt="Pratinjau template Website Desa Masjid" loading="lazy"><div class="isi"><div class="jenis">Website Desa · Masjid</div><h4>Desa Sukamaju &amp; Masjid Al-Ikhlas</h4><p>Sistem Layanan Surat Desa: warga mengajukan online, Surat Keterangan resmi bernomor surat langsung terbit siap cetak.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="15-undangan-digital.html"><img class="foto" src="img/15.jpg" alt="Pratinjau template Undangan Digital" loading="lazy"><div class="isi"><div class="jenis">Undangan Digital · Pernikahan</div><h4>Rizky &amp; Putri — Undangan Pernikahan</h4><p>Undangan digital + Sistem RSVP &amp; Buku Tamu: konfirmasi kehadiran tamu tersimpan, ucapan tampil otomatis di halaman.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="16-hero-3d-interaktif.html"><img class="foto" src="img/16.jpg" alt="Pratinjau template Premium 3D Hero Interaktif" loading="lazy"><div class="isi"><div class="jenis">Premium 3D · Hero Interaktif</div><h4>Nexa Creative Studio</h4><p>Landing page 3D interaktif + Sistem Project Brief: pengunjung mengisi brief, terbit dokumen brief proyek resmi bernomor.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="17-portofolio-3d-immersive.html"><img class="foto" src="img/17.jpg" alt="Pratinjau template Premium 3D Portofolio Immersive" loading="lazy"><div class="isi"><div class="jenis">Premium 3D · Portofolio Immersive</div><h4>Vega Ardana — 3D Artist</h4><p>Portofolio 3D immersive + Sistem Inquiry Karya: calon klien mengajukan komisi, terbit dokumen inquiry resmi bernomor.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="18-virtual-tour.html"><img class="foto" src="img/18.jpg" alt="Pratinjau template Premium 3D Virtual Tour" loading="lazy"><div class="isi"><div class="jenis">Premium 3D · Virtual Tour</div><h4>SMA Nusantara Unggul</h4><p>Virtual tour kampus 3D yang bisa dijelajahi + Sistem PPDB ringkas: formulir terbit jadi Bukti Pendaftaran resmi.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="19-katalog-produk-360.html"><img class="foto" src="img/19.jpg" alt="Pratinjau template Premium 3D Katalog Produk 360" loading="lazy"><div class="isi"><div class="jenis">Premium 3D · Katalog Produk 360°</div><h4>Arunika Shoes — Velocity Runner</h4><p>Katalog sepatu 360° interaktif + Sistem Order: varian, warna &amp; ukuran dipilih di penampil — terbit Dokumen Pesanan resmi.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="20-company-profile-3d.html"><img class="foto" src="img/20.jpg" alt="Pratinjau template Premium 3D Company Profile" loading="lazy"><div class="isi"><div class="jenis">Premium 3D · Company Profile</div><h4>INDATA — PT Inovasi Data Nusantara</h4><p>Company profile berlatar 3D + Sistem Permintaan Konsultasi: kebutuhan klien tercatat rapi dalam dokumen resmi bernomor.</p><div class="buka">Buka Template →</div></div></a>
-      <a class="kerja reveal" href="21-event-lari.html"><img class="foto" src="img/21.jpg" alt="Pratinjau template Event Lari" loading="lazy"><div class="isi"><div class="jenis">Event · Lari / Olahraga</div><h4>SOLO CITY RUN 2027</h4><p>Sistem Pendaftaran + E-Tiket + Panel Panitia: peserta daftar online, e-tiket bernomor registrasi &amp; BIB terbit otomatis, panitia mengelola data, rekap jersey &amp; ekspor CSV.</p><div class="buka">Buka Template →</div></div></a>
+      <a class="kerja reveal" href="01-sekolah-ppdb.html"><img class="foto" src="img/01.jpg" alt="Pratinjau template Sekolah PPDB" loading="lazy"><div class="isi"><div class="jenis">Sekolah, PPDB</div><h4>SD Cendekia Nusantara</h4><p>Sistem PPDB online sungguhan: formulir terbit jadi dokumen peserta, tersimpan di Area Panitia dengan rekap &amp; ubah status pendaftar.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="02-pesantren-tpq.html"><img class="foto" src="img/02.jpg" alt="Pratinjau template Pesantren TPQ" loading="lazy"><div class="isi"><div class="jenis">Pesantren, TPQ</div><h4>Pondok Pesantren Nurul Ilmi</h4><p>Sistem Pendaftaran Santri Baru: formulir lengkap terbit jadi formulir pendaftaran resmi bernomor — siap diunduh &amp; dikirim ke sekretariat.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="03-kuliner.html"><img class="foto" src="img/03.jpg" alt="Pratinjau template Kuliner" loading="lazy"><div class="isi"><div class="jenis">Kuliner, Rumah Makan</div><h4>Ayam Geprek Sambal Bakar</h4><p>Sistem pemesanan rumah makan: keranjang menu dengan level pedas &amp; checkout yang menerbitkan Nota Pesanan resmi bernomor.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="04-company-profile-jasa.html"><img class="foto" src="img/04.jpg" alt="Pratinjau template Company Profile Jasa" loading="lazy"><div class="isi"><div class="jenis">Company Profile, Jasa</div><h4>CV Bangun Karya</h4><p>Kalkulator Estimasi Renovasi interaktif + permintaan survei: pengunjung menghitung biaya, hasilnya terbit jadi dokumen estimasi resmi.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="05-landing-produk.html"><img class="foto" src="img/05.jpg" alt="Pratinjau template Landing Page Produk" loading="lazy"><div class="isi"><div class="jenis">Landing Page, 1 Produk</div><h4>Madu Hutan Sumbawa ASLI</h4><p>Sistem order satu produk: pilih paket &amp; pengiriman, terbit Invoice resmi bernomor dengan total terhitung otomatis.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="06-portofolio-personal.html"><img class="foto" src="img/06.jpg" alt="Pratinjau template Portofolio Personal" loading="lazy"><div class="isi"><div class="jenis">Portofolio Personal</div><h4>Raka Pradana — Fotografer</h4><p>Sistem Booking Fotografer: pilih paket &amp; tanggal acara, terbit Bukti Booking resmi dengan DP 30% terhitung otomatis.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="07-bimbel-kursus.html"><img class="foto" src="img/07.jpg" alt="Pratinjau template Bimbel Kursus" loading="lazy"><div class="isi"><div class="jenis">Bimbel, Kursus</div><h4>Bimbel Cerdas Ceria</h4><p>Sistem Pendaftaran &amp; Trial Bimbel: formulir terbit jadi Bukti Pendaftaran lengkap dengan jadwal trial pilihan siswa.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="08-katalog-toko-wa.html"><img class="foto" src="img/08.jpg" alt="Pratinjau template Katalog Toko WA" loading="lazy"><div class="isi"><div class="jenis">Katalog Toko, Order WA</div><h4>Kirana Boutique</h4><p>Sistem katalog belanja: keranjang multi-produk menerbitkan Struk Pesanan resmi berisi rincian &amp; total belanja.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="09-produk-digital.html"><img class="foto" src="img/09.jpg" alt="Pratinjau template Produk Digital" loading="lazy"><div class="isi"><div class="jenis">Produk Digital, E-Course</div><h4>DesignMastery — Kelas Desain Online</h4><p>Sistem checkout e-course: terbit Invoice resmi + kode akses kelas yang tergenerate otomatis untuk pembeli.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="10-klinik.html"><img class="foto" src="img/10.jpg" alt="Pratinjau template Klinik" loading="lazy"><div class="isi"><div class="jenis">Klinik, Layanan Kesehatan</div><h4>Klinik Sehat Sentosa</h4><p>Sistem Booking Janji Klinik: pilih poli, dokter &amp; sesi praktik — terbit Kartu Booking dengan nomor antrian per poli.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="11-cv-online.html"><img class="foto" src="img/11.jpg" alt="Pratinjau template CV Online" loading="lazy"><div class="isi"><div class="jenis">CV Online, Profesional</div><h4>Dimas Prasetyo — Konsultan Operasional</h4><p>CV online + Sistem Permintaan Interview: perekrut mengisi formulir, terbit dokumen ringkasan permintaan resmi bernomor.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="12-personal-brand-coach.html"><img class="foto" src="img/12.jpg" alt="Pratinjau template Personal Brand Coach" loading="lazy"><div class="isi"><div class="jenis">Personal Brand, Coach</div><h4>Rangga Wijaya — Business Coach</h4><p>Sistem Booking Sesi Coaching: pilih program &amp; jadwal, terbit Konfirmasi Booking resmi bernomor untuk klien.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="13-toko-online.html"><img class="foto" src="img/13.jpg" alt="Pratinjau template Toko Online" loading="lazy"><div class="isi"><div class="jenis">Toko Online, Keranjang WA</div><h4>Rasa Nusantara — Snack &amp; Kopi Kemasan</h4><p>Toko online bersistem keranjang penuh: checkout menerbitkan Nota Pesanan resmi bernomor berisi rincian belanja.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="14-website-desa-masjid.html"><img class="foto" src="img/14.jpg" alt="Pratinjau template Website Desa Masjid" loading="lazy"><div class="isi"><div class="jenis">Website Desa, Masjid</div><h4>Desa Sukamaju &amp; Masjid Al-Ikhlas</h4><p>Sistem Layanan Surat Desa: warga mengajukan online, Surat Keterangan resmi bernomor surat langsung terbit siap cetak.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="15-undangan-digital.html"><img class="foto" src="img/15.jpg" alt="Pratinjau template Undangan Digital" loading="lazy"><div class="isi"><div class="jenis">Undangan Digital, Pernikahan</div><h4>Rizky &amp; Putri — Undangan Pernikahan</h4><p>Undangan digital + Sistem RSVP &amp; Buku Tamu: konfirmasi kehadiran tamu tersimpan, ucapan tampil otomatis di halaman.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="16-hero-3d-interaktif.html"><img class="foto" src="img/16.jpg" alt="Pratinjau template Premium 3D Hero Interaktif" loading="lazy"><div class="isi"><div class="jenis">Premium 3D, Hero Interaktif</div><h4>Nexa Creative Studio</h4><p>Landing page 3D interaktif + Sistem Project Brief: pengunjung mengisi brief, terbit dokumen brief proyek resmi bernomor.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="17-portofolio-3d-immersive.html"><img class="foto" src="img/17.jpg" alt="Pratinjau template Premium 3D Portofolio Immersive" loading="lazy"><div class="isi"><div class="jenis">Premium 3D, Portofolio Immersive</div><h4>Vega Ardana — 3D Artist</h4><p>Portofolio 3D immersive + Sistem Inquiry Karya: calon klien mengajukan komisi, terbit dokumen inquiry resmi bernomor.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="18-virtual-tour.html"><img class="foto" src="img/18.jpg" alt="Pratinjau template Premium 3D Virtual Tour" loading="lazy"><div class="isi"><div class="jenis">Premium 3D, Virtual Tour</div><h4>SMA Nusantara Unggul</h4><p>Virtual tour kampus 3D yang bisa dijelajahi + Sistem PPDB ringkas: formulir terbit jadi Bukti Pendaftaran resmi.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="19-katalog-produk-360.html"><img class="foto" src="img/19.jpg" alt="Pratinjau template Premium 3D Katalog Produk 360" loading="lazy"><div class="isi"><div class="jenis">Premium 3D, Katalog Produk 360°</div><h4>Arunika Shoes — Velocity Runner</h4><p>Katalog sepatu 360° interaktif + Sistem Order: varian, warna &amp; ukuran dipilih di penampil — terbit Dokumen Pesanan resmi.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="20-company-profile-3d.html"><img class="foto" src="img/20.jpg" alt="Pratinjau template Premium 3D Company Profile" loading="lazy"><div class="isi"><div class="jenis">Premium 3D, Company Profile</div><h4>INDATA — PT Inovasi Data Nusantara</h4><p>Company profile berlatar 3D + Sistem Permintaan Konsultasi: kebutuhan klien tercatat rapi dalam dokumen resmi bernomor.</p><div class="buka">Buka template</div></div></a>
+      <a class="kerja reveal" href="21-event-lari.html"><img class="foto" src="img/21.jpg" alt="Pratinjau template Event Lari" loading="lazy"><div class="isi"><div class="jenis">Event, Lari / Olahraga</div><h4>SOLO CITY RUN 2027</h4><p>Sistem Pendaftaran + E-Tiket + Panel Panitia: peserta daftar online, e-tiket bernomor registrasi &amp; BIB terbit otomatis, panitia mengelola data, rekap jersey &amp; ekspor CSV.</p><div class="buka">Buka template</div></div></a>
     </div>
   </div>
 </section>
@@ -1198,23 +1247,38 @@ formChat.addEventListener("submit", function(e){
 </script>
 
 <script>
-/* BW_KATALOG_V2 · filter + cari hidup, sorot cahaya meluncur, lightbox pratinjau.
-   Hanya menyentuh seksi #katalog. Tautan template & gambar tidak diubah. */
+/* BW_KATALOG_V3 · redesain katalog: filter + cari hidup, tab bergaris gradasi, sorot meluncur,
+   lightbox belah + navigasi, progres scroll, reveal berjenjang. Hanya menyentuh seksi #katalog. */
 (function(){
   var seksi=document.getElementById('katalog'); if(!seksi) return;
   var grid=seksi.querySelector('.porto');
   var kartu=[].slice.call(grid.querySelectorAll('a.kerja'));
+  var kurangiGerak=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var KAT={'01':'sekolah','02':'sekolah','07':'sekolah','10':'sekolah','14':'sekolah','18':'sekolah 3d',
            '03':'bisnis','04':'bisnis','05':'bisnis','08':'bisnis','09':'bisnis','13':'bisnis','19':'bisnis 3d','20':'bisnis 3d',
            '06':'personal','11':'personal','12':'personal','15':'personal','16':'personal 3d','17':'personal 3d',
            '21':'event'};
-  kartu.forEach(function(k){
+  kartu.forEach(function(k,i){
     var no=(k.getAttribute('href')||'').slice(0,2);
     k.dataset.kat=KAT[no]||'';
-    var j=k.querySelector('.jenis'); if(j) j.textContent=j.textContent.replace(/\s*·\s*/g,', ');
-    var b=k.querySelector('.buka'); if(b) b.textContent='Buka template';
+    k.style.setProperty('--d',(i%3)*80);
+    var tanda=document.createElement('span'); tanda.className='bw-kat-no'; tanda.textContent=no;
+    tanda.setAttribute('aria-hidden','true'); k.appendChild(tanda);
+    var intip=document.createElement('span'); intip.className='bw-kat-intip';
+    intip.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>Pratinjau';
+    intip.setAttribute('aria-hidden','true'); k.appendChild(intip);
+    var b=k.querySelector('.buka');
+    if(b) b.innerHTML='<span class="bw-kat-buka-teks">Buka template</span>'
+      +'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
     k.dataset.cari=k.textContent.toLowerCase();
   });
+  /* Reveal berjenjang katalog: picu lebih awal dari observer umum halaman */
+  if('IntersectionObserver' in window){
+    var ioKat=new IntersectionObserver(function(es){ es.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('tampil'); ioKat.unobserve(en.target); }
+    }); },{threshold:.05,rootMargin:'0px 0px 90px 0px'});
+    kartu.forEach(function(k){ ioKat.observe(k); });
+  } else { kartu.forEach(function(k){ k.classList.add('tampil'); }); }
   var kosong=document.createElement('div');
   kosong.className='bw-kat-kosong';
   kosong.innerHTML='Tidak ada contoh yang cocok dengan pencarian itu.<button type="button">Tampilkan semua</button>';
@@ -1222,11 +1286,18 @@ formChat.addEventListener("submit", function(e){
 
   var input=document.getElementById('bwKatCari');
   var chips=[].slice.call(seksi.querySelectorAll('.bw-chip'));
+  var garis=seksi.querySelector('.bw-chip-garis');
   var hitung=document.getElementById('bwKatHitung');
   var katAktif='semua', tampilKini=21, timerAngka=null;
+  function pindahGaris(){
+    var aktif=seksi.querySelector('.bw-chip.aktif'); if(!aktif||!garis) return;
+    garis.style.width=aktif.offsetWidth+'px';
+    garis.style.transform='translateX('+aktif.offsetLeft+'px)';
+  }
   function gulirAngka(tujuan){
     var dari=tampilKini, mulai=null;
     if(timerAngka) cancelAnimationFrame(timerAngka);
+    if(kurangiGerak){ hitung.textContent=tujuan; tampilKini=tujuan; return; }
     function langkah(t){
       if(!mulai) mulai=t;
       var p=Math.min(1,(t-mulai)/450), e=1-Math.pow(1-p,3);
@@ -1235,29 +1306,54 @@ formChat.addEventListener("submit", function(e){
     }
     timerAngka=requestAnimationFrame(langkah);
   }
-  function saring(){
-    var q=(input.value||'').trim().toLowerCase(), n=0;
+  function saring(animasi){
+    var q=(input.value||'').trim().toLowerCase(), n=0, terlihat=[];
     kartu.forEach(function(k){
       var cocok=(katAktif==='semua'||(' '+k.dataset.kat+' ').indexOf(' '+katAktif+' ')>-1)
                 &&(!q||k.dataset.cari.indexOf(q)>-1);
       k.classList.toggle('bw-sembunyi',!cocok);
-      if(cocok){ n++; k.classList.add('tampil'); }
+      if(cocok){ n++; k.classList.add('tampil'); terlihat.push(k); }
     });
     kosong.style.display=n?'none':'block';
     gulirAngka(n);
     sembunyiSorot();
+    if(animasi&&!kurangiGerak&&terlihat.length){
+      terlihat.forEach(function(k,i){
+        k.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],
+          {duration:480,delay:Math.min(i,11)*38,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'});
+      });
+    }
   }
   var tunda=null;
-  input.addEventListener('input',function(){ clearTimeout(tunda); tunda=setTimeout(saring,120); });
+  input.addEventListener('input',function(){ clearTimeout(tunda); tunda=setTimeout(function(){saring(true);},120); });
   chips.forEach(function(c){ c.addEventListener('click',function(){
     chips.forEach(function(x){ x.classList.remove('aktif'); });
-    c.classList.add('aktif'); katAktif=c.dataset.kat; saring();
+    c.classList.add('aktif'); katAktif=c.dataset.kat; pindahGaris(); saring(true);
   });});
   kosong.querySelector('button').addEventListener('click',function(){
     input.value=''; katAktif='semua';
     chips.forEach(function(x){ x.classList.toggle('aktif',x.dataset.kat==='semua'); });
-    saring();
+    pindahGaris(); saring(true);
   });
+  window.addEventListener('resize',pindahGaris);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(pindahGaris);
+  pindahGaris();
+
+  /* Bilah lengket: bayangan saat menempel + garis progres membaca katalog */
+  var bar=seksi.querySelector('.bw-kat-bar');
+  var progres=document.getElementById('bwKatProgres');
+  var ticking=false;
+  function saatScroll(){
+    ticking=false;
+    var r=seksi.getBoundingClientRect(), vh=window.innerHeight||1;
+    var jalan=Math.min(1,Math.max(0,(vh*0.35-r.top)/Math.max(1,r.height-vh*0.65)));
+    if(progres) progres.style.transform='scaleX('+jalan+')';
+    if(bar) bar.classList.toggle('nempel',bar.getBoundingClientRect().top<=(window.innerWidth<=820?73:87));
+  }
+  window.addEventListener('scroll',function(){
+    if(!ticking){ ticking=true; requestAnimationFrame(saatScroll); }
+  },{passive:true});
+  saatScroll();
 
   /* Sorot cahaya meluncur mengikuti kartu aktif */
   var sorot=document.createElement('div'); sorot.className='bw-kat-sorot'; sorot.setAttribute('aria-hidden','true');
@@ -1275,7 +1371,7 @@ formChat.addEventListener("submit", function(e){
   });
   grid.addEventListener('mouseleave',sembunyiSorot);
 
-  /* Lightbox pratinjau: klik gambar saja; klik lain membuka template seperti biasa */
+  /* Lightbox pratinjau belah + navigasi antar contoh yang tampil */
   var lb=document.createElement('div');
   lb.className='bw-lightbox'; lb.setAttribute('role','dialog'); lb.setAttribute('aria-modal','true');
   lb.innerHTML='<button type="button" class="bw-lb-tutup" aria-label="Tutup pratinjau">✕</button>'
@@ -1283,13 +1379,21 @@ formChat.addEventListener("submit", function(e){
     +'<div class="bw-lb-jenis"></div><h3></h3><p></p>'
     +'<div class="bw-lb-aksi"><a class="bw-lb-buka">Buka template</a>'
     +'<a class="bw-lb-wa" target="_blank" rel="noopener">Tanya via WhatsApp</a></div>'
-    +'</div></div>';
+    +'<div class="bw-lb-nav"><button type="button" class="bw-lb-sblm" aria-label="Contoh sebelumnya">'
+    +'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button>'
+    +'<span class="bw-lb-pos"></span>'
+    +'<button type="button" class="bw-lb-brikut" aria-label="Contoh berikutnya">'
+    +'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>'
+    +'</div></div></div>';
   document.body.appendChild(lb);
   var lbImg=lb.querySelector('img'), lbJenis=lb.querySelector('.bw-lb-jenis'),
       lbJudul=lb.querySelector('h3'), lbDesc=lb.querySelector('p'),
       lbBuka=lb.querySelector('.bw-lb-buka'), lbWa=lb.querySelector('.bw-lb-wa'),
-      lbTutup=lb.querySelector('.bw-lb-tutup'), fokusSebelum=null;
-  function bukaLb(k){
+      lbTutup=lb.querySelector('.bw-lb-tutup'), lbPos=lb.querySelector('.bw-lb-pos'),
+      fokusSebelum=null, kini=null;
+  function daftarTampil(){ return kartu.filter(function(k){ return !k.classList.contains('bw-sembunyi'); }); }
+  function isiLb(k){
+    kini=k;
     var img=k.querySelector('img.foto');
     lbImg.src=img.getAttribute('src'); lbImg.alt=img.alt||'';
     lbJenis.textContent=k.querySelector('.jenis').textContent;
@@ -1298,19 +1402,33 @@ formChat.addEventListener("submit", function(e){
     lbBuka.href=k.getAttribute('href');
     lbWa.href='https://wa.me/6283840002399?text='+encodeURIComponent(
       'Halo Blackwins Studio, saya lihat contoh "'+lbJudul.textContent+'" di katalog. Saya mau website seperti itu untuk usaha saya.');
-    fokusSebelum=document.activeElement;
-    lb.classList.add('buka'); lbTutup.focus();
+    var d=daftarTampil();
+    lbPos.textContent=(d.indexOf(k)+1)+' dari '+d.length+' contoh';
   }
+  function bukaLb(k){ fokusSebelum=document.activeElement; isiLb(k); lb.classList.add('buka'); lbTutup.focus(); }
   function tutupLb(){ lb.classList.remove('buka'); if(fokusSebelum) fokusSebelum.focus(); }
+  function geserLb(arah){
+    var d=daftarTampil(); if(!d.length) return;
+    var i=(d.indexOf(kini)+arah+d.length)%d.length;
+    isiLb(d[i]);
+    if(!kurangiGerak) lb.querySelector('.bw-lb-kotak').animate(
+      [{opacity:.35,transform:'translateX('+(arah*14)+'px)'},{opacity:1,transform:'none'}],
+      {duration:320,easing:'cubic-bezier(.22,1,.36,1)'});
+  }
   kartu.forEach(function(k){
     var img=k.querySelector('img.foto');
     img.title='Klik untuk pratinjau besar';
     img.addEventListener('click',function(ev){ ev.preventDefault(); bukaLb(k); });
   });
   lbTutup.addEventListener('click',tutupLb);
+  lb.querySelector('.bw-lb-sblm').addEventListener('click',function(){ geserLb(-1); });
+  lb.querySelector('.bw-lb-brikut').addEventListener('click',function(){ geserLb(1); });
   lb.addEventListener('click',function(ev){ if(ev.target===lb) tutupLb(); });
   document.addEventListener('keydown',function(ev){
-    if(ev.key==='Escape'&&lb.classList.contains('buka')) tutupLb();
+    if(!lb.classList.contains('buka')) return;
+    if(ev.key==='Escape') tutupLb();
+    else if(ev.key==='ArrowRight') geserLb(1);
+    else if(ev.key==='ArrowLeft') geserLb(-1);
   });
 })();
 </script>
