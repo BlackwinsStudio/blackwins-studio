@@ -221,7 +221,7 @@ body.bw-open .bw-fab,body.bw-open .wa-float{display:none}
 .bw-chip.aktif{background:var(--grad);border-color:transparent;color:#fff}
 .bw-kat-status{margin-top:14px;font-size:13.5px;color:var(--abu)}
 .bw-kat-status #bwKatHitung{color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
-#katalog .porto{position:relative;gap:14px}
+#katalog .porto{position:relative;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));justify-content:start}
 #katalog .kerja{border-radius:14px;transition:border-color .3s}
 #katalog .kerja:hover{transform:none;border-color:var(--garis)}
 #katalog .kerja img.foto{cursor:zoom-in}
@@ -669,7 +669,7 @@ function paketByNama(n){ for(var i=0;i<PAKET.length;i++) if(PAKET[i].n===n) retu
 function dpVal(p){ return Math.round(p.h/2); }
 function dpTeks(p){ return p.h>0 ? rp(dpVal(p)) : "—"; }
 
-/* ---------- BASIS PENGETAHUAN: 20 TEMPLATE + SISTEMNYA ---------- */
+/* ---------- BASIS PENGETAHUAN: 21 TEMPLATE + SISTEMNYA ---------- */
 var TPL=[
  {f:"01-sekolah-ppdb.html",n:"Sekolah PPDB — SD Cendekia Nusantara",sis:"PPDB online ala sistem sungguhan: formulir diisi → dokumen data peserta langsung terbit & bisa diunduh, plus Area Panitia untuk merekap dan mengubah status pendaftar",pak:"Website Sekolah"},
  {f:"02-pesantren-tpq.html",n:"Pesantren & TPQ — Pondok Pesantren Nurul Ilmi",sis:"formulir pendaftaran santri baru online untuk program Tahfidz, Kitab Kuning & TPQ, terkirim ke WhatsApp sekretariat",pak:"Website Sekolah"},
@@ -765,7 +765,7 @@ function contohChips(){ return [
   {t:"🎯 Rekomendasi untuk Usahaku", run:mintaUsaha}
 ];}
 function katalogAdminChips(){ return [
-  {t:"🗂 Lihat Katalog 20 Template", href:"#katalog"},
+  {t:"🗂 Lihat Katalog 21 Template", href:"#katalog"},
   {t:"👤 Chat Admin (Manusia)", run:jawabAdmin},
   {t:"🏠 Menu Utama", run:menuReply}
 ];}
@@ -802,7 +802,7 @@ function jawabCaraOrder(){
   [{t:"📄 Buat Surat Pesanan Sekarang", run:function(){ startOrder({}); }},{t:"💰 Lihat Paket & Harga", run:jawabPaketList},{t:"👤 Chat Admin (Manusia)", run:jawabAdmin}]);
 }
 function jawabKatalog(){
-  botReply("Kami punya <b>20 contoh website</b> yang bisa dibuka & dicoba langsung — semuanya website sungguhan lengkap dengan sistemnya (PPDB, keranjang + nota, surat desa otomatis, nomor antrian klinik, RSVP undangan, sampai katalog produk 360°).<br>Silakan lihat-lihat:",
+  botReply("Kami punya <b>21 contoh website</b> yang bisa dibuka & dicoba langsung — semuanya website sungguhan lengkap dengan sistemnya (PPDB, keranjang + nota, surat desa otomatis, nomor antrian klinik, RSVP undangan, sampai katalog produk 360°).<br>Silakan lihat-lihat:",
   [{t:"🗂 Buka Bagian Katalog", href:"#katalog"},
    {t:"🏫 Template Sekolah PPDB", href:"01-sekolah-ppdb.html"},
    {t:"🏥 Template Klinik + Antrian", href:"10-klinik.html"},
@@ -871,8 +871,8 @@ function jawabLokasi(){
   [{t:"🏠 Menu Utama", run:menuReply}]);
 }
 function jawabNyata(){
-  botReply("Bukan mockup — ini produk sungguhan yang sudah kami bangun & dipakai:<br>• <b>GA Flavfour</b> — sistem manajemen operasional 3 outlet ayam goreng (aset, pengajuan, petty cash, laporan), dipakai harian.<br>• <b>Aplikasi HRD Perusahaan</b> — 9 modul: karyawan, absensi GPS, cuti, payroll, rekrutmen.<br>• <b>POS Ritel</b> — kasir toko dengan stok & rekap penjualan.<br>• <b>Ceritera 3D & Kantor Virtual 3D</b> — website 3D interaktif yang live.<br>• <b>FINARA</b> — landing page jasa keuangan.<br>Plus 20 template contoh di katalog yang semuanya bisa kamu coba langsung.",
-  [{t:"👀 Lihat 20 Contoh Website", run:jawabKatalog},{t:"🏠 Menu Utama", run:menuReply}]);
+  botReply("Bukan mockup — ini produk sungguhan yang sudah kami bangun & dipakai:<br>• <b>GA Flavfour</b> — sistem manajemen operasional 3 outlet ayam goreng (aset, pengajuan, petty cash, laporan), dipakai harian.<br>• <b>Aplikasi HRD Perusahaan</b> — 9 modul: karyawan, absensi GPS, cuti, payroll, rekrutmen.<br>• <b>POS Ritel</b> — kasir toko dengan stok & rekap penjualan.<br>• <b>Ceritera 3D & Kantor Virtual 3D</b> — website 3D interaktif yang live.<br>• <b>FINARA</b> — landing page jasa keuangan.<br>Plus 21 template contoh di katalog yang semuanya bisa kamu coba langsung.",
+  [{t:"👀 Lihat 21 Contoh Website", run:jawabKatalog},{t:"🏠 Menu Utama", run:menuReply}]);
 }
 function jawabKonsul(){
   botReply("Konsultasi di Blackwins Studio itu <b>GRATIS</b> dan tanpa komitmen. Ceritakan kebutuhanmu — di sini bersamaku, atau langsung ke admin manusia via WhatsApp. Setelah jelas, baru harga final dikunci bersama.",
@@ -885,7 +885,7 @@ function jawabMakasih(){
   botReply("Sama-sama! Senang bisa membantu. 😊 Kalau nanti butuh apa-apa lagi — tanya harga, lihat contoh, atau buat Surat Pesanan — aku ada di sini. Sukses terus untuk usahamu!", menuChips());
 }
 function jawabKemampuan(){
-  botReply("Aku <b>Asisten Blackwins</b>, asisten virtual di website Blackwins Studio. Kemampuanku:<br>• Menjawab soal <b>paket, harga & DP 50%</b><br>• <b>Merekomendasikan</b> template + paket sesuai jenis usahamu<br>• Menjelaskan <b>20 contoh website & sistemnya</b> (PPDB, antrian klinik, surat desa otomatis, keranjang belanja, RSVP undangan, dll.)<br>• Menjawab FAQ: lama pengerjaan, revisi, domain & hosting, pembayaran<br>• <b>Membuatkan Surat Pesanan</b> resmi sampai terbit di halaman ini<br><br>Di luar itu, aku akan arahkan kamu ke admin manusia — aku tidak akan mengarang jawaban.", menuChips());
+  botReply("Aku <b>Asisten Blackwins</b>, asisten virtual di website Blackwins Studio. Kemampuanku:<br>• Menjawab soal <b>paket, harga & DP 50%</b><br>• <b>Merekomendasikan</b> template + paket sesuai jenis usahamu<br>• Menjelaskan <b>21 contoh website & sistemnya</b> (PPDB, antrian klinik, surat desa otomatis, keranjang belanja, RSVP undangan, dll.)<br>• Menjawab FAQ: lama pengerjaan, revisi, domain & hosting, pembayaran<br>• <b>Membuatkan Surat Pesanan</b> resmi sampai terbit di halaman ini<br><br>Di luar itu, aku akan arahkan kamu ke admin manusia — aku tidak akan mengarang jawaban.", menuChips());
 }
 function jawabPenutup(){
   botReply("Siap, sampai jumpa! 👋 Kalau berubah pikiran atau ada yang mau ditanyakan lagi, ketuk tombol ini kapan saja — atau langsung ke WhatsApp admin. Semoga usahamu makin lancar!",
@@ -1155,7 +1155,7 @@ function prosesTeks(teks){
     S.mode="bebas";
     var m=cariMaksud(teks);
     if(m) m.f();
-    else botReply("Untuk kebutuhan seperti itu, paling aman dibahas langsung supaya spesifikasinya tidak salah. Kamu bisa lihat dulu 20 contoh website kami, atau chat admin manusia — gratis kok. 😊", katalogAdminChips());
+    else botReply("Untuk kebutuhan seperti itu, paling aman dibahas langsung supaya spesifikasinya tidak salah. Kamu bisa lihat dulu 21 contoh website kami, atau chat admin manusia — gratis kok. 😊", katalogAdminChips());
     return true;
   }
   if(S.mode==="rek_usaha"||S.mode==="rek_butuh"){ S.mode="bebas"; return false; }
@@ -1179,7 +1179,7 @@ function bukaPanel(){
   var dot=fab.querySelector(".bw-dot"); if(dot) dot.style.display="none";
   if(!sambutan){
     sambutan=true;
-    botReply("Halo, selamat datang di <b>Blackwins Studio</b>! 👋<br>Aku <b>Asisten Blackwins</b>, asisten virtual di sini. Aku bisa bantu:<br>• Lihat <b>paket & harga</b> jasa website<br>• <b>Rekomendasi</b> website sesuai jenis usahamu<br>• Jelaskan <b>20 contoh website & sistemnya</b><br>• <b>Buatkan Surat Pesanan</b> resmi sampai terbit<br><br>Mau mulai dari mana?", menuChips(), 400);
+    botReply("Halo, selamat datang di <b>Blackwins Studio</b>! 👋<br>Aku <b>Asisten Blackwins</b>, asisten virtual di sini. Aku bisa bantu:<br>• Lihat <b>paket & harga</b> jasa website<br>• <b>Rekomendasi</b> website sesuai jenis usahamu<br>• Jelaskan <b>21 contoh website & sistemnya</b><br>• <b>Buatkan Surat Pesanan</b> resmi sampai terbit<br><br>Mau mulai dari mana?", menuChips(), 400);
   }
   setTimeout(function(){ try{ input.focus({preventScroll:true}); }catch(e){} }, 90);
 }
