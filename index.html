@@ -200,6 +200,14 @@ body.bw-open .bw-fab,body.bw-open .wa-float{display:none}
 .bw-chips:empty{display:none}
 .bw-chip{display:inline-flex;align-items:center;padding:8px 13px;border-radius:999px;border:1px solid rgba(24,209,254,.45);background:rgba(12,133,252,.10);color:#DFF6FF;font-family:inherit;font-size:12.8px;font-weight:600;cursor:pointer;transition:.2s;text-decoration:none}
 .bw-chip:hover{background:rgba(12,133,252,.25);border-color:var(--cyan)}
+.bw-chip.bw-chip-demo{background:var(--grad);background-size:180% 100%;border-color:transparent;color:#fff;font-weight:700;box-shadow:0 6px 18px rgba(136,27,252,.35)}
+.bw-chip.bw-chip-demo:hover{background:var(--grad);background-size:180% 100%;background-position:90% 0;border-color:transparent}
+.bw-demo-row{padding:11px 13px 0;border-top:1px solid var(--garis);background:#0B0B14;flex:none}
+.bw-demo-btn{display:flex;align-items:center;justify-content:center;width:100%;padding:12px 16px;border-radius:999px;background:var(--grad);background-size:180% 100%;color:#fff;font-family:inherit;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 8px 24px rgba(136,27,252,.35);transition:.25s}
+.bw-demo-btn:hover{background-position:90% 0;transform:translateY(-1px)}
+.bw-demo-btn:focus-visible,.bw-chip.bw-chip-demo:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.bw-demo-row + .bw-inputrow{border-top:none}
+@media (prefers-reduced-motion:reduce){.bw-demo-btn,.bw-chip.bw-chip-demo{transition:none}}
 .bw-inputrow{display:flex;gap:9px;padding:12px 13px;border-top:1px solid var(--garis);background:#0B0B14}
 .bw-inputrow input{flex:1;background:#07070D;border:1px solid var(--garis);border-radius:999px;padding:11px 16px;color:#fff;font-family:inherit;font-size:14px;min-width:0}
 .bw-inputrow input:focus{outline:none;border-color:var(--biru)}
@@ -571,6 +579,7 @@ body.bw-open .bw-fab,body.bw-open .wa-float{display:none}
   </div>
   <div class="bw-msgs" id="bwMsgs"></div>
   <div class="bw-chips" id="bwChips"></div>
+  <div class="bw-demo-row"><a class="bw-demo-btn" href="https://blackwins-meja-agen.sayyidhusna17.workers.dev/buat-demo" target="_blank" rel="noopener">Buatkan Demo Sekarang</a></div>
   <form class="bw-inputrow" id="bwForm">
     <input id="bwInput" type="text" placeholder="Ketik pertanyaanmu di sini…" autocomplete="off" aria-label="Ketik pesan">
     <button type="submit" aria-label="Kirim pesan">➤</button>
@@ -792,7 +801,7 @@ function setChips(list){
     if(c.href){ el=document.createElement("a"); el.href=c.href; el.target=c.target||(c.href.charAt(0)==="#"?"_self":"_blank"); el.rel="noopener";
       if(c.href.charAt(0)==="#") el.addEventListener("click",function(){ setTimeout(tutupPanel,60); });
     } else { el=document.createElement("button"); el.type="button"; el.setAttribute("data-i",i); }
-    el.className="bw-chip"; el.textContent=c.t; chipsBox.appendChild(el);
+    el.className="bw-chip"+(c.cls?" "+c.cls:""); el.textContent=c.t; chipsBox.appendChild(el);
   });
   chipsBox.querySelectorAll("button.bw-chip").forEach(function(b){
     b.addEventListener("click",function(){ var c=chipList[+b.getAttribute("data-i")]; if(!c) return; if(c.echo!==false) addUser(c.t); if(c.run) c.run(); });
@@ -1138,6 +1147,8 @@ function sebutPaket(txt){
    endpoint Otak Asisten v2 di Meja Agen. Bila API gagal/timeout
    (>25 detik), otomatis jatuh kembali ke prosesBebas() lokal lama. */
 var BW_API_CHAT="https://blackwins-meja-agen.sayyidhusna17.workers.dev/api/chat";
+var BW_URL_DEMO="https://blackwins-meja-agen.sayyidhusna17.workers.dev/buat-demo";
+function chipDemo(){ return {t:"Buatkan Demo Sekarang", href:BW_URL_DEMO, target:"_blank", cls:"bw-chip-demo"}; }
 var riwayatAI=[];
 function renderTeksAI(t){
   var h=esc(t);
@@ -1166,7 +1177,7 @@ function kirimChatAI(teks){
       riwayatAI.push({role:"model", text:d.balasan});
       if(riwayatAI.length>20) riwayatAI=riwayatAI.slice(-20);
       addBot(renderTeksAI(d.balasan));
-      setChips(menuChips());
+      setChips(/demo/i.test(d.balasan) ? [chipDemo()].concat(menuChips()) : menuChips());
     }).catch(gagal);
   }catch(e){ gagal(); }
 }
