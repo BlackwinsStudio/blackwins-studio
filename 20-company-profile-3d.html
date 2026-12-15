@@ -419,7 +419,7 @@ body{background:#fff}
 </div></footer>
 <a class="wa-float" href="#" data-wa="Halo INDATA, saya ingin bertanya lebih lanjut." title="Chat WhatsApp" aria-label="Chat WhatsApp"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 
-<script src=" https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js "></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js" integrity="sha512-/WaZCC76Yn6MLEoK6b9np9yiLBet/RngBS33X1P0SHuag6j2E0e5rT7jbA2CvXCydN6+FkDYNx8FBM+vkzsthw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script>
 const WA_NUMBER = "6283840002399";
 function waLink(pesan){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(pesan); }
@@ -442,6 +442,11 @@ document.querySelectorAll(".tanya button").forEach(function(b){
 function boot3D(id, setup){
   var cv = document.getElementById(id);
   function gagal(){ if(cv && cv.parentElement) cv.parentElement.classList.add("no3d"); }
+  if(cv && typeof THREE === "undefined" && document.readyState === "loading"){
+    /* Three.js dimuat defer: tunggu DOMContentLoaded (script defer jalan sebelumnya). */
+    document.addEventListener("DOMContentLoaded", function(){ boot3D(id, setup); }, {once:true});
+    return;
+  }
   if(!cv || typeof THREE === "undefined"){ gagal(); return; }
   var renderer;
   try{ renderer = new THREE.WebGLRenderer({canvas: cv, antialias: true, alpha: true}); }
