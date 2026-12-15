@@ -1,4 +1,20 @@
 <!DOCTYPE html>
+<!--
+  Ikon antarmuka: Lucide (lucide.dev) — lisensi ISC.
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  Sebagian ikon Lucide turunan Feather Icons (MIT, Copyright (c) 2013-2023
+  Cole Bemis). Logo WhatsApp: Simple Icons (CC0 untuk file gambar; merek
+  dagang tetap milik pemiliknya), hanya dipakai pada tautan WhatsApp.
+-->
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -118,7 +134,7 @@ table.jadwal th{background:var(--grad);color:#fff;font-size:14px}
 table.jadwal tr:last-child td{border-bottom:none}
 .check{list-style:none;display:grid;gap:11px;font-size:15px}
 .check li{display:flex;gap:11px;align-items:flex-start}
-.check li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
+.check li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
 footer{border-top:1px solid var(--garis);padding:52px 0 38px;background:var(--altbg);text-align:center}
 footer .nama{font-weight:800;font-size:19px;margin-bottom:7px}
 footer p{color:var(--abu);font-size:13.5px;line-height:1.75;max-width:560px;margin:0 auto}
@@ -161,19 +177,43 @@ body *{visibility:hidden}
 .no-print{display:none !important}
 }
 </style>
+<style id="ikon-lucide">
+/* Standar ikon Lucide (ISC) + logo WhatsApp Simple Icons (CC0) — sprite inline, nol request */
+.ic{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-wa{fill:currentColor;stroke:none}
+.ic-star{fill:currentColor;stroke:none;width:15px;height:15px;vertical-align:-.1em}
+.lk{color:#fff}.lk .ic{width:23px;height:23px}
+.ikon{color:#fff}.ikon .ic{width:27px;height:27px}
+.dok-logo,.kop-logo{color:#fff}.dok-logo .ic,.kop-logo .ic{width:30px;height:30px}
+.wa-float{color:#fff}.wa-float .ic{width:29px;height:29px}
+.btn .ic{width:18px;height:18px}
+.badge .ic{width:16px;height:16px}
+.bintang{display:flex;gap:2px}
+.ava{font-size:16px;font-weight:800;letter-spacing:.5px}
+.cadangan{color:var(--c1)}.cadangan .ic{width:104px;height:104px;stroke-width:1.4}
+.chip3d .ic{width:15px;height:15px}
+.kf-ikon .ic{width:44px;height:44px}
+.s-orn .ic{width:40px;height:40px}
+.panah .ic{width:18px;height:18px;display:block}
+.dot-status{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22C55E;flex:none}
+.check li::before{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}.wa-float{animation:none}}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-baby" viewBox="0 0 24 24"><path d="M9 12h.01" /><path d="M15 12h.01" /><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></symbol><symbol id="i-credit-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2" /><line x1="2" x2="22" y1="10" y2="10" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></symbol><symbol id="i-droplets" viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z" /><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></symbol><symbol id="i-hospital" viewBox="0 0 24 24"><path d="M12 6v4" /><path d="M14 14h-4" /><path d="M14 18h-4" /><path d="M14 8h-4" /><path d="M18 12h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" /><path d="M18 22V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v18" /></symbol><symbol id="i-pill" viewBox="0 0 24 24"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z" /><path d="m8.5 8.5 7 7" /></symbol><symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" /><path d="M8.12 8.12 12 12" /><path d="M20 4 8.12 15.88" /><circle cx="6" cy="18" r="3" /><path d="M14.8 14.8 20 20" /></symbol><symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M8 14s1.5 2 4 2 4-2 4-2" /><line x1="9" x2="9.01" y1="9" y2="9" /><line x1="15" x2="15.01" y1="9" y2="9" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol><symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M11 2v2" /><path d="M5 2v2" /><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" /><path d="M8 15a6 6 0 0 0 12 0v-3" /><circle cx="20" cy="10" r="2" /></symbol><symbol id="i-test-tube" viewBox="0 0 24 24"><path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2" /><path d="M8.5 2h7" /><path d="M14.5 16h-5" /></symbol><symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /><path d="M13 5v2" /><path d="M13 17v2" /><path d="M13 11v2" /></symbol><symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></defs></svg>
 <header><div class="wrap nav">
-<a class="logo" href="#"><span class="lk">🏥</span><span>Klinik Sehat Sentosa<small>KLINIK PRATAMA · UMUM · GIGI · KIA</small></span></a>
+<a class="logo" href="#"><span class="lk"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-hospital"/></svg></span><span>Klinik Sehat Sentosa<small>KLINIK PRATAMA · UMUM · GIGI · KIA</small></span></a>
 <nav class="menu"><a href="#layanan">Layanan</a><a href="#jadwal">Jadwal Dokter</a><a href="#keunggulan">Keunggulan</a><a href="#booking">Booking</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-wa" href="#" data-wa="Halo Admin Klinik Sehat Sentosa, saya ingin booking janji periksa.">Booking Janji</a>
+<a class="btn btn-wa" href="#" data-wa="Halo Admin Klinik Sehat Sentosa, saya ingin booking janji periksa."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Booking Janji</a>
 </div></header>
 <div class="hero">
 <div class="dekor" style="width:420px;height:420px;background:#0E7C86;top:-140px;right:-100px;opacity:.28"></div>
 <div class="dekor" style="width:300px;height:300px;background:#2BB3A3;bottom:-120px;left:-80px;opacity:.28"></div>
 <div class="wrap split">
 <div>
-<span class="badge">🟢 <b>Buka Setiap Hari</b> 07.00–21.00 WIB · Melayani BPJS &amp; Umum</span>
+<span class="badge"><span class="dot-status" aria-hidden="true"></span> <b>Buka Setiap Hari</b> 07.00–21.00 WIB · Melayani BPJS &amp; Umum</span>
 <h1>Berobat Nyaman, Dokter Ramah, <span class="grad-text">Antre Tanpa Drama</span></h1>
 <p class="lead">Klinik Sehat Sentosa melayani poli umum, gigi, dan kesehatan ibu-anak dengan sistem booking WhatsApp — datang sesuai jam janji, langsung masuk ruang periksa. Harga transparan, obat tersedia di apotek internal.</p>
 <div class="cta-row">
@@ -196,12 +236,12 @@ body *{visibility:hidden}
 <h2 class="judul reveal">Satu Klinik untuk <span class="grad-text">Seluruh Keluarga</span></h2>
 <p class="sub reveal">Dari batuk pilek sampai perawatan gigi dan kehamilan — semua di satu tempat, dengan rujukan cepat bila dibutuhkan.</p>
 <div class="grid">
-<div class="kartu reveal"><div class="ikon">👨‍⚕️</div><h3>Poli Umum</h3><p>Pemeriksaan keluhan umum dewasa &amp; anak, surat keterangan sehat, surat izin sakit, dan konsultasi kesehatan kerja.</p><div class="harga">Konsultasi mulai Rp50 rb</div></div>
-<div class="kartu reveal"><div class="ikon">🦷</div><h3>Poli Gigi</h3><p>Tambal, cabut, scaling karang gigi, dan perawatan gigi anak. Alat steril sekali pakai untuk jarum &amp; sarung tangan.</p><div class="harga">Scaling mulai Rp150 rb</div></div>
-<div class="kartu reveal"><div class="ikon">🤰</div><h3>KIA &amp; Imunisasi</h3><p>Pemeriksaan kehamilan, USG dasar, imunisasi bayi sesuai jadwal Kemenkes, KB, dan kelas ibu hamil setiap bulan.</p><div class="harga">ANC mulai Rp75 rb</div></div>
-<div class="kartu reveal"><div class="ikon">🧪</div><h3>Laboratorium Mini</h3><p>Cek gula darah, kolesterol, asam urat, hemoglobin, dan tes kehamilan — hasil keluar di kunjungan yang sama.</p><div class="harga">Paket cek mulai Rp85 rb</div></div>
-<div class="kartu reveal"><div class="ikon">✂️</div><h3>Khitan Modern</h3><p>Khitan metode modern minim nyeri untuk anak, dikerjakan dokter berpengalaman dengan paket obat &amp; kontrol.</p><div class="harga">Paket mulai Rp650 rb</div></div>
-<div class="kartu reveal"><div class="ikon">💊</div><h3>Apotek Internal</h3><p>Obat resep langsung ditebus di klinik — tidak perlu keliling mencari apotek. Tersedia juga vitamin &amp; obat bebas umum.</p><div class="harga">Buka mengikuti jam klinik</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-stethoscope"/></svg></div><h3>Poli Umum</h3><p>Pemeriksaan keluhan umum dewasa &amp; anak, surat keterangan sehat, surat izin sakit, dan konsultasi kesehatan kerja.</p><div class="harga">Konsultasi mulai Rp50 rb</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-smile"/></svg></div><h3>Poli Gigi</h3><p>Tambal, cabut, scaling karang gigi, dan perawatan gigi anak. Alat steril sekali pakai untuk jarum &amp; sarung tangan.</p><div class="harga">Scaling mulai Rp150 rb</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-baby"/></svg></div><h3>KIA &amp; Imunisasi</h3><p>Pemeriksaan kehamilan, USG dasar, imunisasi bayi sesuai jadwal Kemenkes, KB, dan kelas ibu hamil setiap bulan.</p><div class="harga">ANC mulai Rp75 rb</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-test-tube"/></svg></div><h3>Laboratorium Mini</h3><p>Cek gula darah, kolesterol, asam urat, hemoglobin, dan tes kehamilan — hasil keluar di kunjungan yang sama.</p><div class="harga">Paket cek mulai Rp85 rb</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-scissors"/></svg></div><h3>Khitan Modern</h3><p>Khitan metode modern minim nyeri untuk anak, dikerjakan dokter berpengalaman dengan paket obat &amp; kontrol.</p><div class="harga">Paket mulai Rp650 rb</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pill"/></svg></div><h3>Apotek Internal</h3><p>Obat resep langsung ditebus di klinik — tidak perlu keliling mencari apotek. Tersedia juga vitamin &amp; obat bebas umum.</p><div class="harga">Buka mengikuti jam klinik</div></div>
 </div>
 </div>
 </section>
@@ -228,10 +268,10 @@ body *{visibility:hidden}
 <h2 class="judul reveal">Kenapa Pasien <span class="grad-text">Kembali ke Sini</span></h2>
 <p class="sub reveal">Pelayanan kesehatan yang baik terasa dari hal-hal kecil yang konsisten.</p>
 <div class="grid2">
-<div class="kartu reveal"><div class="ikon">⏱️</div><h3>Booking = Antre Singkat</h3><p>Pasien booking diprioritaskan sesuai jam janji. Rata-rata masuk ruang periksa dalam 10 menit sejak tiba.</p></div>
-<div class="kartu reveal"><div class="ikon">💳</div><h3>BPJS &amp; Harga Transparan</h3><p>Melayani peserta BPJS Kesehatan (faskes tingkat pertama) dan pasien umum dengan rincian biaya sebelum tindakan.</p></div>
-<div class="kartu reveal"><div class="ikon">🧼</div><h3>Steril &amp; Berizin Resmi</h3><p>Alat medis disterilisasi autoclave setiap pakai. Izin operasional klinik pratama dari Dinas Kesehatan setempat.</p></div>
-<div class="kartu reveal"><div class="ikon">📋</div><h3>Rekam Medis Digital</h3><p>Riwayat berobatmu tercatat rapi — kunjungan berikutnya dokter langsung tahu riwayat alergi &amp; pengobatanmu.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-timer"/></svg></div><h3>Booking = Antre Singkat</h3><p>Pasien booking diprioritaskan sesuai jam janji. Rata-rata masuk ruang periksa dalam 10 menit sejak tiba.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-credit-card"/></svg></div><h3>BPJS &amp; Harga Transparan</h3><p>Melayani peserta BPJS Kesehatan (faskes tingkat pertama) dan pasien umum dengan rincian biaya sebelum tindakan.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-droplets"/></svg></div><h3>Steril &amp; Berizin Resmi</h3><p>Alat medis disterilisasi autoclave setiap pakai. Izin operasional klinik pratama dari Dinas Kesehatan setempat.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clipboard-list"/></svg></div><h3>Rekam Medis Digital</h3><p>Riwayat berobatmu tercatat rapi — kunjungan berikutnya dokter langsung tahu riwayat alergi &amp; pengobatanmu.</p></div>
 </div>
 </div>
 </section>
@@ -263,12 +303,12 @@ body *{visibility:hidden}
 <textarea rows="3" id="bkKeluhan" placeholder="cth: Gigi geraham kanan nyeri sejak 2 hari lalu"></textarea>
 <label>Nomor WhatsApp Aktif</label>
 <input type="tel" id="bkWA" placeholder="cth: 0812xxxxxxx" required>
-<button class="btn btn-c1" type="submit">🎫 Terbitkan Kartu Booking &amp; Nomor Antrian</button>
+<button class="btn btn-c1" type="submit"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg> Terbitkan Kartu Booking &amp; Nomor Antrian</button>
 </form>
 <div class="dok-wrap" id="hasilBooking" style="display:none">
 <div class="dokumen" id="dokBooking">
 <div class="kop-klinik">
-<div class="kop-logo">🏥</div>
+<div class="kop-logo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-hospital"/></svg></div>
 <div>
 <div class="kop-nama">KLINIK SEHAT SENTOSA</div>
 <div class="kop-sub">Klinik Pratama · Poli Umum · Poli Gigi · KIA &amp; Imunisasi · Laboratorium Mini</div>
@@ -291,7 +331,7 @@ body *{visibility:hidden}
 <div class="dok-catatan"><b>Catatan:</b> Datanglah 15 menit sebelum sesi dimulai dan tunjukkan kartu ini (atau tangkapan layarnya) di meja pendaftaran. Bawa KTP dan kartu BPJS bila peserta. Bila dokter berhalangan, admin akan mengonfirmasi ulang jadwalmu lewat WhatsApp.</div>
 </div>
 <div class="dok-aksi no-print">
-<button type="button" class="btn btn-c1" onclick="window.print()">⬇️ Unduh Kartu (PDF)</button>
+<button type="button" class="btn btn-c1" onclick="window.print()"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Unduh Kartu (PDF)</button>
 <a class="btn btn-wa" id="waBooking" href="#" target="_blank">Kirim ke WA Klinik</a>
 <button type="button" class="btn btn-ghost" id="btnBookingLagi">Booking Lagi</button>
 </div>
@@ -320,9 +360,9 @@ body *{visibility:hidden}
 <h2 class="judul reveal">Dipercaya Warga <span class="grad-text">Sekitar Klinik</span></h2>
 <p class="sub reveal">Testimoni pasien Klinik Sehat Sentosa.</p>
 <div class="testi">
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Booking lewat WA itu game changer. Datang jam 4, jam 4.10 sudah diperiksa. Nggak ada lagi antre dari subuh."</p><div class="siapa"><div class="ava">👴</div><div><b>Pak Harjo</b><span>Pasien poli umum</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Dokter giginya sabar banget sama anak saya yang takut jarum. Scaling juga nggak sakit dan dijelaskan dulu biayanya."</p><div class="siapa"><div class="ava">👩</div><div><b>Bu Nadia</b><span>Pasien poli gigi & ibu pasien anak</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Kontrol hamil selalu di sini karena bidannya detail dan enak diajak konsultasi. Buku KIA terisi rapi tiap kunjungan."</p><div class="siapa"><div class="ava">🤰</div><div><b>Mbak Rini</b><span>Pasien KIA, hamil anak pertama</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Booking lewat WA itu game changer. Datang jam 4, jam 4.10 sudah diperiksa. Nggak ada lagi antre dari subuh."</p><div class="siapa"><div class="ava" aria-hidden="true">H</div><div><b>Pak Harjo</b><span>Pasien poli umum</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Dokter giginya sabar banget sama anak saya yang takut jarum. Scaling juga nggak sakit dan dijelaskan dulu biayanya."</p><div class="siapa"><div class="ava" aria-hidden="true">N</div><div><b>Bu Nadia</b><span>Pasien poli gigi & ibu pasien anak</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Kontrol hamil selalu di sini karena bidannya detail dan enak diajak konsultasi. Buku KIA terisi rapi tiap kunjungan."</p><div class="siapa"><div class="ava" aria-hidden="true">R</div><div><b>Mbak Rini</b><span>Pasien KIA, hamil anak pertama</span></div></div></div>
 </div>
 </div>
 </section>
@@ -333,14 +373,14 @@ body *{visibility:hidden}
 <h2 class="judul reveal">Sering <span class="grad-text">Ditanyakan</span></h2>
 <p class="sub reveal">Informasi praktis sebelum berkunjung.</p>
 <div class="faq">
-<div class="tanya reveal"><button>Apakah menerima BPJS?<span class="panah">▾</span></button><div class="jawab"><p>Ya, kami adalah faskes tingkat pertama mitra BPJS Kesehatan. Bawa kartu BPJS/KIS dan KTP saat kunjungan pertama agar terdaftar di sistem kami.</p></div></div>
-<div class="tanya reveal"><button>Haruskah booking dulu, atau bisa langsung datang?<span class="panah">▾</span></button><div class="jawab"><p>Bisa langsung datang (walk-in) mengikuti antrean yang ada. Namun kami sangat menyarankan booking via WhatsApp agar waktu tunggumu jauh lebih singkat.</p></div></div>
-<div class="tanya reveal"><button>Apakah ada dokter di hari Minggu/libur?<span class="panah">▾</span></button><div class="jawab"><p>Klinik buka setiap hari termasuk Minggu pukul 07.00–21.00. Jadwal dokter di hari libur nasional menyesuaikan — admin akan memberi tahu saat kamu booking.</p></div></div>
-<div class="tanya reveal"><button>Bisakah minta surat keterangan sehat untuk kerja/melamar?<span class="panah">▾</span></button><div class="jawab"><p>Bisa. Pemeriksaan surat sehat mencakup tensi, tinggi/berat, visus mata dasar, dan pemeriksaan fisik umum. Hasil keluar di hari yang sama.</p></div></div>
-<div class="tanya reveal"><button>Di mana lokasi & parkirnya?<span class="panah">▾</span></button><div class="jawab"><p>Kami di Jl. Kesehatan No. 21, Sukoharjo — halaman parkir motor & mobil tersedia gratis di depan klinik, dengan petugas parkir pada jam sibuk.</p></div></div>
+<div class="tanya reveal"><button>Apakah menerima BPJS?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Ya, kami adalah faskes tingkat pertama mitra BPJS Kesehatan. Bawa kartu BPJS/KIS dan KTP saat kunjungan pertama agar terdaftar di sistem kami.</p></div></div>
+<div class="tanya reveal"><button>Haruskah booking dulu, atau bisa langsung datang?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Bisa langsung datang (walk-in) mengikuti antrean yang ada. Namun kami sangat menyarankan booking via WhatsApp agar waktu tunggumu jauh lebih singkat.</p></div></div>
+<div class="tanya reveal"><button>Apakah ada dokter di hari Minggu/libur?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Klinik buka setiap hari termasuk Minggu pukul 07.00–21.00. Jadwal dokter di hari libur nasional menyesuaikan — admin akan memberi tahu saat kamu booking.</p></div></div>
+<div class="tanya reveal"><button>Bisakah minta surat keterangan sehat untuk kerja/melamar?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Bisa. Pemeriksaan surat sehat mencakup tensi, tinggi/berat, visus mata dasar, dan pemeriksaan fisik umum. Hasil keluar di hari yang sama.</p></div></div>
+<div class="tanya reveal"><button>Di mana lokasi & parkirnya?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Kami di Jl. Kesehatan No. 21, Sukoharjo — halaman parkir motor & mobil tersedia gratis di depan klinik, dengan petugas parkir pada jam sibuk.</p></div></div>
 </div>
 <div style="text-align:center;margin-top:44px" class="reveal">
-<a class="btn btn-wa" href="#" data-wa="Halo Admin Klinik Sehat Sentosa, saya ingin bertanya tentang layanan/jadwal dokter.">Tanya Admin via WhatsApp</a>
+<a class="btn btn-wa" href="#" data-wa="Halo Admin Klinik Sehat Sentosa, saya ingin bertanya tentang layanan/jadwal dokter."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Tanya Admin via WhatsApp</a>
 </div>
 </div>
 </section>
@@ -349,7 +389,7 @@ body *{visibility:hidden}
 <p>Jl. Kesehatan No. 21, Sukoharjo, Jawa Tengah · Buka setiap hari 07.00–21.00 WIB<br>IGD ringan &amp; pasien gawat didahulukan tanpa antre.</p>
 <p class="kredit">Template Portofolio oleh <b>Blackwins Studio</b> — Jasa Pembuatan Website &amp; Landing Page Profesional · blackwinsstudio.my.id</p>
 </div></footer>
-<a class="wa-float" href="#" data-wa="Halo Klinik Sehat Sentosa, saya ingin bertanya lebih lanjut." title="Chat WhatsApp">💬</a>
+<a class="wa-float" href="#" data-wa="Halo Klinik Sehat Sentosa, saya ingin bertanya lebih lanjut." title="Chat WhatsApp" aria-label="Chat WhatsApp"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 <script>
 const WA_NUMBER = "6283840002399";
 function waLink(pesan){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(pesan); }

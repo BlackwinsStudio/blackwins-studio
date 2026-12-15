@@ -1,4 +1,20 @@
 <!DOCTYPE html>
+<!--
+  Ikon antarmuka: Lucide (lucide.dev) — lisensi ISC.
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  Sebagian ikon Lucide turunan Feather Icons (MIT, Copyright (c) 2013-2023
+  Cole Bemis). Logo WhatsApp: Simple Icons (CC0 untuk file gambar; merek
+  dagang tetap milik pemiliknya), hanya dipakai pada tautan WhatsApp.
+-->
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -112,7 +128,7 @@ table.jadwal th{background:var(--grad);color:#fff;font-size:14px}
 table.jadwal tr:last-child td{border-bottom:none}
 .check{list-style:none;display:grid;gap:11px;font-size:15px}
 .check li{display:flex;gap:11px;align-items:flex-start}
-.check li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
+.check li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
 footer{border-top:1px solid var(--garis);padding:52px 0 38px;background:var(--altbg);text-align:center}
 footer .nama{font-weight:800;font-size:19px;margin-bottom:7px}
 footer p{color:var(--abu);font-size:13.5px;line-height:1.75;max-width:560px;margin:0 auto}
@@ -192,18 +208,42 @@ body>section#struk{display:block!important;padding:0!important}
 }
 </style>
 
+<style id="ikon-lucide">
+/* Standar ikon Lucide (ISC) + logo WhatsApp Simple Icons (CC0) — sprite inline, nol request */
+.ic{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-wa{fill:currentColor;stroke:none}
+.ic-star{fill:currentColor;stroke:none;width:15px;height:15px;vertical-align:-.1em}
+.lk{color:#fff}.lk .ic{width:23px;height:23px}
+.ikon{color:#fff}.ikon .ic{width:27px;height:27px}
+.dok-logo,.kop-logo{color:#fff}.dok-logo .ic,.kop-logo .ic{width:30px;height:30px}
+.wa-float{color:#fff}.wa-float .ic{width:29px;height:29px}
+.btn .ic{width:18px;height:18px}
+.badge .ic{width:16px;height:16px}
+.bintang{display:flex;gap:2px}
+.ava{font-size:16px;font-weight:800;letter-spacing:.5px}
+.cadangan{color:var(--c1)}.cadangan .ic{width:104px;height:104px;stroke-width:1.4}
+.chip3d .ic{width:15px;height:15px}
+.kf-ikon .ic{width:44px;height:44px}
+.s-orn .ic{width:40px;height:40px}
+.panah .ic{width:18px;height:18px;display:block}
+.dot-status{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22C55E;flex:none}
+.check li::before{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}.wa-float{animation:none}}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" /><circle cx="12" cy="13" r="3" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="M12 5v14" /></symbol><symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4" /><path d="M3 11v-1a4 4 0 0 1 4-4h14" /><path d="m7 22-4-4 4-4" /><path d="M21 13v1a4 4 0 0 1-4 4H3" /></symbol><symbol id="i-shirt" viewBox="0 0 24 24"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" /></symbol><symbol id="i-shopping-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></symbol><symbol id="i-shopping-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1" /><circle cx="19" cy="21" r="1" /><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /><path d="M20 3v4" /><path d="M22 5h-4" /><path d="M4 17v2" /><path d="M5 18H3" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol><symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol></defs></svg>
 <header><div class="wrap nav">
-<a class="logo" href="#"><span class="lk">🛍️</span><span>Kirana Boutique<small>FASHION & AKSESORIS WANITA</small></span></a>
+<a class="logo" href="#"><span class="lk"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shopping-bag"/></svg></span><span>Kirana Boutique<small>FASHION & AKSESORIS WANITA</small></span></a>
 <nav class="menu"><a href="#katalog">Katalog</a><a href="#cara-order">Cara Order</a><a href="#keunggulan">Keunggulan</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-wa" href="#" data-wa="Halo Kirana Boutique, saya ingin bertanya tentang produk di katalog.">Chat Toko</a>
+<a class="btn btn-wa" href="#" data-wa="Halo Kirana Boutique, saya ingin bertanya tentang produk di katalog."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Chat Toko</a>
 </div></header>
 <div class="hero ctr">
 <div class="dekor" style="width:400px;height:400px;background:#C4707F;top:-140px;left:-100px"></div>
 <div class="dekor" style="width:300px;height:300px;background:#E0A387;bottom:-110px;right:-80px"></div>
 <div class="wrap">
-<span class="badge">✨ <b>Koleksi Baru Setiap Jumat</b> — stok terbatas per model</span>
+<span class="badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-sparkles"/></svg> <b>Koleksi Baru Setiap Jumat</b> — stok terbatas per model</span>
 <h1>Tampil Cantik Setiap Hari, <span class="grad-text">Pesan Semudah Chat</span></h1>
 <p class="lead">Kirana Boutique menghadirkan fashion &amp; aksesoris wanita pilihan — dikurasi satu per satu, difoto apa adanya, dan bisa dipesan langsung lewat WhatsApp tanpa perlu daftar akun atau antre checkout.</p>
 <div class="cta-row">
@@ -212,7 +252,7 @@ body>section#struk{display:block!important;padding:0!important}
 </div>
 <div class="stats" style="max-width:760px;margin-left:auto;margin-right:auto">
 <div class="stat"><div class="n">350+</div><div class="l">Model terjual tiap bulan</div></div>
-<div class="stat"><div class="n">4.9★</div><div class="l">Rating pembeli di marketplace</div></div>
+<div class="stat"><div class="n">4.9<svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><div class="l">Rating pembeli di marketplace</div></div>
 <div class="stat"><div class="n">Se-Indonesia</div><div class="l">Pengiriman dari Sukoharjo</div></div>
 </div>
 </div>
@@ -231,47 +271,47 @@ body>section#struk{display:block!important;padding:0!important}
 <img class="pimg" src="foto/08-produk-1.jpg" alt="Foto produk Dress Floral Aira — Midi">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Dress · Best Seller</span><h3 style="margin-top:10px;font-size:17.5px">Dress Floral Aira — Midi</h3>
 <div style="margin:9px 0 16px"><span style="text-decoration:line-through;color:var(--abu);font-size:14px;font-weight:500">Rp249.000</span> <span class="harga" style="margin-top:0">Rp189.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Dress Floral Aira — Midi" data-harga="189000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Dress Floral Aira — Midi" data-harga="189000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-2.jpg" alt="Foto produk Blus Linen Nayla — Putih Tulang">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Atasan · Baru</span><h3 style="margin-top:10px;font-size:17.5px">Blus Linen Nayla — Putih Tulang</h3>
 <div style="margin:9px 0 16px"><span class="harga" style="margin-top:0">Rp139.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Blus Linen Nayla — Putih Tulang" data-harga="139000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Blus Linen Nayla — Putih Tulang" data-harga="139000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-3.jpg" alt="Foto produk Tas Selempang Kania — Cokelat Susu">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Tas · Kulit Sintetis Premium</span><h3 style="margin-top:10px;font-size:17.5px">Tas Selempang Kania — Cokelat Susu</h3>
 <div style="margin:9px 0 16px"><span class="harga" style="margin-top:0">Rp215.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Tas Selempang Kania — Cokelat Susu" data-harga="215000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Tas Selempang Kania — Cokelat Susu" data-harga="215000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-4.jpg" alt="Foto produk Sneakers Putih Lumi">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Sepatu · Promo</span><h3 style="margin-top:10px;font-size:17.5px">Sneakers Putih Lumi — 37–40</h3>
 <div style="margin:9px 0 16px"><span style="text-decoration:line-through;color:var(--abu);font-size:14px;font-weight:500">Rp320.000</span> <span class="harga" style="margin-top:0">Rp259.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Sneakers Putih Lumi — 37–40" data-harga="259000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Sneakers Putih Lumi — 37–40" data-harga="259000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-5.jpg" alt="Foto produk Hijab Voal Premium">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Hijab · Mudah Dibentuk</span><h3 style="margin-top:10px;font-size:17.5px">Hijab Voal Premium — 12 Warna</h3>
 <div style="margin:9px 0 16px"><span class="harga" style="margin-top:0">Rp59.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Hijab Voal Premium — 12 Warna" data-harga="59000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Hijab Voal Premium — 12 Warna" data-harga="59000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-6.jpg" alt="Foto produk Jam Tangan Minimalis Rose Gold">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Aksesoris · Anti Air</span><h3 style="margin-top:10px;font-size:17.5px">Jam Tangan Minimalis Rose Gold</h3>
 <div style="margin:9px 0 16px"><span class="harga" style="margin-top:0">Rp175.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Jam Tangan Minimalis Rose Gold" data-harga="175000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Jam Tangan Minimalis Rose Gold" data-harga="175000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-7.jpg" alt="Foto produk Kacamata Retro Sinta">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Aksesoris · UV400</span><h3 style="margin-top:10px;font-size:17.5px">Kacamata Retro Sinta + Case</h3>
 <div style="margin:9px 0 16px"><span class="harga" style="margin-top:0">Rp89.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Kacamata Retro Sinta + Case" data-harga="89000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Kacamata Retro Sinta + Case" data-harga="89000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-8.jpg" alt="Foto produk Dompet Lipat Miu — Dusty Pink">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Aksesoris · Promo</span><h3 style="margin-top:10px;font-size:17.5px">Dompet Lipat Miu — Dusty Pink</h3>
 <div style="margin:9px 0 16px"><span style="text-decoration:line-through;color:var(--abu);font-size:14px;font-weight:500">Rp150.000</span> <span class="harga" style="margin-top:0">Rp119.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Dompet Lipat Miu — Dusty Pink" data-harga="119000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Dompet Lipat Miu — Dusty Pink" data-harga="119000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 <div class="kartu reveal" style="padding:0;overflow:hidden">
 <img class="pimg" src="foto/08-produk-9.jpg" alt="Foto produk Set Kalung dan Anting Arunika">
 <div style="padding:20px 22px 24px"><span class="tag" style="font-size:10.5px">Aksesoris · Lapis Emas 18K</span><h3 style="margin-top:10px;font-size:17.5px">Set Kalung &amp; Anting Arunika</h3>
 <div style="margin:9px 0 16px"><span class="harga" style="margin-top:0">Rp98.000</span></div>
-<button type="button" class="btn btn-c1 tambah" data-nama="Set Kalung &amp; Anting Arunika" data-harga="98000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px">＋ Tambah ke Keranjang</button></div></div>
+<button type="button" class="btn btn-c1 tambah" data-nama="Set Kalung &amp; Anting Arunika" data-harga="98000" style="width:100%;justify-content:center;padding:11px 18px;font-size:14px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Tambah ke Keranjang</button></div></div>
 </div>
 <p class="sub reveal" style="margin-top:36px;margin-bottom:0">Tidak menemukan yang dicari? Katalog lengkap &amp; stok harian dibagikan di grup WhatsApp pelanggan — <a href="#" data-wa="Halo Kirana Boutique, saya ingin bergabung ke grup WhatsApp pelanggan untuk katalog lengkap." style="color:var(--c1);font-weight:700">gabung di sini</a>.</p>
 </div>
@@ -297,10 +337,10 @@ body>section#struk{display:block!important;padding:0!important}
 <h2 class="judul reveal">Kenapa Belanja <span class="grad-text">di Kirana Boutique</span></h2>
 <p class="sub reveal">Kami toko kecil yang menjaga kepercayaan seperti aset terbesar.</p>
 <div class="grid2">
-<div class="kartu reveal"><div class="ikon">📸</div><h3>Foto Asli, Bukan Comotan</h3><p>Semua foto produk adalah foto barang asli di toko kami. Yang kamu lihat = yang kamu terima.</p></div>
-<div class="kartu reveal"><div class="ikon">🔁</div><h3>Bisa Tukar Ukuran</h3><p>Salah ukuran? Tukar dalam 3 hari sejak barang diterima, selama label masih terpasang dan belum dipakai keluar.</p></div>
-<div class="kartu reveal"><div class="ikon">🚚</div><h3>Kirim Se-Indonesia</h3><p>JNE, J&amp;T, SiCepat, dan AnterAja. Gratis ongkir area Sukoharjo–Solo untuk pembelian di atas Rp250 rb, bisa COD.</p></div>
-<div class="kartu reveal"><div class="ikon">💬</div><h3>Admin Fast-Response</h3><p>Dibalas manusia asli pukul 08.00–21.00 setiap hari. Konsultasi padu-padan juga boleh, gratis.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-camera"/></svg></div><h3>Foto Asli, Bukan Comotan</h3><p>Semua foto produk adalah foto barang asli di toko kami. Yang kamu lihat = yang kamu terima.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-repeat"/></svg></div><h3>Bisa Tukar Ukuran</h3><p>Salah ukuran? Tukar dalam 3 hari sejak barang diterima, selama label masih terpasang dan belum dipakai keluar.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg></div><h3>Kirim Se-Indonesia</h3><p>JNE, J&amp;T, SiCepat, dan AnterAja. Gratis ongkir area Sukoharjo–Solo untuk pembelian di atas Rp250 rb, bisa COD.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-message-circle"/></svg></div><h3>Admin Fast-Response</h3><p>Dibalas manusia asli pukul 08.00–21.00 setiap hari. Konsultasi padu-padan juga boleh, gratis.</p></div>
 </div>
 </div>
 </section>
@@ -311,9 +351,9 @@ body>section#struk{display:block!important;padding:0!important}
 <h2 class="judul reveal">Sudah Cantik, <span class="grad-text">Makin Pede</span></h2>
 <p class="sub reveal">Cerita pembeli Kirana Boutique dari berbagai kota.</p>
 <div class="testi">
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Dress-nya persis foto, bahannya adem dan jatuhnya bagus. Admin fast response, malam pesan besoknya dikirim."</p><div class="siapa"><div class="ava">👩</div><div><b>Intan P.</b><span>Pembeli dari Semarang</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Udah 4x repeat order tas di sini. Kualitas kulit sintetisnya awet, nggak ngelupas kayak toko sebelah."</p><div class="siapa"><div class="ava">👜</div><div><b>Mega W.</b><span>Pelanggan setia, Solo</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Hijab voalnya gampang banget dibentuk dan nggak licin. Warnanya juga sesuai katalog, nggak zonk."</p><div class="siapa"><div class="ava">🧕</div><div><b>Aisyah R.</b><span>Pembeli dari Yogyakarta</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Dress-nya persis foto, bahannya adem dan jatuhnya bagus. Admin fast response, malam pesan besoknya dikirim."</p><div class="siapa"><div class="ava" aria-hidden="true">IP</div><div><b>Intan P.</b><span>Pembeli dari Semarang</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Udah 4x repeat order tas di sini. Kualitas kulit sintetisnya awet, nggak ngelupas kayak toko sebelah."</p><div class="siapa"><div class="ava" aria-hidden="true">MW</div><div><b>Mega W.</b><span>Pelanggan setia, Solo</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Hijab voalnya gampang banget dibentuk dan nggak licin. Warnanya juga sesuai katalog, nggak zonk."</p><div class="siapa"><div class="ava" aria-hidden="true">AR</div><div><b>Aisyah R.</b><span>Pembeli dari Yogyakarta</span></div></div></div>
 </div>
 </div>
 </section>
@@ -324,23 +364,23 @@ body>section#struk{display:block!important;padding:0!important}
 <h2 class="judul reveal">Sering <span class="grad-text">Ditanyakan</span></h2>
 <p class="sub reveal">Sebelum chat admin, mungkin jawabanmu ada di sini.</p>
 <div class="faq">
-<div class="tanya reveal"><button>Apakah bisa COD?<span class="panah">▾</span></button><div class="jawab"><p>Bisa untuk area Sukoharjo & Solo (bayar di tempat saat kurir datang). Untuk luar kota, pembayaran via transfer/QRIS dan paket dikirim setelah pembayaran terkonfirmasi.</p></div></div>
-<div class="tanya reveal"><button>Bagaimana cara tahu ukuran yang pas?<span class="panah">▾</span></button><div class="jawab"><p>Setiap produk punya tabel ukuran (size chart). Kirim tinggi & berat badanmu ke admin via WhatsApp, kami bantu rekomendasikan ukuran yang paling pas.</p></div></div>
-<div class="tanya reveal"><button>Berapa lama pengiriman?<span class="panah">▾</span></button><div class="jawab"><p>Order sebelum pukul 15.00 dikirim hari yang sama. Estimasi: Jawa 2–3 hari, luar Jawa 3–6 hari kerja, tergantung ekspedisi pilihanmu.</p></div></div>
-<div class="tanya reveal"><button>Kalau barang datang rusak/cacat bagaimana?<span class="panah">▾</span></button><div class="jawab"><p>Foto/video unboxing adalah bukti klaim. Barang cacat produksi kami ganti baru atau refund penuh — ongkir retur kami tanggung.</p></div></div>
-<div class="tanya reveal"><button>Apakah ada harga grosir/reseller?<span class="panah">▾</span></button><div class="jawab"><p>Ada. Pembelian minimal 6 pcs campur model mendapat harga reseller. Chat admin untuk katalog grosir terbaru.</p></div></div>
+<div class="tanya reveal"><button>Apakah bisa COD?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Bisa untuk area Sukoharjo & Solo (bayar di tempat saat kurir datang). Untuk luar kota, pembayaran via transfer/QRIS dan paket dikirim setelah pembayaran terkonfirmasi.</p></div></div>
+<div class="tanya reveal"><button>Bagaimana cara tahu ukuran yang pas?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Setiap produk punya tabel ukuran (size chart). Kirim tinggi & berat badanmu ke admin via WhatsApp, kami bantu rekomendasikan ukuran yang paling pas.</p></div></div>
+<div class="tanya reveal"><button>Berapa lama pengiriman?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Order sebelum pukul 15.00 dikirim hari yang sama. Estimasi: Jawa 2–3 hari, luar Jawa 3–6 hari kerja, tergantung ekspedisi pilihanmu.</p></div></div>
+<div class="tanya reveal"><button>Kalau barang datang rusak/cacat bagaimana?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Foto/video unboxing adalah bukti klaim. Barang cacat produksi kami ganti baru atau refund penuh — ongkir retur kami tanggung.</p></div></div>
+<div class="tanya reveal"><button>Apakah ada harga grosir/reseller?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Ada. Pembelian minimal 6 pcs campur model mendapat harga reseller. Chat admin untuk katalog grosir terbaru.</p></div></div>
 </div>
 <div style="text-align:center;margin-top:44px" class="reveal">
-<a class="btn btn-wa" href="#" data-wa="Halo Kirana Boutique, saya ingin bertanya tentang produk/katalog terbaru.">Chat Admin via WhatsApp</a>
+<a class="btn btn-wa" href="#" data-wa="Halo Kirana Boutique, saya ingin bertanya tentang produk/katalog terbaru."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Chat Admin via WhatsApp</a>
 </div>
 </div>
 </section>
 <div id="cartbar">
-<div class="cinfo">🛒 <b id="ckount">0 item</b><span class="ctot">Total: <b id="ctotal">Rp0</b></span></div>
+<div class="cinfo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shopping-cart"/></svg> <b id="ckount">0 item</b><span class="ctot">Total: <b id="ctotal">Rp0</b></span></div>
 <div class="cbtn"><button type="button" class="btn btn-ghost" id="clihat">Lihat Keranjang</button><button type="button" class="btn btn-c1" id="ccheckout">Checkout</button></div>
 </div>
 <div id="cartmodal"><div class="cpanel">
-<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h3 style="font-size:19px">🛒 Keranjang &amp; Checkout</h3><button type="button" id="ctutup" aria-label="Tutup">✕</button></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h3 style="font-size:19px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shopping-cart"/></svg> Keranjang &amp; Checkout</h3><button type="button" id="ctutup" aria-label="Tutup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button></div>
 <div id="citems"></div>
 <form id="formCheckout">
 <label for="coNama">Nama pemesan</label>
@@ -359,7 +399,7 @@ body>section#struk{display:block!important;padding:0!important}
 <div class="wrap">
 <div id="areaDokumen">
 <div class="dok-kertas">
-<div class="dok-kop"><div class="dok-logo">👗</div><div class="dok-kop-tengah"><div class="dok-nama">KIRANA BOUTIQUE</div><div class="dok-subnama">FASHION &amp; AKSESORIS WANITA</div><div class="dok-alamat">Ruko Pasar Gede Blok B No. 12, Jl. Adisucipto No. 56, Sukoharjo · WhatsApp 0838-4000-2399</div></div></div>
+<div class="dok-kop"><div class="dok-logo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shirt"/></svg></div><div class="dok-kop-tengah"><div class="dok-nama">KIRANA BOUTIQUE</div><div class="dok-subnama">FASHION &amp; AKSESORIS WANITA</div><div class="dok-alamat">Ruko Pasar Gede Blok B No. 12, Jl. Adisucipto No. 56, Sukoharjo · WhatsApp 0838-4000-2399</div></div></div>
 <div class="dok-judul">STRUK PESANAN</div>
 <div class="dok-subjudul">Terima kasih sudah berbelanja — simpan struk ini sebagai bukti pesananmu.</div>
 <div class="dok-meta"><div><span>Nomor Pesanan</span><b id="dNomor">ORD-2026-0000</b></div><div><span>Tanggal</span><b id="dTanggal">-</b></div><div><span>Status</span><b>Menunggu Konfirmasi</b></div></div>
@@ -371,8 +411,8 @@ body>section#struk{display:block!important;padding:0!important}
 </tfoot></table>
 <p class="dok-catatan">Total di atas belum termasuk ongkir — admin akan mengonfirmasi stok, ukuran, dan ongkir lewat WhatsApp sebelum pembayaran (transfer/QRIS). Order sebelum pukul 16.00 WIB dikirim di hari yang sama (Senin–Sabtu). Tukar ukuran bisa dalam 3 hari selama label masih terpasang.</p>
 <div class="dok-aksi no-print">
-<button type="button" class="btn btn-c1" id="btnUnduh">⬇ Unduh Struk (PDF)</button>
-<a class="btn btn-wa" id="btnWA" href="#" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+<button type="button" class="btn btn-c1" id="btnUnduh"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Unduh Struk (PDF)</button>
+<a class="btn btn-wa" id="btnWA" href="#" target="_blank" rel="noopener"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Kirim via WhatsApp</a>
 <button type="button" class="btn btn-ghost" id="btnLagi">Belanja Lagi</button>
 </div>
 </div>
@@ -384,7 +424,7 @@ body>section#struk{display:block!important;padding:0!important}
 <p>Jl. Adisucipto No. 56, Sukoharjo, Jawa Tengah · Buka setiap hari 08.00–21.00 WIB<br>Pengiriman se-Indonesia dari Sukoharjo · COD area Sukoharjo–Solo.</p>
 <p class="kredit">Template Portofolio oleh <b>Blackwins Studio</b> — Jasa Pembuatan Website &amp; Landing Page Profesional · blackwinsstudio.my.id</p>
 </div></footer>
-<a class="wa-float" href="#" data-wa="Halo Kirana Boutique, saya ingin bertanya lebih lanjut." title="Chat WhatsApp">💬</a>
+<a class="wa-float" href="#" data-wa="Halo Kirana Boutique, saya ingin bertanya lebih lanjut." title="Chat WhatsApp" aria-label="Chat WhatsApp"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 <script>
 const WA_NUMBER = "6283840002399";
 function waLink(pesan){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(pesan); }
@@ -434,7 +474,7 @@ function renderKeranjang(){
     wadah.innerHTML = kunci.map(function(k){
       var it = keranjang[k];
       return '<div class="citem"><div class="cmeta"><b>' + it.nama + '</b><span>' + rp(it.harga) + ' / pcs</span></div>' +
-        '<div class="cqty"><button type="button" data-act="kurang" data-kunci="' + k + '">−</button><b>' + it.qty + '</b><button type="button" data-act="tambah" data-kunci="' + k + '">+</button></div>' +
+        '<div class="cqty"><button type="button" data-act="kurang" data-kunci="' + k + '" aria-label="Kurangi jumlah"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button><b>' + it.qty + '</b><button type="button" data-act="tambah" data-kunci="' + k + '" aria-label="Tambah jumlah"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button></div>' +
         '<div class="csub">' + rp(it.harga * it.qty) + '</div></div>';
     }).join("");
   }
@@ -446,9 +486,9 @@ document.querySelectorAll(".tambah").forEach(function(btn){
     if (!keranjang[nama]) keranjang[nama] = {nama: nama, harga: harga, qty: 0};
     keranjang[nama].qty++;
     renderKeranjang();
-    var teksAsli = btn.textContent;
-    btn.textContent = "✓ Masuk Keranjang";
-    setTimeout(function(){ btn.textContent = teksAsli; }, 1100);
+    var teksAsli = btn.innerHTML;
+    btn.innerHTML = '<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Masuk Keranjang';
+    setTimeout(function(){ btn.innerHTML = teksAsli; }, 1100);
   });
 });
 document.getElementById("citems").addEventListener("click", function(e){

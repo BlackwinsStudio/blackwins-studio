@@ -1,4 +1,20 @@
 <!DOCTYPE html>
+<!--
+  Ikon antarmuka: Lucide (lucide.dev) — lisensi ISC.
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  Sebagian ikon Lucide turunan Feather Icons (MIT, Copyright (c) 2013-2023
+  Cole Bemis). Logo WhatsApp: Simple Icons (CC0 untuk file gambar; merek
+  dagang tetap milik pemiliknya), hanya dipakai pada tautan WhatsApp.
+-->
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -117,7 +133,7 @@ table.jadwal th{background:var(--grad);color:#fff;font-size:14px}
 table.jadwal tr:last-child td{border-bottom:none}
 .check{list-style:none;display:grid;gap:11px;font-size:15px}
 .check li{display:flex;gap:11px;align-items:flex-start}
-.check li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
+.check li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
 footer{border-top:1px solid var(--garis);padding:52px 0 38px;background:var(--altbg);text-align:center}
 footer .nama{font-weight:800;font-size:19px;margin-bottom:7px}
 footer p{color:var(--abu);font-size:13.5px;line-height:1.75;max-width:560px;margin:0 auto}
@@ -200,10 +216,34 @@ body{background:#fff}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
+<style id="ikon-lucide">
+/* Standar ikon Lucide (ISC) + logo WhatsApp Simple Icons (CC0) — sprite inline, nol request */
+.ic{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-wa{fill:currentColor;stroke:none}
+.ic-star{fill:currentColor;stroke:none;width:15px;height:15px;vertical-align:-.1em}
+.lk{color:#fff}.lk .ic{width:23px;height:23px}
+.ikon{color:#fff}.ikon .ic{width:27px;height:27px}
+.dok-logo,.kop-logo{color:#fff}.dok-logo .ic,.kop-logo .ic{width:30px;height:30px}
+.wa-float{color:#fff}.wa-float .ic{width:29px;height:29px}
+.btn .ic{width:18px;height:18px}
+.badge .ic{width:16px;height:16px}
+.bintang{display:flex;gap:2px}
+.ava{font-size:16px;font-weight:800;letter-spacing:.5px}
+.cadangan{color:var(--c1)}.cadangan .ic{width:104px;height:104px;stroke-width:1.4}
+.chip3d .ic{width:15px;height:15px}
+.kf-ikon .ic{width:44px;height:44px}
+.s-orn .ic{width:40px;height:40px}
+.panah .ic{width:18px;height:18px;display:block}
+.dot-status{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22C55E;flex:none}
+.check li::before{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}.wa-float{animation:none}}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></symbol><symbol id="i-drama" viewBox="0 0 24 24"><path d="M10 11h.01" /><path d="M14 6h.01" /><path d="M18 6h.01" /><path d="M6.5 13.1h.01" /><path d="M22 5c0 9-4 12-6 12s-6-3-6-12c0-2 2-3 6-3s6 1 6 3" /><path d="M17.4 9.9c-.8.8-2 .8-2.8 0" /><path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" /><path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" /></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" /><line x1="4" x2="4" y1="22" y2="15" /></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></symbol><symbol id="i-footprints" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /><path d="M16 17h4" /><path d="M4 13h4" /></symbol><symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M12 8v13" /><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" /></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></symbol><symbol id="i-medal" viewBox="0 0 24 24"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15" /><path d="M11 12 5.12 2.2" /><path d="m13 12 5.88-9.8" /><path d="M8 7h8" /><circle cx="12" cy="17" r="5" /><path d="M12 18v-2h-.5" /></symbol><symbol id="i-party-popper" viewBox="0 0 24 24"><path d="M5.8 11.3 2 22l10.7-3.79" /><path d="M4 3h.01" /><path d="M22 8h.01" /><path d="M15 2h.01" /><path d="M22 20h.01" /><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10" /><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17" /><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7" /><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z" /></symbol><symbol id="i-shirt" viewBox="0 0 24 24"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" /></symbol><symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /><path d="M13 5v2" /><path d="M13 17v2" /><path d="M13 11v2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /><path d="M4 22h16" /><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></defs></svg>
 <header><div class="wrap nav">
-<a class="logo" href="#"><span class="lk">🏃</span><span>SOLO CITY RUN<small>EVENT LARI · SOLO · 2027</small></span></a>
+<a class="logo" href="#"><span class="lk"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg></span><span>SOLO CITY RUN<small>EVENT LARI · SOLO · 2027</small></span></a>
 <nav class="menu"><a href="#kategori">Kategori</a><a href="#info">Info Lomba</a><a href="#daftar">Daftar</a><a href="#faq">FAQ</a><a href="#panitia-sec">Panitia</a></nav>
 <a class="btn btn-c1" href="#daftar">Daftar Sekarang</a>
 </div></header>
@@ -212,7 +252,7 @@ body{background:#fff}
 <div class="dekor" style="width:300px;height:300px;background:#E63A1E;bottom:-120px;left:-80px"></div>
 <div class="wrap split">
 <div>
-<span class="badge">🏟️ <b>Minggu, 5 September 2027</b> · Stadion Manahan, Solo</span>
+<span class="badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg> <b>Minggu, 5 September 2027</b> · Stadion Manahan, Solo</span>
 <h1>Lari Pagi di Jantung Kota Solo, <span class="grad-text">Finish dengan Bangga</span></h1>
 <p class="lead">Ribuan pelari, satu garis start. Pilih jarakmu — 5K santai bareng keluarga, 10K untuk menguji ritme, atau 21K Half Marathon untuk PR barumu. Rute steril, water station melimpah, dan medali finisher menunggumu di Manahan.</p>
 <div class="countdown" aria-label="Hitung mundur ke hari lomba">
@@ -222,7 +262,7 @@ body{background:#fff}
 <div class="cd"><div class="n" id="cdDetik">–</div><div class="l">Detik</div></div>
 </div>
 <div class="cta-row">
-<a class="btn btn-c1" href="#daftar">🏃 Daftar &amp; Amankan BIB-mu</a>
+<a class="btn btn-c1" href="#daftar"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg> Daftar &amp; Amankan BIB-mu</a>
 <a class="btn btn-ghost" href="#kategori">Lihat Kategori &amp; Harga</a>
 </div>
 <div class="stats">
@@ -241,11 +281,11 @@ body{background:#fff}
 <h2 class="judul reveal">Pilih Jarakmu, <span class="grad-text">Tantang Dirimu</span></h2>
 <p class="sub reveal">Semua kategori sudah termasuk jersey resmi, BIB dengan chip timing, medali finisher, dan goodie bag. Harga di bawah adalah harga normal pendaftaran.</p>
 <div class="grid">
-<div class="kartu reveal"><span class="tag">Untuk Semua</span><h3 style="margin-top:13px">🏃 5K Fun Run</h3><p>Jarak bersahabat untuk pemula, keluarga, dan pelari konten. Tanpa podium kompetitif — yang penting bergerak &amp; bahagia. Cut off time 1 jam 30 menit.</p><div class="harga">Rp150.000 <small>/ peserta</small></div><p style="margin-top:8px">Flag off 06.00 WIB · BIB seri 5xxx</p></div>
-<div class="kartu kat-pop reveal"><span class="tag">Paling Diminati</span><h3 style="margin-top:13px">🔥 10K Challenge</h3><p>Ujian ritme sesungguhnya: cukup jauh untuk menantang, cukup dekat untuk dikejar PR. Ada podium putra &amp; putri. Cut off time 2 jam 30 menit.</p><div class="harga">Rp200.000 <small>/ peserta</small></div><p style="margin-top:8px">Flag off 05.30 WIB · BIB seri 10xxx</p></div>
-<div class="kartu reveal"><span class="tag">Untuk Penakluk</span><h3 style="margin-top:13px">🏅 21K Half Marathon</h3><p>Setengah marathon menyusuri ikon-ikon Kota Solo. Chip timing resmi, podium putra &amp; putri, dan medali finisher edisi khusus. Cut off time 4 jam.</p><div class="harga">Rp275.000 <small>/ peserta</small></div><p style="margin-top:8px">Flag off 05.00 WIB · BIB seri 21xxx</p></div>
+<div class="kartu reveal"><span class="tag">Untuk Semua</span><h3 style="margin-top:13px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg> 5K Fun Run</h3><p>Jarak bersahabat untuk pemula, keluarga, dan pelari konten. Tanpa podium kompetitif — yang penting bergerak &amp; bahagia. Cut off time 1 jam 30 menit.</p><div class="harga">Rp150.000 <small>/ peserta</small></div><p style="margin-top:8px">Flag off 06.00 WIB · BIB seri 5xxx</p></div>
+<div class="kartu kat-pop reveal"><span class="tag">Paling Diminati</span><h3 style="margin-top:13px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-flame"/></svg> 10K Challenge</h3><p>Ujian ritme sesungguhnya: cukup jauh untuk menantang, cukup dekat untuk dikejar PR. Ada podium putra &amp; putri. Cut off time 2 jam 30 menit.</p><div class="harga">Rp200.000 <small>/ peserta</small></div><p style="margin-top:8px">Flag off 05.30 WIB · BIB seri 10xxx</p></div>
+<div class="kartu reveal"><span class="tag">Untuk Penakluk</span><h3 style="margin-top:13px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-medal"/></svg> 21K Half Marathon</h3><p>Setengah marathon menyusuri ikon-ikon Kota Solo. Chip timing resmi, podium putra &amp; putri, dan medali finisher edisi khusus. Cut off time 4 jam.</p><div class="harga">Rp275.000 <small>/ peserta</small></div><p style="margin-top:8px">Flag off 05.00 WIB · BIB seri 21xxx</p></div>
 </div>
-<div class="eb-info reveal">🎉 <b>Early Bird −20% untuk 100 pendaftar pertama!</b> Klaim harga early bird dengan mengirim e-tiketmu ke WhatsApp panitia setelah mendaftar — panitia akan mengirimkan kode bayar early bird bila kuota masih tersedia. Harga yang tercantum pada e-tiket adalah harga normal; potongan early bird diterapkan panitia saat konfirmasi pembayaran.</div>
+<div class="eb-info reveal"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-party-popper"/></svg> <b>Early Bird −20% untuk 100 pendaftar pertama!</b> Klaim harga early bird dengan mengirim e-tiketmu ke WhatsApp panitia setelah mendaftar — panitia akan mengirimkan kode bayar early bird bila kuota masih tersedia. Harga yang tercantum pada e-tiket adalah harga normal; potongan early bird diterapkan panitia saat konfirmasi pembayaran.</div>
 </div>
 </section>
 
@@ -256,7 +296,7 @@ body{background:#fff}
 <p class="sub reveal">Dari isi race pack sampai hadiah podium — transparan sejak sebelum kamu mendaftar.</p>
 <div class="split" style="align-items:start">
 <div class="reveal">
-<h3 style="font-size:20px;margin-bottom:16px">🎽 Isi Race Pack</h3>
+<h3 style="font-size:20px;margin-bottom:16px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shirt"/></svg> Isi Race Pack</h3>
 <ul class="check">
 <li><b>Jersey resmi</b> Solo City Run 2027 (bahan dry-fit, ukuran sesuai pilihanmu saat daftar)</li>
 <li><b>BIB dengan chip timing</b> — nomor dadamu sekaligus pencatat waktu resmi</li>
@@ -264,11 +304,11 @@ body{background:#fff}
 <li><b>Goodie bag</b>: produk sponsor, voucher kuliner Solo, dan asuransi kecelakaan saat lomba</li>
 <li><b>E-sertifikat</b> finisher dengan catatan waktu resmi, dikirim via email</li>
 </ul>
-<h3 style="font-size:20px;margin:26px 0 12px">📍 Pengambilan Race Pack</h3>
+<h3 style="font-size:20px;margin:26px 0 12px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg> Pengambilan Race Pack</h3>
 <p style="color:var(--abu);font-size:15px;line-height:1.7">Jumat–Sabtu, 3–4 September 2027 pukul 10.00–20.00 WIB di Gedung Serbaguna Stadion Manahan. Bawa e-tiketmu (atau tangkapan layarnya) — panitia memindai kode registrasi &amp; menandai statusmu sebagai <b style="color:var(--teks)">Race Pack Diambil</b>.</p>
 </div>
 <div class="reveal">
-<h3 style="font-size:20px;margin-bottom:16px">🗺️ Deskripsi Rute</h3>
+<h3 style="font-size:20px;margin-bottom:16px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map"/></svg> Deskripsi Rute</h3>
 <ul class="check">
 <li><b>5K:</b> Manahan → Jl. Adi Sucipto → putar balik kawasan Fajar Indah → finish Manahan. Datar &amp; teduh.</li>
 <li><b>10K:</b> Manahan → Jl. Slamet Riyadi → kawasan Sriwedari → Jl. Bhayangkara → kembali ke Manahan.</li>
@@ -283,7 +323,7 @@ body{background:#fff}
 <div class="tile reveal"><img class="timg" src="https://images.pexels.com/photos/32944993/pexels-photo-32944993/free-photo-of-joyful-marathon-runner-celebrating-finish.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Pelari merayakan finish dengan medali"><div class="tt">Finish dengan Bangga</div><div class="ts">Medali finisher untuk semua kategori</div></div>
 <div class="tile reveal"><img class="timg" src="https://images.pexels.com/photos/33608349/pexels-photo-33608349/free-photo-of-runner-crossing-finish-line-at-buenos-aires-marathon.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Pelari melintasi garis finish marathon"><div class="tt">Garis Finish Manahan</div><div class="ts">Sorak penonton di tribun stadion</div></div>
 </div>
-<h3 class="judul reveal" style="font-size:clamp(22px,3vw,30px);margin-top:64px">🕐 Rundown Hari Lomba</h3>
+<h3 class="judul reveal" style="font-size:clamp(22px,3vw,30px);margin-top:64px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg> Rundown Hari Lomba</h3>
 <table class="jadwal reveal">
 <tr><th>Waktu (WIB)</th><th>Kegiatan</th></tr>
 <tr><td>04.00</td><td>Race venue dibuka, penitipan barang &amp; pemanasan bersama</td></tr>
@@ -294,12 +334,12 @@ body{background:#fff}
 <tr><td>08.30</td><td>Pengumuman podium 10K &amp; 21K</td></tr>
 <tr><td>09.00</td><td>Cut off time terakhir (21K) — acara selesai</td></tr>
 </table>
-<h3 class="judul reveal" style="font-size:clamp(22px,3vw,30px);margin-top:56px">🏆 Hadiah Podium</h3>
+<h3 class="judul reveal" style="font-size:clamp(22px,3vw,30px);margin-top:56px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-trophy"/></svg> Hadiah Podium</h3>
 <div class="grid2">
-<div class="kartu reveal"><div class="ikon">🥇</div><h3>10K Challenge</h3><p>Putra &amp; Putri — Juara 1: Rp3.000.000 · Juara 2: Rp2.000.000 · Juara 3: Rp1.000.000, plus trofi &amp; produk sponsor.</p></div>
-<div class="kartu reveal"><div class="ikon">🏆</div><h3>21K Half Marathon</h3><p>Putra &amp; Putri — Juara 1: Rp5.000.000 · Juara 2: Rp3.500.000 · Juara 3: Rp2.000.000, plus trofi &amp; produk sponsor.</p></div>
-<div class="kartu reveal"><div class="ikon">🎭</div><h3>5K Best Costume</h3><p>Fun Run memang tanpa podium waktu — tapi kostum terbaik putra &amp; putri masing-masing membawa pulang Rp500.000!</p></div>
-<div class="kartu reveal"><div class="ikon">🎁</div><h3>Doorprize Finisher</h3><p>Semua finisher berhak ikut undian: sepeda, sepatu lari premium, smartwatch, dan puluhan voucher kuliner Solo.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-medal"/></svg></div><h3>10K Challenge</h3><p>Putra &amp; Putri — Juara 1: Rp3.000.000 · Juara 2: Rp2.000.000 · Juara 3: Rp1.000.000, plus trofi &amp; produk sponsor.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-trophy"/></svg></div><h3>21K Half Marathon</h3><p>Putra &amp; Putri — Juara 1: Rp5.000.000 · Juara 2: Rp3.500.000 · Juara 3: Rp2.000.000, plus trofi &amp; produk sponsor.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-drama"/></svg></div><h3>5K Best Costume</h3><p>Fun Run memang tanpa podium waktu — tapi kostum terbaik putra &amp; putri masing-masing membawa pulang Rp500.000!</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg></div><h3>Doorprize Finisher</h3><p>Semua finisher berhak ikut undian: sepeda, sepatu lari premium, smartwatch, dan puluhan voucher kuliner Solo.</p></div>
 </div>
 </div>
 </section>
@@ -351,19 +391,19 @@ body{background:#fff}
 <div><label>Riwayat Medis / Alergi (opsional)</label><input type="text" id="fMedis" placeholder="cth: Asma ringan, alergi debu"></div>
 </div>
 <label class="cek-setuju"><input type="checkbox" id="fSetuju" required><span>Saya menyatakan data di atas benar, saya dalam kondisi sehat dan siap mengikuti lomba, serta menyetujui seluruh peraturan Solo City Run 2027 — termasuk bahwa panitia berhak mendiskualifikasi peserta yang melanggar aturan. *</span></label>
-<button class="btn btn-c1" type="submit">🎫 Daftar &amp; Terbitkan E-Tiket</button>
+<button class="btn btn-c1" type="submit"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-ticket"/></svg> Daftar &amp; Terbitkan E-Tiket</button>
 <p style="font-size:13px;color:var(--abu);margin-top:14px;line-height:1.65">Setelah menekan tombol daftar, e-tiket resmi terbit di bawah formulir ini. Data pendaftaranmu tersimpan dan langsung tercatat di Panel Panitia.</p>
 </form>
 <div id="dokumen" class="dokumen" hidden>
 <div class="dok-kertas">
 <div class="dok-kop">
-<div class="dok-logo">🏃</div>
+<div class="dok-logo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg></div>
 <div class="dok-kop-tengah">
 <div class="dok-nama">SOLO CITY RUN 2027</div>
 <div class="dok-subnama">EVENT LARI · 5K · 10K · HALF MARATHON</div>
 <div class="dok-alamat">Stadion Manahan, Surakarta (Solo), Jawa Tengah · Minggu, 5 September 2027</div>
 </div>
-<div class="dok-logo" style="visibility:hidden">🏃</div>
+<div class="dok-logo" style="visibility:hidden"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg></div>
 </div>
 <div class="dok-judul">E-TIKET &amp; BUKTI PENDAFTARAN</div>
 <div class="dok-tahun">Dokumen resmi pendaftaran peserta — simpan &amp; tunjukkan saat pengambilan race pack</div>
@@ -395,8 +435,8 @@ body{background:#fff}
 <p class="dok-catatan" style="margin-top:16px">E-tiket ini diterbitkan otomatis dari sistem pendaftaran online Solo City Run 2027 dan sah sebagai bukti pendaftaran sementara. Nomor BIB bersifat personal dan tidak dapat dipindahtangankan. Peserta wajib membawa e-tiket ini (atau tangkapan layarnya) saat pengambilan race pack pada 3–4 September 2027 di Gedung Serbaguna Stadion Manahan.</p>
 </div>
 <div class="dok-aksi">
-<button class="btn btn-c1" id="btnUnduh" type="button">⬇ Unduh E-Tiket (PDF)</button>
-<a class="btn btn-wa" id="btnKirimWA" href="#" target="_blank">Kirim ke WA Panitia</a>
+<button class="btn btn-c1" id="btnUnduh" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Unduh E-Tiket (PDF)</button>
+<a class="btn btn-wa" id="btnKirimWA" href="#" target="_blank"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Kirim ke WA Panitia</a>
 <button class="btn btn-ghost" id="btnLagi" type="button">Daftar Peserta Lain</button>
 </div>
 <p class="dok-petunjuk">Klik <b>Unduh E-Tiket</b>, lalu pada dialog cetak pilih <b>Simpan sebagai PDF</b> untuk menyimpan dokumen ini di perangkatmu.</p>
@@ -410,15 +450,15 @@ body{background:#fff}
 <h2 class="judul reveal">Sering <span class="grad-text">Ditanyakan</span></h2>
 <p class="sub reveal">Belum menemukan jawaban? Panitia siap membantu via WhatsApp.</p>
 <div class="faq">
-<div class="tanya reveal"><button>Bagaimana cara membayar pendaftaran?<span class="panah">▾</span></button><div class="jawab"><p>Setelah e-tiket terbit, tekan tombol "Kirim ke WA Panitia". Panitia membalas dengan instruksi transfer/QRIS. Begitu bukti bayarmu terkonfirmasi, status pendaftaranmu diubah menjadi LUNAS oleh panitia.</p></div></div>
-<div class="tanya reveal"><button>Apakah bisa ganti kategori atau ukuran jersey?<span class="panah">▾</span></button><div class="jawab"><p>Bisa, maksimal H-14 sebelum lomba dan selama kuota kategori tujuan masih ada — hubungi panitia via WhatsApp dengan menyebut nomor registrasimu. Ukuran jersey dapat diubah selama stok ukuran tujuan masih tersedia.</p></div></div>
-<div class="tanya reveal"><button>Bisakah race pack diambilkan orang lain?<span class="panah">▾</span></button><div class="jawab"><p>Bisa. Pengambil membawa tangkapan layar e-tiketmu dan foto KTP peserta. Panitia tetap mencatat pengambilan atas nama nomor registrasimu.</p></div></div>
-<div class="tanya reveal"><button>Apakah pendaftaran bisa dibatalkan / refund?<span class="panah">▾</span></button><div class="jawab"><p>Sesuai ketentuan umum event lari, biaya pendaftaran yang sudah lunas tidak dapat dikembalikan. Namun slot dapat dialihkan ke peserta pengganti (ganti nama) maksimal H-14 dengan persetujuan panitia.</p></div></div>
-<div class="tanya reveal"><button>Apakah ada batas umur peserta?<span class="panah">▾</span></button><div class="jawab"><p>5K: minimal 10 tahun (didampingi orang tua untuk di bawah 15 tahun). 10K: minimal 14 tahun. 21K: minimal 17 tahun. Semua peserta wajib dalam kondisi sehat pada hari lomba.</p></div></div>
-<div class="tanya reveal"><button>Di mana parkir &amp; penitipan barang?<span class="panah">▾</span></button><div class="jawab"><p>Parkir tersedia di kawasan Stadion Manahan (datang lebih awal, area sangat ramai mulai 04.30). Penitipan barang resmi ada di dalam venue — gunakan tas race pack-mu dan simpan nomor penitipan yang menempel di BIB.</p></div></div>
+<div class="tanya reveal"><button>Bagaimana cara membayar pendaftaran?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Setelah e-tiket terbit, tekan tombol "Kirim ke WA Panitia". Panitia membalas dengan instruksi transfer/QRIS. Begitu bukti bayarmu terkonfirmasi, status pendaftaranmu diubah menjadi LUNAS oleh panitia.</p></div></div>
+<div class="tanya reveal"><button>Apakah bisa ganti kategori atau ukuran jersey?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Bisa, maksimal H-14 sebelum lomba dan selama kuota kategori tujuan masih ada — hubungi panitia via WhatsApp dengan menyebut nomor registrasimu. Ukuran jersey dapat diubah selama stok ukuran tujuan masih tersedia.</p></div></div>
+<div class="tanya reveal"><button>Bisakah race pack diambilkan orang lain?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Bisa. Pengambil membawa tangkapan layar e-tiketmu dan foto KTP peserta. Panitia tetap mencatat pengambilan atas nama nomor registrasimu.</p></div></div>
+<div class="tanya reveal"><button>Apakah pendaftaran bisa dibatalkan / refund?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Sesuai ketentuan umum event lari, biaya pendaftaran yang sudah lunas tidak dapat dikembalikan. Namun slot dapat dialihkan ke peserta pengganti (ganti nama) maksimal H-14 dengan persetujuan panitia.</p></div></div>
+<div class="tanya reveal"><button>Apakah ada batas umur peserta?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>5K: minimal 10 tahun (didampingi orang tua untuk di bawah 15 tahun). 10K: minimal 14 tahun. 21K: minimal 17 tahun. Semua peserta wajib dalam kondisi sehat pada hari lomba.</p></div></div>
+<div class="tanya reveal"><button>Di mana parkir &amp; penitipan barang?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Parkir tersedia di kawasan Stadion Manahan (datang lebih awal, area sangat ramai mulai 04.30). Penitipan barang resmi ada di dalam venue — gunakan tas race pack-mu dan simpan nomor penitipan yang menempel di BIB.</p></div></div>
 </div>
 <div style="text-align:center;margin-top:44px" class="reveal">
-<a class="btn btn-wa" href="#" data-wa="Halo Panitia Solo City Run 2027, saya ingin bertanya tentang event lari ini.">Tanya Panitia via WhatsApp</a>
+<a class="btn btn-wa" href="#" data-wa="Halo Panitia Solo City Run 2027, saya ingin bertanya tentang event lari ini."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Tanya Panitia via WhatsApp</a>
 </div>
 </div>
 </section>
@@ -426,11 +466,11 @@ body{background:#fff}
 <section id="panitia-sec" style="padding:10px 0 74px">
 <div class="wrap">
 <div class="pan-box">
-<h3>🔐 Panel Panitia — Pengelolaan Data Peserta</h3>
+<h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Panel Panitia — Pengelolaan Data Peserta</h3>
 <p>Ruang kerja panitia (demo): setiap pendaftaran dari formulir di halaman ini <b>tersimpan otomatis</b> di perangkat ini dan langsung tampil di sini. Panitia dapat memantau statistik, rekap produksi jersey, mengubah status peserta, dan mengekspor data ke CSV. Masukkan PIN panitia untuk membuka. <b>PIN demo: 1234</b></p>
 <div class="pan-login" id="panLogin">
 <input type="password" id="panPin" inputmode="numeric" placeholder="Masukkan PIN panitia (demo: 1234)">
-<button class="btn btn-c1 pan-mini" type="button" id="btnPanMasuk">🏃 Masuk Panel Panitia</button>
+<button class="btn btn-c1 pan-mini" type="button" id="btnPanMasuk"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg> Masuk Panel Panitia</button>
 </div>
 <p id="panSalah" style="color:#DC2626;font-size:13.5px;margin-top:10px" hidden>PIN salah — silakan coba lagi. (Petunjuk demo: PIN-nya 1234.)</p>
 <div id="panKonten" hidden>
@@ -444,16 +484,16 @@ body{background:#fff}
 <div class="pan-stat"><div class="n" id="stBelum">0</div><div class="l">Belum Bayar (orang)</div></div>
 </div>
 <div class="pan-aksi-row">
-<button class="btn btn-c1 pan-mini" type="button" id="btnCSV">⬇ Ekspor CSV</button>
+<button class="btn btn-c1 pan-mini" type="button" id="btnCSV"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Ekspor CSV</button>
 <button class="btn btn-ghost pan-mini" type="button" id="btnReset">↺ Reset Data Demo</button>
 <button class="btn btn-ghost pan-mini" type="button" id="btnPanKeluar">Kunci Panel</button>
 </div>
-<div class="pan-judul-blok">👕 Rekap Ukuran Jersey — untuk Produksi</div>
+<div class="pan-judul-blok"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shirt"/></svg> Rekap Ukuran Jersey — untuk Produksi</div>
 <p style="font-size:13px">Jumlah jersey yang harus diproduksi per ukuran &amp; kategori, dihitung otomatis dari seluruh data pendaftar.</p>
 <div id="panJersey"></div>
-<div class="pan-judul-blok">📋 Data Pendaftar</div>
+<div class="pan-judul-blok"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clipboard-list"/></svg> Data Pendaftar</div>
 <div class="pan-filter">
-<input type="text" id="panCari" placeholder="🔎 Cari nama / no. registrasi / BIB…">
+<input type="text" id="panCari" placeholder="Cari nama / no. registrasi / BIB…">
 <select id="panFilterKat"><option value="">Semua Kategori</option><option value="5K">5K Fun Run</option><option value="10K">10K Challenge</option><option value="21K">21K Half Marathon</option></select>
 <select id="panFilterStatus"><option value="">Semua Status</option><option>Menunggu Pembayaran</option><option>Lunas</option><option>Race Pack Diambil</option><option>Selesai / Check-in</option></select>
 </div>
@@ -466,10 +506,10 @@ body{background:#fff}
 <footer><div class="wrap">
 <div class="nama">SOLO CITY RUN 2027</div>
 <p>Stadion Manahan, Surakarta (Solo), Jawa Tengah · Minggu, 5 September 2027<br>Panitia siap melayani via WhatsApp setiap hari 08.00–20.00 WIB.</p>
-<p style="margin-top:12px;font-size:13px">Khusus panitia: <a href="#panitia-sec" style="color:var(--c1);font-weight:700">🔐 Panel Panitia (Demo)</a></p>
+<p style="margin-top:12px;font-size:13px">Khusus panitia: <a href="#panitia-sec" style="color:var(--c1);font-weight:700"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg> Panel Panitia (Demo)</a></p>
 <p class="kredit">Template Portofolio oleh <b>Blackwins Studio</b> — Jasa Pembuatan Website &amp; Landing Page Profesional · blackwinsstudio.my.id</p>
 </div></footer>
-<a class="wa-float" href="#" data-wa="Halo Panitia Solo City Run 2027, saya ingin bertanya lebih lanjut." title="Chat WhatsApp">💬</a>
+<a class="wa-float" href="#" data-wa="Halo Panitia Solo City Run 2027, saya ingin bertanya lebih lanjut." title="Chat WhatsApp" aria-label="Chat WhatsApp"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 <script>
 const WA_NUMBER = "6283840002399";
 function waLink(pesan){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(pesan); }

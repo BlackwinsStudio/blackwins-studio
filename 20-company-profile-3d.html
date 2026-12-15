@@ -1,4 +1,20 @@
 <!DOCTYPE html>
+<!--
+  Ikon antarmuka: Lucide (lucide.dev) — lisensi ISC.
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  Sebagian ikon Lucide turunan Feather Icons (MIT, Copyright (c) 2013-2023
+  Cole Bemis). Logo WhatsApp: Simple Icons (CC0 untuk file gambar; merek
+  dagang tetap milik pemiliknya), hanya dipakai pada tautan WhatsApp.
+-->
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -102,7 +118,7 @@ section{padding:84px 0}
 .step p{font-size:14px;color:var(--abu);line-height:1.6}
 .check{list-style:none;display:grid;gap:11px;font-size:15px}
 .check li{display:flex;gap:11px;align-items:flex-start}
-.check li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
+.check li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
 footer{border-top:1px solid var(--garis);padding:52px 0 38px;background:var(--altbg);text-align:center}
 footer .nama{font-weight:800;font-size:19px;margin-bottom:7px}
 footer p{color:var(--abu);font-size:13.5px;line-height:1.75;max-width:560px;margin:0 auto}
@@ -184,24 +200,48 @@ body{background:#fff}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
+<style id="ikon-lucide">
+/* Standar ikon Lucide (ISC) + logo WhatsApp Simple Icons (CC0) — sprite inline, nol request */
+.ic{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-wa{fill:currentColor;stroke:none}
+.ic-star{fill:currentColor;stroke:none;width:15px;height:15px;vertical-align:-.1em}
+.lk{color:#fff}.lk .ic{width:23px;height:23px}
+.ikon{color:#fff}.ikon .ic{width:27px;height:27px}
+.dok-logo,.kop-logo{color:#fff}.dok-logo .ic,.kop-logo .ic{width:30px;height:30px}
+.wa-float{color:#fff}.wa-float .ic{width:29px;height:29px}
+.btn .ic{width:18px;height:18px}
+.badge .ic{width:16px;height:16px}
+.bintang{display:flex;gap:2px}
+.ava{font-size:16px;font-weight:800;letter-spacing:.5px}
+.cadangan{color:var(--c1)}.cadangan .ic{width:104px;height:104px;stroke-width:1.4}
+.chip3d .ic{width:15px;height:15px}
+.kf-ikon .ic{width:44px;height:44px}
+.s-orn .ic{width:40px;height:40px}
+.panah .ic{width:18px;height:18px;display:block}
+.dot-status{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22C55E;flex:none}
+.check li::before{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}.wa-float{animation:none}}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body class="  ">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></symbol><symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1" /><rect x="2" y="16" width="6" height="6" rx="1" /><rect x="9" y="2" width="6" height="6" rx="1" /><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /><path d="M12 12V8" /></symbol><symbol id="i-satellite" viewBox="0 0 24 24"><path d="M13 7 9 3 5 7l4 4" /><path d="m17 11 4 4-4 4-4-4" /><path d="m8 12 4 4 6-6-4-4Z" /><path d="m16 8 3-3" /><path d="M9 21a6 6 0 0 0-6-6" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></defs></svg>
 
 <header><div class="wrap nav">
-<a class="logo" href="#"><span class="lk">🛰️</span><span>INDATA<small>PT INOVASI DATA NUSANTARA</small></span></a>
+<a class="logo" href="#"><span class="lk"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-satellite"/></svg></span><span>INDATA<small>PT INOVASI DATA NUSANTARA</small></span></a>
 <nav class="menu"><a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="#konsultasi">Form Konsultasi</a><a href="#klien">Klien</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-wa" href="#" data-wa="Halo INDATA, perusahaan kami mau konsultasi kebutuhan data/cloud. Mohon info jadwal diskusi awal.">Konsultasi</a>
+<a class="btn btn-wa" href="#" data-wa="Halo INDATA, perusahaan kami mau konsultasi kebutuhan data/cloud. Mohon info jadwal diskusi awal."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Konsultasi</a>
 </div></header>
 
 <div class="hero ctr">
 <canvas id="cv20" class="latar3d"></canvas>
 <div class="dekor" style="width:420px;height:420px;background:#0EA5E9;top:-160px;right:-100px;opacity:.28"></div>
 <div class="wrap rel">
-<span class="badge">🛰️ Perusahaan Teknologi Data &amp; Cloud — <b>Sejak 2015</b></span>
+<span class="badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-satellite"/></svg> Perusahaan Teknologi Data &amp; Cloud — <b>Sejak 2015</b></span>
 <h1>Data Perusahaanmu, <span class="grad-text">Terkoneksi &amp; Bekerja untukmu</span></h1>
 <p class="lead">INDATA membantu perusahaan Indonesia mengubah data yang tersebar menjadi keputusan yang cepat: integrasi sistem, dashboard real-time, dan infrastruktur cloud yang aman. Jaringan di belakang teks ini? Gambaran cara kami menghubungkan segalanya.</p>
 <div class="cta-row">
-<a class="btn btn-wa" href="#" data-wa="Halo INDATA, kami mau konsultasi transformasi data perusahaan. Bidang usaha kami: ____">Mulai Konsultasi Gratis</a>
+<a class="btn btn-wa" href="#" data-wa="Halo INDATA, kami mau konsultasi transformasi data perusahaan. Bidang usaha kami: ____"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Mulai Konsultasi Gratis</a>
 <a class="btn btn-ghost" href="#layanan">Jelajahi Layanan</a>
 </div>
 <div class="stats" style="max-width:900px;margin-left:auto;margin-right:auto;text-align:left">
@@ -239,13 +279,13 @@ body{background:#fff}
 <h2 class="judul reveal">Empat Pilar <span class="grad-text">Transformasi Digitalmu</span></h2>
 <p class="sub reveal">Ambil satu pilar dulu pun boleh — arsitekturnya kami siapkan agar siap menyambung ke pilar berikutnya.</p>
 <div class="grid2">
-<div class="kartu reveal"><div class="ikon">🔗</div><h3>Integrasi Sistem &amp; API</h3><p>Menyambungkan ERP, POS, gudang, dan aplikasi lama agar data mengalir otomatis — tanpa input ulang dan tanpa file Excel beterbangan.</p><div class="harga">Mulai Rp45 jt</div></div>
-<div class="kartu reveal"><div class="ikon">📊</div><h3>Dashboard &amp; BI</h3><p>Satu layar untuk seluruh perusahaan: penjualan, stok, dan keuangan ter-update real-time, bisa dibuka direksi dari HP.</p><div class="harga">Mulai Rp35 jt</div></div>
-<div class="kartu reveal"><div class="ikon">☁️</div><h3>Migrasi &amp; Kelola Cloud</h3><p>Pindah server ke cloud dengan nol downtime terencana, plus pengelolaan bulanan: monitoring 24/7, backup, dan optimasi biaya.</p><div class="harga">Mulai Rp25 jt</div></div>
-<div class="kartu reveal"><div class="ikon">🛡️</div><h3>Keamanan &amp; Audit IT</h3><p>Audit keamanan, uji penetrasi, dan pendampingan kepatuhan (termasuk UU PDP) agar data pelangganmu tidak jadi berita buruk.</p><div class="harga">Mulai Rp30 jt</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-network"/></svg></div><h3>Integrasi Sistem &amp; API</h3><p>Menyambungkan ERP, POS, gudang, dan aplikasi lama agar data mengalir otomatis — tanpa input ulang dan tanpa file Excel beterbangan.</p><div class="harga">Mulai Rp45 jt</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chart-column"/></svg></div><h3>Dashboard &amp; BI</h3><p>Satu layar untuk seluruh perusahaan: penjualan, stok, dan keuangan ter-update real-time, bisa dibuka direksi dari HP.</p><div class="harga">Mulai Rp35 jt</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cloud"/></svg></div><h3>Migrasi &amp; Kelola Cloud</h3><p>Pindah server ke cloud dengan nol downtime terencana, plus pengelolaan bulanan: monitoring 24/7, backup, dan optimasi biaya.</p><div class="harga">Mulai Rp25 jt</div></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shield-check"/></svg></div><h3>Keamanan &amp; Audit IT</h3><p>Audit keamanan, uji penetrasi, dan pendampingan kepatuhan (termasuk UU PDP) agar data pelangganmu tidak jadi berita buruk.</p><div class="harga">Mulai Rp30 jt</div></div>
 </div>
 <div style="text-align:center;margin-top:38px" class="reveal">
-<a class="btn btn-wa" href="#" data-wa="Halo INDATA, saya mau tanya layanan yang cocok untuk kebutuhan perusahaan kami: ____">Tanya Layanan via WhatsApp</a>
+<a class="btn btn-wa" href="#" data-wa="Halo INDATA, saya mau tanya layanan yang cocok untuk kebutuhan perusahaan kami: ____"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Tanya Layanan via WhatsApp</a>
 </div>
 </div>
 </section>
@@ -262,9 +302,9 @@ body{background:#fff}
 <div class="tile reveal" role="img" aria-label="Foto gedung pemerintahan bergaya neoklasik" style="background-image:linear-gradient(rgba(6,6,14,.38),rgba(6,6,14,.78)),url('foto/20-klien-4.jpg');background-size:cover;background-position:center"><div class="tt">Dinas Kominfo Provinsi</div><div class="ts">Portal data terbuka daerah</div></div>
 </div>
 <div class="testi" style="margin-top:22px">
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Laporan yang dulu disusun 3 hari oleh 4 orang, sekarang terbuka sendiri setiap pagi. Direksi akhirnya melihat angka yang sama — rapat jauh lebih pendek dan tajam."</p><div class="siapa"><div class="ava">🏭</div><div><b>Direktur Operasional</b><span>Artha Manufaktur, Tangerang</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Migrasi cloud tanpa downtime bukan janji kosong — gudang kami tetap beroperasi penuh selama proses. Biaya server malah turun 31% setelah dioptimasi INDATA."</p><div class="siapa"><div class="ava">🚚</div><div><b>VP Technology</b><span>KirimCepat Logistik, Jakarta</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Yang membedakan INDATA: laporannya bisa dibaca orang non-IT. Board kami paham progres tanpa perlu diterjemahkan engineer."</p><div class="siapa"><div class="ava">🛒</div><div><b>CFO RitelMart Group</b><span>Ritel, Surabaya</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Laporan yang dulu disusun 3 hari oleh 4 orang, sekarang terbuka sendiri setiap pagi. Direksi akhirnya melihat angka yang sama — rapat jauh lebih pendek dan tajam."</p><div class="siapa"><div class="ava" aria-hidden="true">DO</div><div><b>Direktur Operasional</b><span>Artha Manufaktur, Tangerang</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Migrasi cloud tanpa downtime bukan janji kosong — gudang kami tetap beroperasi penuh selama proses. Biaya server malah turun 31% setelah dioptimasi INDATA."</p><div class="siapa"><div class="ava" aria-hidden="true">VT</div><div><b>VP Technology</b><span>KirimCepat Logistik, Jakarta</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Yang membedakan INDATA: laporannya bisa dibaca orang non-IT. Board kami paham progres tanpa perlu diterjemahkan engineer."</p><div class="siapa"><div class="ava" aria-hidden="true">CR</div><div><b>CFO RitelMart Group</b><span>Ritel, Surabaya</span></div></div></div>
 </div>
 </div>
 </section>
@@ -275,13 +315,13 @@ body{background:#fff}
 <h2 class="judul reveal">Sering <span class="grad-text">Ditanyakan</span></h2>
 <p class="sub reveal">Sebelum perusahaanmu memutuskan bekerja sama.</p>
 <div class="faq">
-<div class="tanya reveal"><button>Berapa lama proyek rata-rata selesai?<span class="panah">▾</span></button><div class="jawab"><p>Dashboard BI 6–10 minggu, integrasi sistem 8–14 minggu, migrasi cloud 4–8 minggu — semua dengan tonggak mingguan yang terlihat. Timeline tertulis di kontrak beserta konsekuensi keterlambatannya.</p></div></div>
-<div class="tanya reveal"><button>Apakah data kami aman selama proyek?<span class="panah">▾</span></button><div class="jawab"><p>Seluruh tim terikat NDA, akses diberikan berbasis peran dan dicatat (audit log), dan proses kami mengikuti standar ISO 27001. Data produksi tidak pernah keluar dari lingkungan yang disepakati.</p></div></div>
-<div class="tanya reveal"><button>Bisakah mulai dari proyek kecil dulu?<span class="panah">▾</span></button><div class="jawab"><p>Sangat bisa — mayoritas klien besar kami mulai dari satu dashboard atau satu integrasi. Kami justru menyarankan membuktikan nilai dari lingkup kecil sebelum memperluas kontrak.</p></div></div>
-<div class="tanya reveal"><button>Apakah ada dukungan setelah proyek selesai?<span class="panah">▾</span></button><div class="jawab"><p>Ada paket managed service dengan SLA respons &lt; 15 menit di jam kerja dan monitoring 24/7. Dokumentasi &amp; pelatihan tim internal selalu termasuk, jadi kamu tidak terkunci pada kami.</p></div></div>
+<div class="tanya reveal"><button>Berapa lama proyek rata-rata selesai?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Dashboard BI 6–10 minggu, integrasi sistem 8–14 minggu, migrasi cloud 4–8 minggu — semua dengan tonggak mingguan yang terlihat. Timeline tertulis di kontrak beserta konsekuensi keterlambatannya.</p></div></div>
+<div class="tanya reveal"><button>Apakah data kami aman selama proyek?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Seluruh tim terikat NDA, akses diberikan berbasis peran dan dicatat (audit log), dan proses kami mengikuti standar ISO 27001. Data produksi tidak pernah keluar dari lingkungan yang disepakati.</p></div></div>
+<div class="tanya reveal"><button>Bisakah mulai dari proyek kecil dulu?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Sangat bisa — mayoritas klien besar kami mulai dari satu dashboard atau satu integrasi. Kami justru menyarankan membuktikan nilai dari lingkup kecil sebelum memperluas kontrak.</p></div></div>
+<div class="tanya reveal"><button>Apakah ada dukungan setelah proyek selesai?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Ada paket managed service dengan SLA respons &lt; 15 menit di jam kerja dan monitoring 24/7. Dokumentasi &amp; pelatihan tim internal selalu termasuk, jadi kamu tidak terkunci pada kami.</p></div></div>
 </div>
 <div style="text-align:center;margin-top:44px" class="reveal">
-<a class="btn btn-wa" href="#" data-wa="Halo INDATA, perusahaan kami ingin menjadwalkan diskusi awal transformasi data. Nama perusahaan: ____">Jadwalkan Diskusi Awal</a>
+<a class="btn btn-wa" href="#" data-wa="Halo INDATA, perusahaan kami ingin menjadwalkan diskusi awal transformasi data. Nama perusahaan: ____"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Jadwalkan Diskusi Awal</a>
 </div>
 </div>
 </section>
@@ -333,7 +373,7 @@ body{background:#fff}
 <div id="dokumen" class="dokumen" hidden>
 <div class="dok-kertas">
 <div class="dok-kop">
-<div class="dok-logo">🛰️</div>
+<div class="dok-logo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-satellite"/></svg></div>
 <div class="dok-kop-tengah">
 <div class="dok-nama">PT INOVASI DATA NUSANTARA</div>
 <div class="dok-subnama">INDATA — DATA &amp; CLOUD SOLUTIONS</div>
@@ -363,8 +403,8 @@ body{background:#fff}
 </div>
 </div>
 <div class="dok-aksi">
-<button class="btn btn-c1" id="btnUnduh" type="button">⬇ Unduh Permintaan Konsultasi (PDF)</button>
-<a class="btn btn-wa" id="btnKirimWA" href="#" target="_blank">Kirim ke WhatsApp INDATA</a>
+<button class="btn btn-c1" id="btnUnduh" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Unduh Permintaan Konsultasi (PDF)</button>
+<a class="btn btn-wa" id="btnKirimWA" href="#" target="_blank"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Kirim ke WhatsApp INDATA</a>
 <button class="btn btn-ghost" id="btnLagi" type="button">Isi Formulir Lagi</button>
 </div>
 <p class="dok-petunjuk">Klik <b>Unduh Permintaan Konsultasi</b>, lalu pada dialog cetak pilih <b>Simpan sebagai PDF</b> untuk menyimpan dokumen ini di perangkat Anda.</p>
@@ -377,7 +417,7 @@ body{background:#fff}
 <p>Menara Data Lt. 12, Jl. Sudirman Kav. 21, Jakarta Selatan · Cabang: Surabaya<br>Konsultasi awal selalu gratis dan tanpa kewajiban kontrak.</p>
 <p class="kredit">Template Portofolio oleh <b>Blackwins Studio</b> — Jasa Pembuatan Website &amp; Landing Page Profesional · blackwinsstudio.my.id</p>
 </div></footer>
-<a class="wa-float" href="#" data-wa="Halo INDATA, saya ingin bertanya lebih lanjut." title="Chat WhatsApp">💬</a>
+<a class="wa-float" href="#" data-wa="Halo INDATA, saya ingin bertanya lebih lanjut." title="Chat WhatsApp" aria-label="Chat WhatsApp"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 
 <script src=" https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js "></script>
 <script>
@@ -539,6 +579,53 @@ if (formKonsultasi) {
     formKonsultasi.scrollIntoView({behavior:"smooth", block:"center"});
   });
 }
+</script>
+<!-- GSAP premium (Gelombang 2.14): hanya peningkatan gerak scroll.
+     Tanpa JS/CDN gagal/reduced-motion, reveal vanilla tetap bekerja. -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<style>html.gsap-on .reveal{transition:none}</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.gsap || !window.ScrollTrigger) return; /* fallback vanilla */
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add("gsap-on");
+  var sisa = Array.prototype.filter.call(
+    document.querySelectorAll(".reveal"),
+    function (el) { return !el.classList.contains("tampil"); });
+  if (sisa.length) {
+    gsap.set(sisa, { opacity: 0, y: 28 });
+    ScrollTrigger.batch(sisa, {
+      start: "top 88%", once: true,
+      onEnter: function (batch) {
+        gsap.to(batch, { opacity: 1, y: 0, duration: .7, ease: "power3.out",
+                         stagger: .08, overwrite: true,
+                         onComplete: function () {
+                           batch.forEach(function (el) {
+                             el.classList.add("tampil");
+                             gsap.set(el, { clearProps: "opacity,transform" });
+                           });
+                         } });
+      }
+    });
+  }
+  /* Parallax ringan desktop: foto tile + lingkaran dekor hero.
+     Transform/background saja — scene Three.js tidak disentuh. */
+  gsap.matchMedia().add("(min-width: 861px)", function () {
+    document.querySelectorAll(".tile").forEach(function (tile) {
+      gsap.fromTo(tile, { backgroundPosition: "50% 38%" },
+        { backgroundPosition: "50% 62%", ease: "none",
+          scrollTrigger: { trigger: tile, start: "top bottom",
+                           end: "bottom top", scrub: true } });
+    });
+    document.querySelectorAll(".hero .dekor").forEach(function (d, i) {
+      gsap.to(d, { y: i % 2 ? -46 : 46, ease: "none",
+        scrollTrigger: { trigger: ".hero", start: "top top",
+                         end: "bottom top", scrub: true } });
+    });
+  });
+});
 </script>
 </body>
 </html>

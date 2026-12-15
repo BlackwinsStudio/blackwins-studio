@@ -1,4 +1,20 @@
 <!DOCTYPE html>
+<!--
+  Ikon antarmuka: Lucide (lucide.dev) — lisensi ISC.
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  Sebagian ikon Lucide turunan Feather Icons (MIT, Copyright (c) 2013-2023
+  Cole Bemis). Logo WhatsApp: Simple Icons (CC0 untuk file gambar; merek
+  dagang tetap milik pemiliknya), hanya dipakai pada tautan WhatsApp.
+-->
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -101,7 +117,7 @@ section{padding:84px 0}
 .step p{font-size:14px;color:var(--abu);line-height:1.6}
 .check{list-style:none;display:grid;gap:11px;font-size:15px}
 .check li{display:flex;gap:11px;align-items:flex-start}
-.check li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
+.check li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
 footer{border-top:1px solid var(--garis);padding:52px 0 38px;background:var(--altbg);text-align:center}
 footer .nama{font-weight:800;font-size:19px;margin-bottom:7px}
 footer p{color:var(--abu);font-size:13.5px;line-height:1.75;max-width:560px;margin:0 auto}
@@ -183,13 +199,37 @@ body{background:#fff}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
+<style id="ikon-lucide">
+/* Standar ikon Lucide (ISC) + logo WhatsApp Simple Icons (CC0) — sprite inline, nol request */
+.ic{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-wa{fill:currentColor;stroke:none}
+.ic-star{fill:currentColor;stroke:none;width:15px;height:15px;vertical-align:-.1em}
+.lk{color:#fff}.lk .ic{width:23px;height:23px}
+.ikon{color:#fff}.ikon .ic{width:27px;height:27px}
+.dok-logo,.kop-logo{color:#fff}.dok-logo .ic,.kop-logo .ic{width:30px;height:30px}
+.wa-float{color:#fff}.wa-float .ic{width:29px;height:29px}
+.btn .ic{width:18px;height:18px}
+.badge .ic{width:16px;height:16px}
+.bintang{display:flex;gap:2px}
+.ava{font-size:16px;font-weight:800;letter-spacing:.5px}
+.cadangan{color:var(--c1)}.cadangan .ic{width:104px;height:104px;stroke-width:1.4}
+.chip3d .ic{width:15px;height:15px}
+.kf-ikon .ic{width:44px;height:44px}
+.s-orn .ic{width:40px;height:40px}
+.panah .ic{width:18px;height:18px;display:block}
+.dot-status{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22C55E;flex:none}
+.check li::before{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}.wa-float{animation:none}}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body class="  ">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></symbol><symbol id="i-feather" viewBox="0 0 24 24"><path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z" /><path d="M16 8 2 22" /><path d="M17.5 15H9" /></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></symbol><symbol id="i-footprints" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /><path d="M16 17h4" /><path d="M4 13h4" /></symbol><symbol id="i-magnet" viewBox="0 0 24 24"><path d="m6 15-4-4 6.75-6.77a7.79 7.79 0 0 1 11 11L13 22l-4-4 6.39-6.36a2.14 2.14 0 0 0-3-3L6 15" /><path d="m5 8 4 4" /><path d="m12 15 4 4" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></symbol><symbol id="i-mouse-pointer-click" viewBox="0 0 24 24"><path d="M14 4.1 12 6" /><path d="m5.1 8-2.9-.8" /><path d="m6 12-1.9 2" /><path d="M7.2 2.2 8 5.1" /><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" /></symbol><symbol id="i-rotate-3d" viewBox="0 0 24 24"><path d="M16.466 7.5C15.643 4.237 13.952 2 12 2 9.239 2 7 6.477 7 12s2.239 10 5 10c.342 0 .677-.069 1-.2" /><path d="m15.194 13.707 3.814 1.86-1.86 3.814" /><path d="M19 15.57c-1.804.885-4.274 1.43-7 1.43-5.523 0-10-2.239-10-5s4.477-5 10-5c4.838 0 8.873 1.718 9.8 4" /></symbol><symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /><path d="m14.5 12.5 2-2" /><path d="m11.5 9.5 2-2" /><path d="m8.5 6.5 2-2" /><path d="m17.5 15.5 2-2" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></defs></svg>
 
 <header><div class="wrap nav">
-<a class="logo" href="#"><span class="lk">👟</span><span>Arunika Shoes<small>SEPATU LOKAL PREMIUM — SOLO</small></span></a>
+<a class="logo" href="#"><span class="lk"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg></span><span>Arunika Shoes<small>SEPATU LOKAL PREMIUM — SOLO</small></span></a>
 <nav class="menu"><a href="#produk">Produk 360°</a><a href="#order">Pesan</a><a href="#keunggulan">Keunggulan</a><a href="#testimoni">Testimoni</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau tanya stok &amp; ukuran sepatu Velocity Runner.">Tanya Stok</a>
+<a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau tanya stok &amp; ukuran sepatu Velocity Runner."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Tanya Stok</a>
 </div></header>
 
 <div class="hero" id="produk">
@@ -198,12 +238,12 @@ body{background:#fff}
 <div class="wrap split rel">
 <div class="panggung reveal" style="background:radial-gradient(120% 120% at 50% 0%,#FFFFFF 0%,#F3EFE6 60%,#EAE4D6 100%)">
 <canvas id="cv19"></canvas>
-<div class="cadangan">👟</div>
-<div class="chip3d">👆 Seret untuk memutar sepatu 360°</div>
+<div class="cadangan"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg></div>
+<div class="chip3d"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mouse-pointer-click"/></svg> Seret untuk memutar sepatu 360°</div>
 <div class="chip3d kanan">Model 3D Interaktif</div>
 </div>
 <div>
-<span class="badge">🔥 Terlaris — <b>2.400+ Pasang Terjual</b></span>
+<span class="badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-flame"/></svg> Terlaris — <b>2.400+ Pasang Terjual</b></span>
 <h1 style="font-size:clamp(30px,4.6vw,48px)">Velocity Runner — <span class="grad-text">Putar Dulu, Baru Beli</span></h1>
 <p class="lead" style="max-width:520px">Geser model 3D-nya untuk melihat sepatu dari semua sisi, ganti warnanya langsung, lalu pesan warna favoritmu via WhatsApp. Tanpa foto edit berlebihan — yang kamu putar, itu yang kamu dapat.</p>
 <div style="margin-top:22px">
@@ -271,7 +311,7 @@ Varian terpilih: <b id="oVarian">Sunset Marun</b> · Harga satuan: <b id="oHarga
 <div id="dokumen" class="dokumen" hidden>
 <div class="dok-kertas">
 <div class="dok-kop">
-<div class="dok-logo">👟</div>
+<div class="dok-logo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-footprints"/></svg></div>
 <div class="dok-kop-tengah">
 <div class="dok-nama">ARUNIKA SHOES</div>
 <div class="dok-subnama">SEPATU LOKAL PREMIUM</div>
@@ -302,8 +342,8 @@ Varian terpilih: <b id="oVarian">Sunset Marun</b> · Harga satuan: <b id="oHarga
 </div>
 </div>
 <div class="dok-aksi">
-<button class="btn btn-c1" id="btnUnduh" type="button">⬇ Unduh Dokumen Pesanan (PDF)</button>
-<a class="btn btn-wa" id="btnKirimWA" href="#" target="_blank">Kirim ke WhatsApp Admin</a>
+<button class="btn btn-c1" id="btnUnduh" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Unduh Dokumen Pesanan (PDF)</button>
+<a class="btn btn-wa" id="btnKirimWA" href="#" target="_blank"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Kirim ke WhatsApp Admin</a>
 <button class="btn btn-ghost" id="btnLagi" type="button">Pesan Lagi</button>
 </div>
 <p class="dok-petunjuk">Klik <b>Unduh Dokumen Pesanan</b>, lalu pada dialog cetak pilih <b>Simpan sebagai PDF</b> untuk menyimpan dokumen ini di perangkat Anda.</p>
@@ -317,12 +357,12 @@ Varian terpilih: <b id="oVarian">Sunset Marun</b> · Harga satuan: <b id="oHarga
 <h2 class="judul reveal">Dibuat untuk Lari, <span class="grad-text">Dipakai untuk Gaya</span></h2>
 <p class="sub reveal">Setiap detail Velocity Runner dirancang bersama podiatris dan diuji 500 km sebelum dijual.</p>
 <div class="grid">
-<div class="kartu reveal"><div class="ikon">🪶</div><h3>Knit Bernapas</h3><p>Upper rajutan satu lembar tanpa jahitan kasar — kaki tidak lecet meski lari 10K pertama tanpa kaus kaki tebal.</p></div>
-<div class="kartu reveal"><div class="ikon">☁️</div><h3>Busa CloudFoam</h3><p>Midsole busa EVA kepadatan ganda: empuk saat mendarat, responsif saat mendorong. Lutut berterima kasih.</p></div>
-<div class="kartu reveal"><div class="ikon">🧲</div><h3>Grip Segala Medan</h3><p>Outsole karet dengan pola traksi multi-arah — tetap menempel di aspal basah dan trotoar berdebu.</p></div>
-<div class="kartu reveal"><div class="ikon">📏</div><h3>Ukuran 39–45</h3><p>Termasuk half-size 40.5 dan 42.5 yang jarang ada di brand lokal. Panduan ukur kaki tersedia dari admin.</p></div>
-<div class="kartu reveal"><div class="ikon">🔄</div><h3>Tukar Ukuran Gratis</h3><p>Salah ukuran? Tukar dalam 30 hari, ongkir pulang-pergi kami tanggung untuk pembelian pertama.</p></div>
-<div class="kartu reveal"><div class="ikon">🇮🇩</div><h3>Brand Lokal Solo</h3><p>Diproduksi pengrajin Solo dengan QC 12 titik. Membeli Arunika = menghidupkan 40+ pekerja lokal.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-feather"/></svg></div><h3>Knit Bernapas</h3><p>Upper rajutan satu lembar tanpa jahitan kasar — kaki tidak lecet meski lari 10K pertama tanpa kaus kaki tebal.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cloud"/></svg></div><h3>Busa CloudFoam</h3><p>Midsole busa EVA kepadatan ganda: empuk saat mendarat, responsif saat mendorong. Lutut berterima kasih.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-magnet"/></svg></div><h3>Grip Segala Medan</h3><p>Outsole karet dengan pola traksi multi-arah — tetap menempel di aspal basah dan trotoar berdebu.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-ruler"/></svg></div><h3>Ukuran 39–45</h3><p>Termasuk half-size 40.5 dan 42.5 yang jarang ada di brand lokal. Panduan ukur kaki tersedia dari admin.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-rotate-3d"/></svg></div><h3>Tukar Ukuran Gratis</h3><p>Salah ukuran? Tukar dalam 30 hari, ongkir pulang-pergi kami tanggung untuk pembelian pertama.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg></div><h3>Brand Lokal Solo</h3><p>Diproduksi pengrajin Solo dengan QC 12 titik. Membeli Arunika = menghidupkan 40+ pekerja lokal.</p></div>
 </div>
 </div>
 </section>
@@ -333,10 +373,10 @@ Varian terpilih: <b id="oVarian">Sunset Marun</b> · Harga satuan: <b id="oHarga
 <h2 class="judul reveal">Satu Model, <span class="grad-text">Empat Kepribadian</span></h2>
 <p class="sub reveal">Semua varian memakai sol dan busa yang sama — bedanya hanya warna upper dan sedikit harga bahan.</p>
 <div class="grid2">
-<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-1.jpg" alt="Foto sneakers merah putih di atas permukaan putih" loading="lazy"><h3>Sunset Marun</h3><p>Berani dan hangat — favorit pelari pagi Solo &amp; Jakarta.</p><div class="harga">Rp429.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna SUNSET MARUN (Rp429.000). Ukuran saya: ____">Pesan Varian Ini</a></div>
-<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-2.jpg" alt="Foto sneakers kulit biru navy melayang di depan dinding" loading="lazy"><h3>Navy Samudra</h3><p>Klasik dan aman dipadukan dengan apa pun, termasuk celana kantor.</p><div class="harga">Rp429.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna NAVY SAMUDRA (Rp429.000). Ukuran saya: ____">Pesan Varian Ini</a></div>
-<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-3.jpg" alt="Foto sneakers hitam dengan latar gelap" loading="lazy"><h3>Hitam Onyx</h3><p>Full hitam elegan dengan sol aksen — untuk yang serius dan minimalis.</p><div class="harga">Rp449.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna HITAM ONYX (Rp449.000). Ukuran saya: ____">Pesan Varian Ini</a></div>
-<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-4.jpg" alt="Foto sepasang sneakers putih dengan latar putih" loading="lazy"><h3>Putih Abu</h3><p>Bersih cerah dengan detail abu — paling cepat habis setiap restock.</p><div class="harga">Rp459.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna PUTIH ABU (Rp459.000). Ukuran saya: ____">Pesan Varian Ini</a></div>
+<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-1.jpg" alt="Foto sneakers merah putih di atas permukaan putih" loading="lazy"><h3>Sunset Marun</h3><p>Berani dan hangat — favorit pelari pagi Solo &amp; Jakarta.</p><div class="harga">Rp429.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna SUNSET MARUN (Rp429.000). Ukuran saya: ____"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Pesan Varian Ini</a></div>
+<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-2.jpg" alt="Foto sneakers kulit biru navy melayang di depan dinding" loading="lazy"><h3>Navy Samudra</h3><p>Klasik dan aman dipadukan dengan apa pun, termasuk celana kantor.</p><div class="harga">Rp429.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna NAVY SAMUDRA (Rp429.000). Ukuran saya: ____"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Pesan Varian Ini</a></div>
+<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-3.jpg" alt="Foto sneakers hitam dengan latar gelap" loading="lazy"><h3>Hitam Onyx</h3><p>Full hitam elegan dengan sol aksen — untuk yang serius dan minimalis.</p><div class="harga">Rp449.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna HITAM ONYX (Rp449.000). Ukuran saya: ____"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Pesan Varian Ini</a></div>
+<div class="kartu reveal"><img class="foto-kartu" src="foto/19-varian-4.jpg" alt="Foto sepasang sneakers putih dengan latar putih" loading="lazy"><h3>Putih Abu</h3><p>Bersih cerah dengan detail abu — paling cepat habis setiap restock.</p><div class="harga">Rp459.000</div><a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau pesan Velocity Runner warna PUTIH ABU (Rp459.000). Ukuran saya: ____"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Pesan Varian Ini</a></div>
 </div>
 </div>
 </section>
@@ -347,9 +387,9 @@ Varian terpilih: <b id="oVarian">Sunset Marun</b> · Harga satuan: <b id="oHarga
 <h2 class="judul reveal">Kata <span class="grad-text">Para Pelari</span></h2>
 <p class="sub reveal">Ulasan asli pembeli terverifikasi di marketplace kami.</p>
 <div class="testi">
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Fitur putar 360°-nya ngebantu banget — warna marun aslinya persis seperti di layar. Dipakai half marathon pertama, nol lecet."</p><div class="siapa"><div class="ava">🏃</div><div><b>Dimas R.</b><span>Pelari komunitas, Solo</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Sempat salah ukuran, proses tukarnya cepat dan gratis beneran. Sepatu pengganti datang 3 hari kemudian. Adminnya fast-respons di WA."</p><div class="siapa"><div class="ava">👩‍💼</div><div><b>Sari W.</b><span>Pembeli Putih Abu, Semarang</span></div></div></div>
-<div class="tst reveal"><div class="bintang">★★★★★</div><p>"Sudah 400 km lebih, sol masih menggigit dan busa belum kempes. Untuk harga segini, brand luar pun kalah value."</p><div class="siapa"><div class="ava">🏅</div><div><b>Coach Bima</b><span>Pelatih lari, Yogyakarta</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Fitur putar 360°-nya ngebantu banget — warna marun aslinya persis seperti di layar. Dipakai half marathon pertama, nol lecet."</p><div class="siapa"><div class="ava" aria-hidden="true">DR</div><div><b>Dimas R.</b><span>Pelari komunitas, Solo</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Sempat salah ukuran, proses tukarnya cepat dan gratis beneran. Sepatu pengganti datang 3 hari kemudian. Adminnya fast-respons di WA."</p><div class="siapa"><div class="ava" aria-hidden="true">SW</div><div><b>Sari W.</b><span>Pembeli Putih Abu, Semarang</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Sudah 400 km lebih, sol masih menggigit dan busa belum kempes. Untuk harga segini, brand luar pun kalah value."</p><div class="siapa"><div class="ava" aria-hidden="true">B</div><div><b>Coach Bima</b><span>Pelatih lari, Yogyakarta</span></div></div></div>
 </div>
 </div>
 </section>
@@ -360,13 +400,13 @@ Varian terpilih: <b id="oVarian">Sunset Marun</b> · Harga satuan: <b id="oHarga
 <h2 class="judul reveal">Sering <span class="grad-text">Ditanyakan</span></h2>
 <p class="sub reveal">Sebelum kamu menekan tombol pesan.</p>
 <div class="faq">
-<div class="tanya reveal"><button>Bagaimana cara menentukan ukuran yang tepat?<span class="panah">▾</span></button><div class="jawab"><p>Ukur panjang kakimu (tumit ke ujung jari terpanjang) lalu tambah 0,5–1 cm. Kirim hasil ukurnya ke admin WA — kami cocokkan dengan size chart dan bertanggung jawab bila rekomendasi kami meleset (tetap bisa tukar).</p></div></div>
-<div class="tanya reveal"><button>Apakah model 3D-nya sesuai produk asli?<span class="panah">▾</span></button><div class="jawab"><p>Model 3D di halaman ini adalah representasi bentuk &amp; warna produk untuk membantu visualisasi. Detail tekstur asli (rajutan, jahitan) bisa dilihat dari foto produk yang admin kirimkan via WhatsApp sebelum kamu membayar.</p></div></div>
-<div class="tanya reveal"><button>Pengiriman ke mana saja &amp; berapa lama?<span class="panah">▾</span></button><div class="jawab"><p>Seluruh Indonesia via JNE/J&amp;T/AnterAja dari Solo. Jawa 1–3 hari, luar Jawa 3–7 hari kerja. Gratis ongkir Jawa untuk pembelian di atas Rp400.000 — Velocity Runner termasuk.</p></div></div>
-<div class="tanya reveal"><button>Bagaimana cara membayar?<span class="panah">▾</span></button><div class="jawab"><p>Setelah pesanan dikonfirmasi admin via WA, kamu bisa transfer bank, e-wallet, atau QRIS. Barang dikirim maksimal 1x24 jam setelah pembayaran terverifikasi.</p></div></div>
+<div class="tanya reveal"><button>Bagaimana cara menentukan ukuran yang tepat?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Ukur panjang kakimu (tumit ke ujung jari terpanjang) lalu tambah 0,5–1 cm. Kirim hasil ukurnya ke admin WA — kami cocokkan dengan size chart dan bertanggung jawab bila rekomendasi kami meleset (tetap bisa tukar).</p></div></div>
+<div class="tanya reveal"><button>Apakah model 3D-nya sesuai produk asli?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Model 3D di halaman ini adalah representasi bentuk &amp; warna produk untuk membantu visualisasi. Detail tekstur asli (rajutan, jahitan) bisa dilihat dari foto produk yang admin kirimkan via WhatsApp sebelum kamu membayar.</p></div></div>
+<div class="tanya reveal"><button>Pengiriman ke mana saja &amp; berapa lama?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Seluruh Indonesia via JNE/J&amp;T/AnterAja dari Solo. Jawa 1–3 hari, luar Jawa 3–7 hari kerja. Gratis ongkir Jawa untuk pembelian di atas Rp400.000 — Velocity Runner termasuk.</p></div></div>
+<div class="tanya reveal"><button>Bagaimana cara membayar?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Setelah pesanan dikonfirmasi admin via WA, kamu bisa transfer bank, e-wallet, atau QRIS. Barang dikirim maksimal 1x24 jam setelah pembayaran terverifikasi.</p></div></div>
 </div>
 <div style="text-align:center;margin-top:44px" class="reveal">
-<a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau tanya-tanya dulu soal Velocity Runner sebelum pesan.">Tanya Dulu via WhatsApp</a>
+<a class="btn btn-wa" href="#" data-wa="Halo Arunika Shoes, saya mau tanya-tanya dulu soal Velocity Runner sebelum pesan."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Tanya Dulu via WhatsApp</a>
 </div>
 </div>
 </section>
@@ -376,7 +416,7 @@ Varian terpilih: <b id="oVarian">Sunset Marun</b> · Harga satuan: <b id="oHarga
 <p>Workshop: Jl. Adisucipto No. 88, Solo, Jawa Tengah · Pengiriman ke seluruh Indonesia<br>Model 3D interaktif di halaman ini adalah representasi produk untuk visualisasi warna &amp; bentuk.</p>
 <p class="kredit">Template Portofolio oleh <b>Blackwins Studio</b> — Jasa Pembuatan Website &amp; Landing Page Profesional · blackwinsstudio.my.id</p>
 </div></footer>
-<a class="wa-float" href="#" data-wa="Halo Arunika Shoes, saya ingin bertanya lebih lanjut." title="Chat WhatsApp">💬</a>
+<a class="wa-float" href="#" data-wa="Halo Arunika Shoes, saya ingin bertanya lebih lanjut." title="Chat WhatsApp" aria-label="Chat WhatsApp"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
 
 <script src=" https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js "></script>
 <script>
@@ -584,6 +624,53 @@ if (formOrder) {
     formOrder.scrollIntoView({behavior:"smooth", block:"center"});
   });
 }
+</script>
+<!-- GSAP premium (Gelombang 2.14): hanya peningkatan gerak scroll.
+     Tanpa JS/CDN gagal/reduced-motion, reveal vanilla tetap bekerja. -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<style>html.gsap-on .reveal{transition:none}</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.gsap || !window.ScrollTrigger) return; /* fallback vanilla */
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add("gsap-on");
+  var sisa = Array.prototype.filter.call(
+    document.querySelectorAll(".reveal"),
+    function (el) { return !el.classList.contains("tampil"); });
+  if (sisa.length) {
+    gsap.set(sisa, { opacity: 0, y: 28 });
+    ScrollTrigger.batch(sisa, {
+      start: "top 88%", once: true,
+      onEnter: function (batch) {
+        gsap.to(batch, { opacity: 1, y: 0, duration: .7, ease: "power3.out",
+                         stagger: .08, overwrite: true,
+                         onComplete: function () {
+                           batch.forEach(function (el) {
+                             el.classList.add("tampil");
+                             gsap.set(el, { clearProps: "opacity,transform" });
+                           });
+                         } });
+      }
+    });
+  }
+  /* Parallax ringan desktop: foto tile + lingkaran dekor hero.
+     Transform/background saja — scene Three.js tidak disentuh. */
+  gsap.matchMedia().add("(min-width: 861px)", function () {
+    document.querySelectorAll(".tile").forEach(function (tile) {
+      gsap.fromTo(tile, { backgroundPosition: "50% 38%" },
+        { backgroundPosition: "50% 62%", ease: "none",
+          scrollTrigger: { trigger: tile, start: "top bottom",
+                           end: "bottom top", scrub: true } });
+    });
+    document.querySelectorAll(".hero .dekor").forEach(function (d, i) {
+      gsap.to(d, { y: i % 2 ? -46 : 46, ease: "none",
+        scrollTrigger: { trigger: ".hero", start: "top top",
+                         end: "bottom top", scrub: true } });
+    });
+  });
+});
 </script>
 </body>
 </html>
