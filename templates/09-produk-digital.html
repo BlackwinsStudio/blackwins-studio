@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<!--
+  Ikon antarmuka: Lucide (lucide.dev) — lisensi ISC.
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  Sebagian ikon Lucide turunan Feather Icons (MIT, Copyright (c) 2013-2023
+  Cole Bemis). Logo WhatsApp: Simple Icons (CC0 untuk file gambar; merek
+  dagang tetap milik pemiliknya), hanya dipakai pada tautan WhatsApp.
+-->
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DesignMastery — Kelas Online Desain Grafis dari Nol Sampai Dapat Klien</title>
+<meta name="description" content="Kelas online desain grafis DesignMastery: 6 modul, 12 proyek portofolio, review mentor, bonus 500+ template. Promo batch Rp349 rb + garansi 7 hari uang kembali.">
+<meta property="og:title" content="DesignMastery — Kelas Online Desain Grafis dari Nol Sampai Dapat Klien">
+<meta property="og:description" content="Dari nol sampai klien pertama dalam 30 hari. Daftar batch terbaru sebelum kuota habis.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{
+--c1:#0EA5E9; --c2:#22D3EE; --grad:linear-gradient(92deg,#0EA5E9,#22D3EE);
+--bg:#050B14; --altbg:#081120; --panel:#0A1626; --teks:#E8F4FF; --abu:#8FA9C4;
+--garis:#16304D; --garis2:#1E4468; --headerbg:rgba(5,11,20,.9); --inputbg:#071120;
+--bayang:rgba(14,165,233,.22);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--teks);font-family:'Poppins',system-ui,sans-serif;overflow-x:hidden;line-height:1.55}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:15.5px;transition:.25s;cursor:pointer;border:none;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-c1{background:var(--grad);color:#fff;box-shadow:0 10px 28px var(--bayang)}
+.btn-wa{background:#1FAF54;color:#fff;box-shadow:0 10px 28px rgba(31,175,84,.35)}
+.btn-ghost{background:transparent;border:1.5px solid var(--garis2);color:var(--teks)}
+.btn-ghost:hover{border-color:var(--c1)}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--headerbg);backdrop-filter:blur(14px);border-bottom:1px solid var(--garis)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;line-height:1.15}
+.logo .lk{width:42px;height:42px;border-radius:12px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:21px;flex:none}
+.logo small{display:block;font-size:11px;font-weight:600;color:var(--abu);letter-spacing:.6px}
+.menu{display:flex;gap:26px;font-size:14.5px;color:var(--abu);font-weight:500}
+.menu a:hover{color:var(--c1)}
+.nav .btn{padding:10px 22px;font-size:14px}
+@media(max-width:860px){.menu{display:none}.nav .btn{padding:9px 16px;font-size:13px;white-space:nowrap}.logo{font-size:16.5px}}
+.hero{padding:150px 0 84px;position:relative;overflow:hidden}
+.hero .dekor{position:absolute;border-radius:50%;filter:blur(80px);opacity:.45;pointer-events:none}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border:1px solid var(--garis2);border-radius:999px;background:var(--panel);font-size:13px;font-weight:600;color:var(--abu)}
+.badge b{color:var(--c1)}
+.hero h1{font-size:clamp(33px,5.4vw,58px);font-weight:800;line-height:1.14;margin:22px 0 18px}
+.hero p.lead{font-size:clamp(15.5px,2vw,18.5px);color:var(--abu);line-height:1.7;max-width:640px}
+.hero.ctr{text-align:center}
+.hero.ctr p.lead{margin:0 auto}
+.cta-row{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+.hero.ctr .cta-row{justify-content:center}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.visual{border-radius:26px;background:var(--grad);min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;text-align:center;padding:34px;position:relative;overflow:hidden;box-shadow:0 24px 60px var(--bayang)}
+.visual .emo{font-size:104px;line-height:1;filter:drop-shadow(0 14px 22px rgba(0,0,0,.28))}
+.visual .vt{font-size:21px;font-weight:800}
+.visual .vs{font-size:14px;opacity:.88;max-width:340px}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.stat{flex:1;min-width:128px;border:1px solid var(--garis);background:var(--panel);border-radius:16px;padding:15px 17px}
+.stat .n{font-size:25px;font-weight:800;color:var(--c1)}
+.stat .l{font-size:12.5px;color:var(--abu)}
+section{padding:84px 0}
+.alt{background:var(--altbg)}
+.kicker{text-align:center;font-weight:700;letter-spacing:3px;font-size:12.5px;color:var(--c1);text-transform:uppercase}
+.judul{text-align:center;font-size:clamp(26px,4vw,40px);font-weight:800;margin:11px auto 13px;max-width:720px;line-height:1.25}
+.sub{text-align:center;color:var(--abu);max-width:620px;margin:0 auto 46px;font-size:16px;line-height:1.65}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.kartu{border:1px solid var(--garis);border-radius:20px;background:var(--panel);padding:28px 25px;transition:.3s}
+.kartu:hover{transform:translateY(-5px);border-color:var(--c1);box-shadow:0 18px 40px var(--bayang)}
+.kartu .ikon{width:54px;height:54px;border-radius:15px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:15px}
+.kartu h3{font-size:18.5px;margin-bottom:7px}
+.kartu p{font-size:14.5px;color:var(--abu);line-height:1.65}
+.kartu .harga{font-size:21px;font-weight:800;color:var(--c1);margin-top:12px}
+.kartu .harga small{font-size:13px;color:var(--abu);font-weight:500}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;padding:5px 12px;border-radius:999px;background:var(--grad);color:#fff;text-transform:uppercase}
+.galeri{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.tile{border-radius:20px;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#fff;text-align:center;padding:22px;transition:.3s}
+.tile:hover{transform:scale(1.025)}
+.tile .emo{font-size:56px;filter:drop-shadow(0 8px 14px rgba(0,0,0,.3))}
+.tile .tt{font-weight:700;font-size:16px}
+.tile .ts{font-size:13px;opacity:.88}
+.testi{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.tst{border:1px solid var(--garis);border-radius:20px;background:var(--panel);padding:27px 25px}
+.tst .bintang{color:#F5A623;letter-spacing:2px;font-size:15px;margin-bottom:11px}
+.tst p{font-size:14.5px;line-height:1.7;color:var(--teks)}
+.tst .siapa{display:flex;align-items:center;gap:12px;margin-top:17px}
+.tst .ava{width:44px;height:44px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff;flex:none}
+.tst .siapa b{display:block;font-size:14.5px}
+.tst .siapa span{font-size:12.5px;color:var(--abu)}
+.faq{max-width:780px;margin:0 auto;display:grid;gap:11px}
+.tanya{border:1px solid var(--garis);border-radius:15px;background:var(--panel);overflow:hidden}
+.tanya button{width:100%;background:none;border:none;color:var(--teks);font-family:inherit;font-size:15.5px;font-weight:600;text-align:left;padding:17px 21px;cursor:pointer;display:flex;justify-content:space-between;gap:13px;align-items:center}
+.tanya .jawab{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.tanya .jawab p{padding:0 21px 18px;color:var(--abu);font-size:14.5px;line-height:1.65}
+.tanya .panah{transition:.3s;color:var(--c1);flex:none}
+.tanya.buka .panah{transform:rotate(180deg)}
+.formbox{max-width:680px;margin:0 auto;border:1px solid var(--garis2);border-radius:24px;background:var(--panel);padding:36px 32px;box-shadow:0 20px 50px var(--bayang)}
+.formbox label{display:block;font-size:13.5px;font-weight:600;margin:16px 0 7px;color:var(--abu)}
+.formbox input,.formbox select,.formbox textarea{width:100%;background:var(--inputbg);border:1px solid var(--garis2);border-radius:12px;padding:12.5px 14px;color:var(--teks);font-family:inherit;font-size:15px}
+.formbox input:focus,.formbox select:focus,.formbox textarea:focus{outline:none;border-color:var(--c1)}
+.formbox .btn{width:100%;justify-content:center;margin-top:24px}
+.langkah{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.step{border:1px solid var(--garis);border-radius:18px;padding:26px 23px;background:var(--panel)}
+.step .no{font-size:38px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.step h4{margin:10px 0 6px;font-size:16.5px}
+.step p{font-size:14px;color:var(--abu);line-height:1.6}
+table.jadwal{width:100%;border-collapse:collapse;max-width:760px;margin:0 auto;background:var(--panel);border-radius:16px;overflow:hidden}
+table.jadwal th,table.jadwal td{padding:13px 18px;text-align:left;font-size:14.5px;border-bottom:1px solid var(--garis)}
+table.jadwal th{background:var(--grad);color:#fff;font-size:14px}
+table.jadwal tr:last-child td{border-bottom:none}
+.check{list-style:none;display:grid;gap:11px;font-size:15px}
+.check li{display:flex;gap:11px;align-items:flex-start}
+.check li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
+footer{border-top:1px solid var(--garis);padding:52px 0 38px;background:var(--altbg);text-align:center}
+footer .nama{font-weight:800;font-size:19px;margin-bottom:7px}
+footer p{color:var(--abu);font-size:13.5px;line-height:1.75;max-width:560px;margin:0 auto}
+footer .kredit{margin-top:20px;font-size:12.5px;color:var(--abu)}
+footer .kredit b{color:var(--c1)}
+.wa-float{position:fixed;right:19px;bottom:19px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1FAF54;display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 10px 28px rgba(31,175,84,.45);animation:denyut 2.4s infinite}
+@keyframes denyut{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:55;padding:11px 14px;background:var(--headerbg);backdrop-filter:blur(12px);border-top:1px solid var(--garis);display:none;align-items:center;justify-content:space-between;gap:12px}
+.stickybar .sh b{font-size:15px;display:block}
+.stickybar .sh span{font-size:12.5px;color:var(--abu)}
+.stickybar .btn{padding:11px 20px;font-size:14px;white-space:nowrap}
+@media(max-width:700px){.stickybar.aktif{display:flex}body.pakai-sticky{padding-bottom:72px}.wa-float{bottom:86px}}
+.stripfoto{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px;margin-top:44px}
+.stripfoto img{width:100%;height:250px;object-fit:cover;border-radius:20px;border:1px solid var(--garis);display:block}
+@media(max-width:700px){.stripfoto{grid-template-columns:1fr}.stripfoto img{height:210px}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+.reveal.tampil{opacity:1;transform:none}
+
+/* ===== Dokumen Resmi (Sistem Checkout) — kertas putih ===== */
+.dokumen{margin-top:48px}
+.dok-kertas{background:#fff;color:#22304A;border:1px solid #C9D4E2;border-radius:14px;padding:38px 42px;box-shadow:0 20px 50px var(--bayang);max-width:820px;margin:0 auto}
+.dok-kop{display:flex;align-items:center;gap:16px;border-bottom:3px double #22304A;padding-bottom:15px}
+.dok-logo{width:62px;height:62px;border-radius:14px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:31px;flex:none;color:#fff}
+.dok-kop-tengah{flex:1;text-align:center}
+.dok-nama{font-size:24px;font-weight:800;letter-spacing:.5px;line-height:1.2}
+.dok-subnama{font-size:13px;font-weight:700;letter-spacing:2.5px;color:#0284C7}
+.dok-alamat{font-size:12.5px;color:#5D7089;margin-top:3px}
+.dok-judul{text-align:center;font-weight:800;font-size:19px;letter-spacing:.4px;margin:22px 0 2px;text-decoration:underline;text-underline-offset:5px;line-height:1.45}
+.dok-tahun{text-align:center;color:#5D7089;font-size:14px;margin-bottom:20px}
+.dok-meta{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:18px}
+.dok-meta>div{flex:1;min-width:210px;border:1px solid #DDE5EE;border-radius:10px;padding:10px 15px;background:#F0F4F9}
+.dok-meta span{display:block;font-size:11px;color:#5D7089;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px}
+.dok-meta b{font-size:16.5px}
+table.dok-tabel{width:100%;border-collapse:collapse}
+table.dok-tabel td{border:1px solid #B7C9DE;padding:10px 14px;font-size:14.5px;vertical-align:top;line-height:1.55}
+table.dok-tabel td:first-child{width:34%;color:#5D7089;font-weight:600;background:#F4F7FB}
+table.dok-tabel tr.total td{font-weight:800;font-size:15.5px}
+table.dok-tabel tr.kode td{font-weight:800}
+table.dok-tabel tr.kode td:last-child{font-size:19px;letter-spacing:2px;color:#0284C7}
+.dok-catatan{font-size:13px;color:#5D7089;line-height:1.7;margin-top:18px}
+.dok-langkah{font-size:13.5px;color:#22304A;line-height:1.75;margin-top:16px}
+.dok-ttd{display:flex;justify-content:space-between;gap:20px;margin-top:28px;font-size:14px}
+.dok-ttd-box{min-width:260px}
+.dok-ttd-nama{margin-top:66px;font-weight:600}
+.dok-aksi{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:28px}
+.dok-petunjuk{text-align:center;color:var(--abu);font-size:13.5px;margin-top:14px;line-height:1.6}
+@media(max-width:640px){.dok-kertas{padding:26px 20px}.dok-nama{font-size:18.5px}.dok-logo{width:48px;height:48px;font-size:24px;border-radius:11px}table.dok-tabel td:first-child{width:40%}}
+/* ===== Cetak: hanya dokumen invoice ===== */
+@media print{
+@page{margin:14mm}
+header,.hero,footer,.wa-float,.stickybar,section:not(#checkout){display:none!important}
+body{background:#fff}
+#checkout{padding:0}
+#checkout .kicker,#checkout .judul,#checkout .sub,#checkout .formbox,#checkout .dok-aksi,#checkout .dok-petunjuk{display:none!important}
+.dokumen{margin:0}
+.dok-kertas{box-shadow:none;border:none;border-radius:0;max-width:none;padding:0}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+<style>@media(max-width:700px){body{padding-bottom:74px}.wa-float{bottom:88px}}</style>
+<style id="ikon-lucide">
+/* Standar ikon Lucide (ISC) + logo WhatsApp Simple Icons (CC0) — sprite inline, nol request */
+.ic{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-wa{fill:currentColor;stroke:none}
+.ic-star{fill:currentColor;stroke:none;width:15px;height:15px;vertical-align:-.1em}
+.lk{color:#fff}.lk .ic{width:23px;height:23px}
+.ikon{color:#fff}.ikon .ic{width:27px;height:27px}
+.dok-logo,.kop-logo{color:#fff}.dok-logo .ic,.kop-logo .ic{width:30px;height:30px}
+.wa-float{color:#fff}.wa-float .ic{width:29px;height:29px}
+.btn .ic{width:18px;height:18px}
+.badge .ic{width:16px;height:16px}
+.bintang{display:flex;gap:2px}
+.ava{font-size:16px;font-weight:800;letter-spacing:.5px}
+.cadangan{color:var(--c1)}.cadangan .ic{width:104px;height:104px;stroke-width:1.4}
+.chip3d .ic{width:15px;height:15px}
+.kf-ikon .ic{width:44px;height:44px}
+.s-orn .ic{width:40px;height:40px}
+.panah .ic{width:18px;height:18px;display:block}
+.dot-status{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22C55E;flex:none}
+.check li::before{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:13px;background-repeat:no-repeat;background-position:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}.wa-float{animation:none}}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></symbol><symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M12 8v13" /><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol><symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" /></symbol><symbol id="i-presentation" viewBox="0 0 24 24"><path d="M2 3h20" /><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /><path d="m7 21 5-5 5 5" /></symbol><symbol id="i-scroll-text" viewBox="0 0 24 24"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></symbol><symbol id="i-shopping-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1" /><circle cx="19" cy="21" r="1" /><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol></defs></svg>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="lk"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-palette"/></svg></span><span>DesignMastery<small>KELAS ONLINE DESAIN GRAFIS</small></span></a>
+<nav class="menu"><a href="#kurikulum">Kurikulum</a><a href="#untuk-siapa">Untuk Siapa</a><a href="#harga">Harga</a><a href="#checkout">Daftar</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-wa" href="#" data-wa="Halo Admin DesignMastery, saya ingin bertanya tentang kelas online desain grafis."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Ambil Kelasnya</a>
+</div></header>
+<div class="hero ctr">
+<div class="dekor" style="width:460px;height:460px;background:#0EA5E9;top:-160px;left:20%;opacity:.28"></div>
+<div class="dekor" style="width:280px;height:280px;background:#22D3EE;bottom:-120px;right:6%;opacity:.2"></div>
+<div class="wrap">
+<span class="badge"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-flame"/></svg> <b>Batch 12 dibuka</b> — kuota 100 peserta, ditutup saat penuh</span>
+<h1>Dari Nol Sampai Dapat <span class="grad-text">Klien Desain Pertama</span> dalam 30 Hari</h1>
+<p class="lead">Kelas online desain grafis berbasis proyek nyata: bukan sekadar nonton video, tapi membangun portofolio yang bisa langsung dipakai melamar kerja &amp; membuka jasa freelance. Dibimbing mentor praktisi, selamanya bisa diakses ulang.</p>
+<div class="cta-row">
+<a class="btn btn-wa" href="#harga">Daftar Sekarang — Promo Batch 12</a>
+<a class="btn btn-ghost" href="#kurikulum">Lihat Kurikulum</a>
+</div>
+<div class="stats" style="max-width:820px;margin-left:auto;margin-right:auto">
+<div class="stat"><div class="n">38 Jam</div><div class="l">Materi video HD terstruktur</div></div>
+<div class="stat"><div class="n">6 Modul</div><div class="l">Dari dasar sampai personal branding</div></div>
+<div class="stat"><div class="n">4.200+</div><div class="l">Alumni dari seluruh Indonesia</div></div>
+<div class="stat"><div class="n">12 Proyek</div><div class="l">Portofolio siap pamer</div></div>
+</div>
+<div class="stripfoto reveal"><img src="foto/09-hero.jpg" alt="Meja kerja desainer grafis dengan tablet gambar"><img src="foto/09-belajar.jpg" alt="Peserta belajar desain online dari rumah dengan laptop"><img src="foto/09-sketsa.jpg" alt="Proses membuat sketsa konsep desain dengan tangan"></div>
+</div>
+</div>
+
+<section id="untuk-siapa" style="padding-top:30px">
+<div class="wrap">
+<div class="kicker reveal">Untuk Siapa</div>
+<h2 class="judul reveal">Kelas Ini Cocok untuk Kamu <span class="grad-text">Kalau…</span></h2>
+<p class="sub reveal">Jujur sejak awal: kelas ini dirancang untuk tipe pembelajar tertentu.</p>
+<div class="split" style="align-items:start">
+<div class="kartu reveal">
+<h3 style="color:var(--c2);margin-bottom:16px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Cocok untukmu</h3>
+<ul class="check">
+<li>Pemula total yang belum pernah membuka Canva/Figma sama sekali</li>
+<li>Admin sosmed &amp; pemilik UMKM yang ingin desain sendiri tanpa bayar desainer terus</li>
+<li>Mahasiswa/karyawan yang ingin penghasilan sampingan dari jasa desain</li>
+<li>Freelancer pemula yang portofolionya masih kosong</li>
+</ul>
+</div>
+<div class="kartu reveal">
+<h3 style="margin-bottom:16px;color:var(--abu)">Kurang cocok kalau…</h3>
+<ul style="list-style:none;display:grid;gap:11px;font-size:15px;color:var(--abu)">
+<li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg> &nbsp;Kamu sudah desainer senior yang mencari materi level art direction</li>
+<li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg> &nbsp;Kamu berharap mahir tanpa praktik — 70% kelas ini adalah tugas proyek</li>
+<li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg> &nbsp;Kamu hanya punya HP tanpa laptop sama sekali (praktik Figma butuh laptop/PC)</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="kurikulum" class="alt">
+<div class="wrap">
+<div class="kicker reveal">Kurikulum</div>
+<h2 class="judul reveal">6 Modul, <span class="grad-text">Satu Alur Jadi</span></h2>
+<p class="sub reveal">Setiap modul diakhiri proyek nyata yang direview mentor — bukan kuis pilihan ganda.</p>
+<div class="grid">
+<div class="kartu reveal"><span class="tag">Modul 1</span><h3 style="margin-top:13px">Fondasi Desain yang Benar</h3><p>Prinsip layout, hierarki visual, teori warna, dan tipografi — alasan di balik desain yang "enak dilihat", bukan sekadar selera.</p><div class="harga">8 video · 1 proyek</div></div>
+<div class="kartu reveal"><span class="tag">Modul 2</span><h3 style="margin-top:13px">Canva Pro-Level</h3><p>Template bukan joki: membangun desain orisinal di Canva, konsistensi brand kit, dan workflow cepat untuk konten harian.</p><div class="harga">12 video · 3 proyek</div></div>
+<div class="kartu reveal"><span class="tag">Modul 3</span><h3 style="margin-top:13px">Figma dari Nol</h3><p>Frame, auto-layout, komponen, sampai handoff. Membangun UI landing page pertama yang siap diserahkan ke developer.</p><div class="harga">14 video · 2 proyek</div></div>
+<div class="kartu reveal"><span class="tag">Modul 4</span><h3 style="margin-top:13px">Desain untuk Media Sosial</h3><p>Sistem konten 30 hari: feed, carousel edukasi, dan thumbnail yang mengundang klik — lengkap dengan kalender konten.</p><div class="harga">10 video · 3 proyek</div></div>
+<div class="kartu reveal"><span class="tag">Modul 5</span><h3 style="margin-top:13px">Portofolio yang Menjual</h3><p>Mengkurasi proyek jadi studi kasus, menulis deskripsi yang meyakinkan, dan mempublikasikannya di platform yang dilirik klien.</p><div class="harga">6 video · 1 proyek besar</div></div>
+<div class="kartu reveal"><span class="tag">Modul 6</span><h3 style="margin-top:13px">Dapat Klien Pertama</h3><p>Menentukan harga jasa, template proposal &amp; invoice, negosiasi tanpa grogi, dan strategi 30 hari mencari klien pertama.</p><div class="harga">8 video · rencana aksi</div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="kicker reveal">Bonus &amp; Fasilitas</div>
+<h2 class="judul reveal">Bukan Cuma Video — <span class="grad-text">Kamu Dapat Ekosistemnya</span></h2>
+<p class="sub reveal">Semua bonus langsung aktif begitu pendaftaranmu terkonfirmasi.</p>
+<div class="grid2">
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg></div><h3>Bonus: 500+ Template Premium</h3><p>Paket template feed, carousel, dan presentasi siap edit — senilai Rp750 rb bila dibeli terpisah.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><h3>Review Tugas oleh Mentor</h3><p>Setiap proyek mendapat masukan tertulis dari mentor praktisi — bukan dinilai bot atau asal centang.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-message-circle"/></svg></div><h3>Komunitas &amp; Live Session</h3><p>Grup diskusi aktif + sesi live tanya-jawab &amp; bedah portofolio setiap dua minggu.</p></div>
+<div class="kartu reveal"><div class="ikon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-scroll-text"/></svg></div><h3>Sertifikat &amp; Akses Selamanya</h3><p>Sertifikat kelulusan resmi dan akses materi seumur hidup, termasuk semua pembaruan kurikulum.</p></div>
+</div>
+</div>
+</section>
+
+<section id="harga" class="alt">
+<div class="wrap">
+<div class="kicker reveal">Investasi</div>
+<h2 class="judul reveal">Satu Kali Bayar, <span class="grad-text">Ilmunya Seumur Hidup</span></h2>
+<p class="sub reveal">Promo batch dibatasi kuota agar review mentor tetap berkualitas. Harga kembali normal saat kuota habis.</p>
+<div class="formbox reveal" style="text-align:center;max-width:620px">
+<span class="tag">Promo Batch 12</span>
+<div style="margin:20px 0 6px;color:var(--abu);font-size:17px">Harga normal <span style="text-decoration:line-through">Rp999.000</span></div>
+<div style="font-size:52px;font-weight:800;line-height:1.1">Rp349<span style="font-size:30px">.000</span></div>
+<p style="color:var(--abu);font-size:14.5px;margin:10px 0 6px">atau 3x cicilan Rp125 rb/bulan tanpa kartu kredit</p>
+<ul class="check" style="text-align:left;max-width:400px;margin:20px auto 4px">
+<li>Semua 6 modul + 12 proyek portofolio</li>
+<li>Bonus 500+ template premium</li>
+<li>Review mentor &amp; komunitas seumur hidup</li>
+<li>Sertifikat kelulusan</li>
+<li>Garansi 7 hari uang kembali</li>
+</ul>
+<a class="btn btn-wa" href="#" data-wa="Halo Admin DesignMastery, saya mau daftar kelas desain grafis Batch 12 (promo Rp349.000). Mohon info cara pembayarannya."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Daftar via WhatsApp Sekarang</a>
+<p style="color:var(--abu);font-size:13px;margin-top:16px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shield-check"/></svg> Garansi: jika dalam 7 hari kamu merasa kelas ini tidak cocok, dana kembali 100% — tanpa drama, cukup chat admin.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="kicker reveal">Kata Alumni</div>
+<h2 class="judul reveal">Mereka Mulai <span class="grad-text">dari Nol Juga</span></h2>
+<p class="sub reveal">Cerita alumni DesignMastery dari berbagai latar belakang.</p>
+<div class="testi">
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Dua bulan setelah lulus saya dapat klien UMKM pertama, fee-nya langsung balik modal kelas. Review mentornya yang paling ngebantu."</p><div class="siapa"><div class="ava" aria-hidden="true">DR</div><div><b>Dina R.</b><span>Freelancer desain, Bandung</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Sebagai admin sosmed kantor, sekarang saya desain sendiri semua konten. Bos sampai nanya kursus di mana."</p><div class="siapa"><div class="ava" aria-hidden="true">BP</div><div><b>Bagus P.</b><span>Admin sosmed, Jakarta</span></div></div></div>
+<div class="tst reveal"><div class="bintang" role="img" aria-label="Rating 5 dari 5"><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><p>"Materinya runtut banget untuk pemula. Modul harga jasa-nya membuka mata — ternyata saya selama ini jual terlalu murah."</p><div class="siapa"><div class="ava" aria-hidden="true">SM</div><div><b>Sari M.</b><span>Pemilik jasa desain, Medan</span></div></div></div>
+</div>
+</div>
+</section>
+
+
+<section id="checkout">
+<div class="wrap">
+<div class="kicker reveal">Checkout &amp; Akses Kelas</div>
+<h2 class="judul reveal">Daftar Sekarang, <span class="grad-text">Kode Akses Langsung Terbit</span></h2>
+<p class="sub reveal">Isi data pembeli dan pilih paketnya — sistem langsung menerbitkan invoice resmi beserta kode akses kelasmu. Unduh invoicenya, kirim ke WhatsApp admin, selesaikan pembayaran, dan mulai belajar.</p>
+<form class="formbox reveal" id="formCheckout">
+<h3 style="font-size:19px"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shopping-cart"/></svg> Formulir Pendaftaran Kelas</h3>
+<label>Pilih Paket Kelas</label>
+<select id="cPaket">
+<option value="Promo Batch 12 — Sekali Bayar" data-harga="349000" data-skema="Sekali bayar (lunas)">Promo Batch 12 — Sekali Bayar Rp349.000 (normal Rp999.000)</option>
+<option value="Cicilan 3x — Rp125.000/bulan" data-harga="375000" data-skema="Cicilan 3x — Rp125.000/bulan, pembayaran pertama Rp125.000">Cicilan 3x — Rp125.000/bulan (total Rp375.000)</option>
+<option value="Harga Normal — Sekali Bayar" data-harga="999000" data-skema="Sekali bayar (lunas)">Harga Normal — Sekali Bayar Rp999.000</option>
+</select>
+<label>Nama Lengkap</label>
+<input type="text" id="cNama" placeholder="cth: Dewi Anggraini" required>
+<label>Email Aktif (untuk pengiriman akses)</label>
+<input type="email" id="cEmail" placeholder="cth: dewi@email.com" required>
+<label>Nomor WhatsApp Aktif</label>
+<input type="tel" id="cWa" placeholder="cth: 0812xxxxxxx" required>
+<button class="btn btn-c1" type="submit">Terbitkan Invoice &amp; Kode Akses</button>
+<p style="font-size:13px;color:var(--abu);margin-top:14px;line-height:1.65">Setelah menekan tombol, invoice &amp; kode akses resmi akan terbit di bawah formulir ini. Kode akses aktif setelah pembayaranmu terkonfirmasi oleh admin. Garansi 7 hari uang kembali tetap berlaku.</p>
+</form>
+<div id="dokumen" class="dokumen" hidden>
+<div class="dok-kertas">
+<div class="dok-kop">
+<div class="dok-logo"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-palette"/></svg></div>
+<div class="dok-kop-tengah">
+<div class="dok-nama">DESIGNMASTERY</div>
+<div class="dok-subnama">KELAS ONLINE DESAIN GRAFIS</div>
+<div class="dok-alamat">Kelas online 100% — belajar dari mana saja, kapan saja · Admin aktif 08.00–21.00 WIB</div>
+</div>
+<div class="dok-logo" style="visibility:hidden"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-palette"/></svg></div>
+</div>
+<div class="dok-judul">INVOICE &amp; KODE AKSES KELAS</div>
+<div class="dok-tahun">Diterbitkan otomatis dari Sistem Checkout Online</div>
+<div class="dok-meta">
+<div><span>Nomor Invoice</span><b id="dNomor">—</b></div>
+<div><span>Tanggal Terbit</span><b id="dTanggal">—</b></div>
+</div>
+<table class="dok-tabel">
+<tr><td>Nama Pembeli</td><td id="dNama">—</td></tr>
+<tr><td>Email</td><td id="dEmail">—</td></tr>
+<tr><td>Nomor WhatsApp</td><td id="dWa">—</td></tr>
+<tr><td>Paket Kelas</td><td id="dPaket">—</td></tr>
+<tr><td>Skema Pembayaran</td><td id="dSkema">—</td></tr>
+<tr class="total"><td>Total yang Dibayar</td><td id="dTotal">—</td></tr>
+<tr class="kode"><td>Kode Akses Kelas</td><td id="dKode">—</td></tr>
+</table>
+<p class="dok-langkah"><b>Cara mengakses kelas:</b><br>
+1. Selesaikan pembayaran sesuai total di atas — instruksi pembayaran dikirim admin melalui WhatsApp &amp; email setelah kamu mengirim invoice ini.<br>
+2. Setelah pembayaran terkonfirmasi, buka tautan kelas yang dikirim admin ke email &amp; WhatsApp kamu.<br>
+3. Masukkan <b>Kode Akses</b> di atas saat pertama kali masuk. Kode berlaku seumur hidup untuk 1 akun dan mencakup semua 6 modul, bonus template, komunitas, dan sertifikat kelulusan.</p>
+<p class="dok-catatan">Invoice ini diterbitkan otomatis oleh sistem checkout DesignMastery. Simpan kode aksesmu baik-baik dan jangan bagikan ke orang lain — kode yang terdeteksi dipakai banyak akun dapat dinonaktifkan. Garansi: bila dalam 7 hari sejak pembayaran kamu merasa kelas ini tidak cocok, dana kembali 100% cukup dengan menghubungi admin.</p>
+<div class="dok-ttd">
+<div></div>
+<div class="dok-ttd-box">
+<div id="dTtdTanggal">—</div>
+<div>Admin DesignMastery,</div>
+<div class="dok-ttd-nama">( Tim DesignMastery )</div>
+</div>
+</div>
+</div>
+<div class="dok-aksi no-print">
+<button class="btn btn-c1" id="btnUnduh" type="button"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Unduh Invoice (PDF)</button>
+<a class="btn btn-wa" id="btnKirimWA" href="#" target="_blank"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Kirim ke WhatsApp Admin</a>
+<button class="btn btn-ghost" id="btnLagi" type="button">Daftar Lagi</button>
+</div>
+<p class="dok-petunjuk no-print">Klik <b>Unduh Invoice (PDF)</b>, lalu pada dialog cetak pilih <b>Simpan sebagai PDF</b> untuk menyimpan dokumen ini di perangkat Anda.</p>
+</div>
+</div>
+</section>
+
+<section id="faq" class="alt">
+<div class="wrap">
+<div class="kicker reveal">FAQ</div>
+<h2 class="judul reveal">Sering <span class="grad-text">Ditanyakan</span></h2>
+<p class="sub reveal">Pertanyaan calon peserta sebelum mendaftar.</p>
+<div class="faq">
+<div class="tanya reveal"><button>Saya benar-benar nol, apakah bisa mengikuti?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Bisa — kelas ini memang dirancang dari nol. Modul 1 dimulai dari prinsip paling dasar, dan ada jalur belajar yang disarankan per pekan agar tidak kewalahan.</p></div></div>
+<div class="tanya reveal"><button>Butuh laptop seperti apa?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Laptop/PC standar yang bisa membuka browser dengan lancar sudah cukup untuk Canva & Figma (keduanya berbasis web, gratis). RAM 4 GB masih bisa mengikuti.</p></div></div>
+<div class="tanya reveal"><button>Kapan kelas dimulai dan berapa lama?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Akses dibuka segera setelah pembayaran terkonfirmasi. Kamu belajar mandiri dengan target 30 hari, tapi aksesnya selamanya — tidak ada tenggat yang menghapus akunmu.</p></div></div>
+<div class="tanya reveal"><button>Bagaimana cara membayar?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Klik tombol daftar, admin akan mengirim pilihan pembayaran (transfer, e-wallet, QRIS) dan mengaktifkan akunmu maksimal 1x24 jam — biasanya di bawah 10 menit pada jam kerja.</p></div></div>
+<div class="tanya reveal"><button>Garansi uang kembali bagaimana mekanismenya?<span class="panah"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></span></button><div class="jawab"><p>Dalam 7 hari sejak akses dibuka, chat admin dan sampaikan alasanmu secara singkat. Dana dikembalikan 100% ke rekening/e-wallet asal maksimal 3 hari kerja.</p></div></div>
+</div>
+</div>
+</section>
+<div class="stickybar aktif"><div class="sh"><b>Rp349.000</b><span><s>Rp999.000</s> · Batch 12</span></div><a class="btn btn-wa" href="#" data-wa="Halo Admin DesignMastery, saya mau daftar kelas desain grafis Batch 12 (promo Rp349.000). Mohon info cara pembayarannya."><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Daftar Sekarang</a></div>
+<footer><div class="wrap">
+<div class="nama">DesignMastery</div>
+<p>Kelas online 100% — belajar dari mana saja, kapan saja<br>Admin aktif setiap hari 08.00–21.00 WIB.</p>
+<p class="kredit">Template Portofolio oleh <b>Blackwins Studio</b> — Jasa Pembuatan Website &amp; Landing Page Profesional · blackwinsstudio.my.id</p>
+</div></footer>
+<a class="wa-float" href="#" data-wa="Halo DesignMastery, saya ingin bertanya lebih lanjut." title="Chat WhatsApp" aria-label="Chat WhatsApp"><svg class="ic ic-wa" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
+<script>
+const WA_NUMBER = "6283840002399";
+function waLink(pesan){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(pesan); }
+document.querySelectorAll("[data-wa]").forEach(function(el){
+  el.setAttribute("href", waLink(el.getAttribute("data-wa"))); el.setAttribute("target", "_blank");
+});
+document.querySelectorAll("form[data-wa-form]").forEach(function(f){
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var baris = [f.getAttribute("data-wa-form")];
+    f.querySelectorAll("[data-label]").forEach(function(inp){
+      var v = (inp.value || "").trim(); if (v) baris.push(inp.getAttribute("data-label") + ": " + v);
+    });
+    window.open(waLink(baris.join("\n")), "_blank");
+  });
+});
+var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("tampil"); io.unobserve(en.target); } }); }, {threshold:.1});
+document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+document.querySelectorAll(".tanya button").forEach(function(b){
+  b.addEventListener("click", function(){
+    var box = b.parentElement, jawab = box.querySelector(".jawab"), buka = box.classList.toggle("buka");
+    jawab.style.maxHeight = buka ? jawab.scrollHeight + "px" : "0px";
+  });
+});
+</script>
+
+<script>
+/* ===== Sistem Checkout & Kode Akses DesignMastery ===== */
+var BULAN_ID = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+function fmtTgl(d){ return d.getDate() + " " + BULAN_ID[d.getMonth()] + " " + d.getFullYear(); }
+function rp(n){ return "Rp" + Math.round(n).toLocaleString("id-ID"); }
+function buatKodeAkses(){
+  var chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", out = "";
+  for (var i = 0; i < 6; i++) out += chars.charAt(Math.floor(Math.random() * chars.length));
+  return "DM-" + out;
+}
+var formCheckout = document.getElementById("formCheckout");
+if (formCheckout) {
+  formCheckout.addEventListener("submit", function(e){
+    e.preventDefault();
+    function val(id){ var el = document.getElementById(id); return el ? (el.value || "").trim() : ""; }
+    var sel = document.getElementById("cPaket");
+    var opt = sel.options[sel.selectedIndex];
+    var harga = parseFloat(opt.getAttribute("data-harga")) || 0;
+    var skema = opt.getAttribute("data-skema") || "";
+    var nomor = "INV-2026-" + (1000 + (Date.now() % 9000));
+    var kode = buatKodeAkses();
+    var hariIni = fmtTgl(new Date());
+    document.getElementById("dNomor").textContent = nomor;
+    document.getElementById("dTanggal").textContent = hariIni;
+    document.getElementById("dNama").textContent = val("cNama");
+    document.getElementById("dEmail").textContent = val("cEmail");
+    document.getElementById("dWa").textContent = val("cWa");
+    document.getElementById("dPaket").textContent = opt.value;
+    document.getElementById("dSkema").textContent = skema;
+    document.getElementById("dTotal").textContent = rp(harga);
+    document.getElementById("dKode").textContent = kode;
+    document.getElementById("dTtdTanggal").textContent = hariIni;
+    var baris = ["Halo Admin DesignMastery, saya baru saja checkout kelas desain grafis.",
+      "No. Invoice: " + nomor,
+      "Nama: " + val("cNama"),
+      "Email: " + val("cEmail"),
+      "No. WA: " + val("cWa"),
+      "Paket: " + opt.value,
+      "Skema: " + skema,
+      "Total: " + rp(harga),
+      "Kode akses saya: " + kode,
+      "Mohon info instruksi pembayarannya. Terima kasih."];
+    document.getElementById("btnKirimWA").setAttribute("href", waLink(baris.join("\n")));
+    var dok = document.getElementById("dokumen");
+    dok.hidden = false;
+    dok.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  document.getElementById("btnUnduh").addEventListener("click", function(){ window.print(); });
+  document.getElementById("btnLagi").addEventListener("click", function(){
+    formCheckout.reset();
+    var dok = document.getElementById("dokumen");
+    dok.hidden = true;
+    formCheckout.scrollIntoView({behavior:"smooth", block:"center"});
+  });
+}
+</script>
+</body>
+</html>
